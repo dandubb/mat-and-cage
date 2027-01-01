@@ -61,3 +61,7 @@ test('taekwondo and Muay Thai sources', () => {
   assert.equal(english({ t: 'India será sede del Grand Prix Challenge de Taekwondo en 2027', body: '' }), false);
   assert.equal(triage({ t: 'Iran: Hadi Saei’s presidency under judicial review' }, cfg), 'hold');
 });
+test('holds legal cases and accusations about real people', () => {
+  for (const t of ['Star To Skip Event Amid Legal Case Involving His Father', 'Promoter Sued By Former Champion', 'Fighter Tests Positive Before Title Bout', 'Police Called To Gym']) assert.equal(triage({ t }, cfg), 'hold', t);
+  for (const t of ['New Triangle Issued As Technique Of The Week', 'Courtney Wins By Armbar', 'Champion Pursues Third Belt']) assert.equal(triage({ t }, cfg), 'publish', t);
+});
