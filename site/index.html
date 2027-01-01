@@ -299,7 +299,7 @@ function front(){
 function side(){
   const sp=who()?'bjj':sport(),now=new Date;now.setHours(0,0,0,0);
   $('ev').innerHTML=E.filter(e=>e.m&&(!sp||e.sp===sp)&&when(e.e||e.d)>=now).slice(0,6).map(e=>`<li><a href="${url(e.h)}"><b>${md(e.d)}</b><span><strong>${esc(e.n)}</strong><span class="meta">${[e.p,e.e&&'until '+md(e.e)].filter(Boolean).map(esc).join(', ')}</span></span></a></li>`).join('')||'<li class="none">No events listed yet.</li>';
-  $('rs').innerHTML=C.results.filter(r=>!sp||r.sp===sp).slice(0,5).map(r=>`<li><a href="${url(r.h)}"><strong>${esc(r.n)}</strong>${r.r.map(x=>`<span>${esc(x)}</span>`).join('')}</a></li>`).join('');
+  $('rs').innerHTML=C.results.filter(r=>!sp||r.sp===sp).slice(0,5).map(r=>`<li><a href="${url(r.h)}"><strong>${esc(r.n)}</strong>${r.r.map(x=>`<span>${esc(x)}</span>`).join('')}</a></li>`).join('');$('rs').parentElement.hidden=!$('rs').innerHTML;
 }
 function feed(){
   const s=sec(),me=who(),sp=sport(),sub=sp&&s.split('-')[1],plain=!$('q').value.trim()&&!$('src').value,q=$('q').value.trim().toLowerCase(),f=$('src').value,
