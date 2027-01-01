@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { parseFeed, triage, place, merge, cleanUrl } from './lib.mjs';
+import { parseFeed, english, triage, place, merge, cleanUrl } from './lib.mjs';
 import { summarize } from './summarize.mjs';
 const cfg = JSON.parse(readFileSync(new URL('feeds.json', import.meta.url)));
 const rss = `<?xml version="1.0"?><rss><channel><item><title>Danaher&#8217;s &lt;b&gt;Guard&lt;/b&gt; &amp; Grips</title><link>https://a.com/x/?utm_source=rss&#038;p=1</link><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate><description><![CDATA[<p>Hello &#8220;there&#8221;</p>]]></description></item><item><title>Bad</title><link>javascript:alert(1)</link><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item></channel></rss>`;
@@ -48,4 +48,16 @@ test('summary: used when good, dropped when NONE', async () => {
   assert.equal(await summarize(a, { key: 'k', fetchFn: reply('A fact.') }), 'A fact.');
   assert.equal(await summarize(a, { key: 'k', fetchFn: reply('NONE') }), '');
   assert.equal(await summarize(a, { key: '' }), '');
+});
+test('karate, taekwondo and Muay Thai sources', () => {
+  const feed = s => cfg.feeds.find(f => f.source === s), one = feed('onefc');
+  assert.deepEqual(place({ t: 'Muaythai X Opens The Season' }, cfg, feed('ifma')), { sp: 'striking', c: 'kick' });
+  assert.deepEqual(place({ t: 'Rodtang: What Is Next', body: 'The Muay Thai star has five options.' }, cfg, one), { sp: 'striking', c: 'kick' });
+  assert.deepEqual(place({ t: 'Heavyweight Gold On The Line', body: 'They meet for the MMA title. The card has Muay Thai too.' }, cfg, one), { sp: 'mma', c: 'leagues' });
+  assert.equal(place({ t: 'Ruotolo Wins Submission Of The Year', body: '' }, cfg, one).sp, 'bjj');
+  assert.deepEqual(place({ t: 'Karate Combat Adds Title Fight' }, cfg, { sport: 'mma' }), { sp: 'karate', c: 'karate' });
+  assert.deepEqual(place({ t: 'Kukkiwon Names President' }, cfg, { sport: 'karate' }), { sp: 'karate', c: 'taekwondo' });
+  assert.equal(english({ t: 'India to host World Taekwondo Grand Prix Challenge in 2027', body: '' }), true);
+  assert.equal(english({ t: 'India será sede del Grand Prix Challenge de Taekwondo en 2027', body: '' }), false);
+  assert.equal(triage({ t: 'Iran: Hadi Saei’s presidency under judicial review' }, cfg), 'hold');
 });

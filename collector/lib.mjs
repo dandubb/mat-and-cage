@@ -40,9 +40,21 @@ export function triage(a, cfg) {
   if (has(t, cfg.hold)) return 'hold';
   return 'publish';
 }
+/** For outlets that post every story twice: is this the English copy? */
+export function english(a) {
+  const t = ` ${(a.t + ' ' + a.body).toLowerCase()} `, n = re => (t.match(re) ?? []).length;
+  return n(/(?<= )(the|of|and|to|in|at|with|for|as)(?= )/g) > n(/(?<= )(el|la|los|las|de|del|en|que|por|para|un|una|y|será|su)(?= )/g);
+}
+
 /** Which sport and section a story belongs to. `route` moves a story when its headline names another sport. */
 export function place(a, cfg, feed) {
   const t = ` ${a.t.toLowerCase().replace(/'/g, '’')} `;
+  // A promotion that runs several sports: go by the headline, then by what the story mentions first.
+  if (feed.mixed) {
+    const pick = text => feed.mixed.map(m => [Math.min(...m.words.map(w => text.indexOf(w)).filter(i => i >= 0)), m]).filter(x => x[0] < Infinity).sort((x, y) => x[0] - y[0])[0]?.[1];
+    const m = pick(t) ?? pick(` ${(a.body ?? '').toLowerCase()} `);
+    return m ? { sp: m.sport, c: m.c ?? place({ t: a.t }, cfg, { sport: m.sport }).c } : { sp: feed.sport, c: feed.section };
+  }
   // Outlets that cover one sport keep their own stories, except jiu-jitsu outlets writing about judo or wrestling.
   const routed = feed.sport === 'mma' ? cfg.route.find(r => has(t, r.words))
     : feed.sport === 'bjj' && !has(t, cfg.route[0].words) && !t.includes('mma') ? cfg.route.find(r => r.sport === 'wrestling' && has(t, r.words)) : null;

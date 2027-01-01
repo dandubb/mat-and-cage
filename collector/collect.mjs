@@ -1,5 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
-import { parseFeed, triage, place, merge, toLines } from './lib.mjs';
+import { parseFeed, english, triage, place, merge, toLines } from './lib.mjs';
 import { summarize } from './summarize.mjs';
 
 const at = p => new URL(p, import.meta.url);
@@ -16,6 +16,7 @@ for (const f of cfg.feeds) {
     ok++;
     let kept = 0;
     for (const i of items) {
+      if (f.english && !english(i)) continue;
       const verdict = triage(i, cfg);
       if (verdict === 'hold') held.push({ u: i.u, t: i.t, d: i.d, s: f.source });
       if (verdict !== 'publish') continue;

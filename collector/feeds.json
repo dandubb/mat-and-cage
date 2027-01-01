@@ -84,6 +84,70 @@
    "lang": "en",
    "sport": "wrestling",
    "section": "judo"
+  },
+  {
+   "source": "ifma",
+   "url": "https://muaythai.sport/feed/",
+   "lang": "en",
+   "sport": "striking",
+   "section": "kick"
+  },
+  {
+   "source": "onefc",
+   "url": "https://www.onefc.com/feed/",
+   "lang": "en",
+   "sport": "striking",
+   "section": "kick",
+   "mixed": [
+    {
+     "sport": "bjj",
+     "words": [
+      "submission grappling",
+      "grappling",
+      "jiu-jitsu",
+      "bjj",
+      "submission of the year"
+     ]
+    },
+    {
+     "sport": "mma",
+     "words": [
+      " mma ",
+      "mixed martial arts"
+     ],
+     "c": "leagues"
+    },
+    {
+     "sport": "striking",
+     "words": [
+      "muay thai",
+      "kickboxing"
+     ],
+     "c": "kick"
+    }
+   ]
+  },
+  {
+   "source": "mastkd",
+   "url": "https://www.mastkd.com/feed/",
+   "lang": "en",
+   "sport": "karate",
+   "section": "taekwondo",
+   "english": true
+  },
+  {
+   "source": "britishtkd",
+   "url": "https://www.britishtaekwondo.org.uk/feed/",
+   "lang": "en",
+   "sport": "karate",
+   "section": "taekwondo"
+  },
+  {
+   "source": "francsjeux",
+   "url": "https://www.francsjeux.com/en/tag/karate/feed/",
+   "lang": "fr",
+   "sport": "karate",
+   "section": "karate"
   }
  ],
  "skip": [
@@ -104,7 +168,12 @@
   "support and advice",
   "vacancy",
   "dan grade promotions",
-  "vote here"
+  "vote here",
+  "opening hours",
+  "consultancy group",
+  "club development",
+  "annual general meeting",
+  "where every member matters"
  ],
  "hold": [
   "arrest",
@@ -128,7 +197,11 @@
   "fake black belt",
   "fake bjj",
   "fraud",
-  "scam"
+  "scam",
+  "judicial",
+  "legal dispute",
+  " court ",
+  "doping"
  ],
  "sections": {
   "bjj": {
@@ -216,6 +289,7 @@
    "kick": [
     "kickbox",
     "muay thai",
+    "muaythai",
     "k-1",
     "glory ",
     "one friday fights",
@@ -227,13 +301,22 @@
     "judo",
     "ijf"
    ]
+  },
+  "karate": {
+   "taekwondo": [
+    "taekwondo",
+    "tae kwon",
+    "kukkiwon",
+    "poomsae"
+   ]
   }
  },
  "fallback": {
   "bjj": "culture",
   "mma": "news",
   "striking": "boxing",
-  "wrestling": "wrestling"
+  "wrestling": "wrestling",
+  "karate": "karate"
  },
  "route": [
   {
@@ -244,6 +327,14 @@
     "jiu jitsu",
     "adcc",
     "ibjjf"
+   ]
+  },
+  {
+   "sport": "karate",
+   "words": [
+    "karate",
+    "taekwondo",
+    "tae kwon"
    ]
   },
   {
@@ -280,7 +371,8 @@
     "bare-knuckle",
     "jake paul",
     "mayweather",
-    "ksi "
+    "ksi ",
+    "muaythai"
    ]
   }
  ]

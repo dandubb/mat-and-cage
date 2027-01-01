@@ -25,6 +25,11 @@
    "https://www.sherdog.com/news/news/Islam-Makhachev-to-face-Jason-Jackson-in-RAF-17-wrestling-headliner-204166",
    "https://www.win-magazine.com/2026/12/28/one-match-two-winners-larkin-bassett-deliver-powerful-lesson-in-sportsmanship/",
    "https://www.britishjudo.org.uk/2026-british-champions-crowned-in-nottingham/"
+  ],
+  "karate": [
+   "https://www.mastkd.com/2026/12/india-to-host-world-taekwondo-grand-prix-challenge-in-2027/",
+   "https://www.wkf.net/news-center/article/!/3399/wkf-president-antonio-espinos-joins-italian-sports-minister-andrea-abodi-to-launch-preparations-for-2027-world-championships",
+   "https://www.mastkd.com/2026/12/canada-open-g2-2027-vancouver-welcomes-the-global-taekwondo-community/"
   ]
  },
  "picksUntil": "2027-01-08",
@@ -108,6 +113,30 @@
   "britishjudo": {
    "n": "British Judo",
    "h": "https://www.britishjudo.org.uk/"
+  },
+  "ifma": {
+   "n": "IFMA",
+   "h": "https://muaythai.sport/"
+  },
+  "onefc": {
+   "n": "ONE Championship",
+   "h": "https://www.onefc.com/"
+  },
+  "mastkd": {
+   "n": "MASTKD",
+   "h": "https://www.mastkd.com/"
+  },
+  "britishtkd": {
+   "n": "British Taekwondo",
+   "h": "https://www.britishtaekwondo.org.uk/"
+  },
+  "francsjeux": {
+   "n": "Francs Jeux",
+   "h": "https://www.francsjeux.com/"
+  },
+  "wkf": {
+   "n": "World Karate Federation",
+   "h": "https://www.wkf.net/news-center"
   }
  },
  "results": [
@@ -237,6 +266,12 @@
    "headline": "Stanford wins the Midlands team title",
    "deck": "See the final standings and every medal match from one of college wrestling’s big holiday tournaments.",
    "until": "2027-01-08"
+  },
+  "karate": {
+   "u": "https://www.wkf.net/news-center/article/!/3397/karate-advances-in-the-evaluation-process-of-sports-programme-brisbane-2032-olympic-games",
+   "headline": "Karate is still in the running for the 2032 Olympics",
+   "deck": "It is one of nine candidates being weighed against nine current disciplines for Brisbane. The IOC decides in April.",
+   "until": "2027-01-15"
   }
  }
 }
