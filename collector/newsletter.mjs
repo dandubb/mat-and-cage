@@ -21,7 +21,7 @@ export function email(i, events, { logo = 'https://matandcage.com/assets/logo-em
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:20px 8px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;background:#ffffff;">
 <tr><td style="background:#ffcf1a;padding:22px 28px 20px;"><a href="https://matandcage.com/"><img src="${logo}" alt="Mat &amp; Cage" width="250" style="display:block;border:0;width:250px;height:auto;"></a>
-<h1 style="${HEAD}font-size:60px;color:#111;padding-top:16px;">The Warm-Up</h1><p style="${TEXT}font-weight:700;">${esc(fmt(i.date, { weekday: 'long', month: 'long', day: 'numeric' }))}. Your week in martial arts, in ${mins} minutes.</p></td></tr>
+<h1 style="${HEAD}font-size:52px;color:#111;padding-top:16px;">Mat &amp; Cage Weekly</h1><p style="${TEXT}font-weight:700;">${esc(fmt(i.date, { weekday: 'long', month: 'long', day: 'numeric' }))}. Your week in martial arts, in ${mins} minutes.</p></td></tr>
 ${row(`<p style="${TEXT}font-size:18px;">${esc(i.intro)}</p>`)}
 ${i.sponsor ? row(`<div style="border:2px solid #111;padding:16px;"><p style="${TEXT}font-size:14px;color:#555;">Sponsored by ${esc(i.sponsor.name)}</p><p style="${TEXT}">${esc(i.sponsor.text)} ${a(i.sponsor.url, 'Learn more')}</p></div>`) : ''}
 ${row(h2('The main card'))}
