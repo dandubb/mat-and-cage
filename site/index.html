@@ -155,6 +155,7 @@ a[target=_blank]::after{content:" (opens in a new tab)";position:absolute;width:
   </svg>
 </div></section>
 <div class="w"><div class="picks" id="picks"></div>
+<article class="own" id="fea" hidden><svg viewBox="-216 -216 432 432" aria-hidden="true"><use href="#mc"/></svg><div><h2><a id="ft"></a></h2><p id="fx"></p></div><a class="go" id="fg">Read the feature</a></article>
 <article class="own" id="own" hidden><svg viewBox="-216 -216 432 432" aria-hidden="true"><use href="#mc"/></svg><div><h2><a id="ot"></a></h2><p id="ox"></p></div><a class="go" id="og">Read the guide</a></article></div>
 </div>
 
@@ -279,7 +280,7 @@ SUB={mma:{ufc:'UFC',leagues:'Other leagues',news:'More news'},bjj:{competition:'
 ART={mma:'cageart',bjj:'gi',striking:'ring',wrestling:'circle',taekwondo:'boards'},
 BELT={white:['#fbfbf8','#c3c3bd','#111'],blue:['#2f8fe8','#1c62a8','#111'],purple:['#6b3fa0','#472a70','#111'],brown:['#6b4226','#472a17','#111'],black:['#111','#3d3d3d','#d3202b']},
 md=d=>when(d).toLocaleDateString('en-US',{month:'short',day:'numeric'});
-let A=[],C={},E=[],G=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set,langs=false;
+let A=[],C={},E=[],G=[],F=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set,langs=false;
 try{saved=new Set(JSON.parse(localStorage.getItem('mc-saved')||localStorage.getItem('bash-saved')||'[]'));langs=localStorage.getItem('mc-langs')==='1'}catch{}
 const src=s=>C.sources[s]?.n||s,
 sec=()=>{const h=location.hash.slice(1);return S[h]||who()||SUB[h.split('-')[0]]?.[h.split('-')[1]]?h:'home'},
@@ -302,6 +303,7 @@ function front(){
   const p=live(C.picksUntil)?(C.picks[k]||[]).map(u=>A.find(x=>x.u===u)).filter(x=>x&&x!==a&&reads(x)):[];
   for(const x of T)if(p.length<3&&x!==a&&!p.includes(x)&&!p.some(y=>y.c===x.c))p.push(x);
   $('picks').innerHTML=p.slice(0,3).map(x=>`<article><h2><a href="${url(x.u)}" lang="${esc(x.l)}">${esc(x.t)}</a></h2>${x.x?`<p>${esc(x.x)}</p>`:''}<p class="meta">${meta(x)}</p></article>`).join('');
+  const ft=F.find(x=>!sp||x.sp===sp);$('fea').hidden=!ft;if(ft){$('ft').textContent=ft.t;$('fx').textContent=ft.x;$('ft').href=$('fg').href=`features/${ft.id}.html`}
   $('own').hidden=!!sp||!G[0];if(G[0]){$('ot').textContent=G[0].t;$('ox').textContent=G[0].x;$('ot').href=$('og').href=`guides/${G[0].id}.html`}
   const J=A.filter(a=>a.sp==='bjj'&&a.l==='en'),seen=p.concat(a);
   $('th').textContent=sp?'Take this to class':'From the mats';$('tm').hidden=!!sp;
@@ -369,6 +371,7 @@ $('more').addEventListener('click',()=>{n+=20;feed()});
 addEventListener('hashchange',()=>{n=20;if(sec()==='events'||sec()==='athletes'||who()){$('q').value='';$('src').value=''}profile();front();side();feed();scrollTo(0,0)});
 (async()=>{
   fetch('data/guides.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(g=>{G=g;if(A.length)front()}).catch(()=>{});
+  fetch('data/features.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(g=>{F=g;if(A.length)front()}).catch(()=>{});
   try{[A,C,E,P]=await Promise.all(['articles','site','events','athletes'].map(f=>fetch(`data/${f}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()})))}
   catch{$('front').hidden=$('tech').hidden=true;$('feed').innerHTML='<p class="none">Stories didn’t load. Reload the page to try again.</p>';return}
   $('updated').textContent='Updated '+new Date(C.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});

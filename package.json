@@ -5,6 +5,7 @@
   "scripts": {
     "collect": "node collector/collect.mjs",
     "guide": "node collector/guide.mjs",
+    "feature": "node collector/feature.mjs",
     "test": "node --test",
     "start": "npx --yes serve site"
   },

@@ -37,6 +37,10 @@ Feed options: `section` fixes the section, `mixed` sorts a promotion that runs s
 
 `collector/guide.mjs` writes `site/guides/<Friday>.html` on every update, from the calendar, results and story archive. It uses no AI. A new edition opens each Friday (US Eastern) and covers ten days; older editions stay as they were. It is only as good as `events.json` and the `results` in `site.json`, so keep those current. Run it by hand with `npm run guide`.
 
+## Features
+
+Written features are published only after the owner approves the draft. This repository is public, so never commit an unapproved draft. Save the approved text as JSON outside the repository (format at the top of `collector/feature.mjs`), then run `npm run feature -- /path/to/feature.json`. It makes the page, the features list and the home page spot.
+
 ## Ground rules
 
 Headlines link to the original story. The site does not copy article text or photos. Check each outlet's terms before launch and remove any outlet that asks.

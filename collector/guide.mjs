@@ -57,7 +57,7 @@ export function build({ events, results, articles, athletes, sources }, from) {
   return { id: from, title, deck, body };
 }
 
-const head = (title, deck, path) => `<!DOCTYPE html>
+const head = (title, deck, path, dir) => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -65,13 +65,21 @@ const head = (title, deck, path) => `<!DOCTYPE html>
 <title>${esc(title)} | Mat &amp; Cage</title>
 <meta name="description" content="${esc(deck)}">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="canonical" href="${SITE}/guides/${path}">
-<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(deck)}"><meta property="og:type" content="article"><meta property="og:url" content="${SITE}/guides/${path}"><meta property="og:image" content="${SITE}/assets/banner.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="${SITE}/${dir}/${path}">
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(deck)}"><meta property="og:type" content="article"><meta property="og:url" content="${SITE}/${dir}/${path}"><meta property="og:image" content="${SITE}/assets/banner.png"><meta name="twitter:card" content="summary_large_image">
 `;
 /** Wraps a guide in the same header and footer as the contact page. */
-export function page(shell, { title, deck, body }, path) {
+export function page(shell, { title, deck, body }, path, dir = 'guides') {
   const rest = shell.slice(shell.indexOf('<link rel="icon"')), cut = rest.indexOf('<main>'), end = rest.indexOf('</main>');
-  return head(title, deck, path) + rest.slice(0, cut) + `<main>\n<div class="band"><div class="w"><h1>${esc(title)}</h1><p>${esc(deck)}</p></div></div>\n<div class="w text">\n${body}\n</div>\n` + rest.slice(end);
+  return head(title, deck, path, dir) + rest.slice(0, cut) + `<main>\n<div class="band"><div class="w"><h1>${esc(title)}</h1><p>${esc(deck)}</p></div></div>\n<div class="w text">\n${body}\n</div>\n` + rest.slice(end);
+}
+
+export async function writeSitemap() {
+  const at = p => new URL('../site/' + p, import.meta.url), ids = async f => JSON.parse(await readFile(at(`data/${f}.json`), 'utf8').catch(() => '[]')).map(x => `${f}/${x.id}.html`);
+  const [g, f] = [await ids('guides'), await ids('features')];
+  const paths = ['', 'contact.html', 'privacy.html', 'guides/index.html', ...g, ...(f.length ? ['features/index.html', ...f] : [])];
+  await writeFile(at('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paths.map(p => `<url><loc>${SITE}/${p}</loc></url>`).join('')}</urlset>\n`);
+  await writeFile(at('robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 }
 
 export async function writeGuide(data, now = new Date()) {
@@ -85,8 +93,7 @@ export async function writeGuide(data, now = new Date()) {
   await writeFile(at(`guides/${g.id}.html`), page(shell, { ...g, body: g.body + '\n' + note }, g.id + '.html'));
   await writeFile(at('guides/index.html'), page(shell, { title: 'Fight guides', deck: 'The week’s fights, results and most talked-about names, every Friday.', body: `<ul class="plain">${guides.map(x => `<li><strong><a href="guides/${x.id}.html">${esc(x.t)}</a></strong><span>${esc(x.x)}</span></li>`).join('')}</ul>` }, 'index.html'));
   await writeFile(at('data/guides.json'), JSON.stringify(guides, null, 1) + '\n');
-  await writeFile(at('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', 'contact.html', 'privacy.html', 'guides/index.html', ...guides.map(x => `guides/${x.id}.html`)].map(p => `<url><loc>${SITE}/${p}</loc></url>`).join('')}</urlset>\n`);
-  await writeFile(at('robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+  await writeSitemap();
   return g;
 }
 
