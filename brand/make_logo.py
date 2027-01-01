@@ -68,3 +68,18 @@ print(lockup('mat-and-cage-logo'))
 lockup('mat-and-cage-black', (K, W)); lockup('mat-and-cage-white', (W, K))
 icon('mat-and-cage-icon'); icon('mat-and-cage-favicon', small=True)
 banner('mat-and-cage-banner')
+
+def emblem(name='mat-and-cage-emblem', S=440):
+    """Round M&C mark used in the site's illustrations, the profile picture and the home-screen icon. Returns the drawing, centred on 0,0."""
+    cap, base, r = 158, 79, 188
+    m, mr = word('M', 0, base, cap); c, cr = word('C', 0, base, cap)
+    bs, bw = .78, 220 * .78                       # belt ampersand
+    lap = 20                                      # how far the belt covers each letter
+    total = mr + cr + bw - 2 * lap - 14; x = -total / 2
+    m, mr = word('M', x, base, cap); bx = mr - lap - 4; c, cr = word('C', bx + bw - lap - 10, base, cap)
+    seam = (bx + 113 * bs) * .93
+    d = f'<circle r="214" fill="{K}"/><circle r="203" fill="{W}"/><circle r="{r}" fill="{Y}"/>' \
+        f'<path d="M{seam:.1f} {-(r*r-seam*seam)**.5:.1f}A{r} {r} 0 0 1 {seam:.1f} {(r*r-seam*seam)**.5:.1f}Z" fill="{K}"/>' \
+        f'<g transform="scale(.93)"><path d="{m}" fill="{K}"/><path d="{c}" fill="{W}"/>{belt(round(bx,1), round(-125*bs,1), bs, R, W, W)}</g>'
+    svg(name, S, S, f'<g transform="translate({S/2:g} {S/2:g})">{d}</g>', 'M&amp;C'); return d
+emblem()

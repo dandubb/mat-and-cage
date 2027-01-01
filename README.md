@@ -39,6 +39,6 @@ Headlines link to the original story. The site does not copy article text or pho
 
 ## Logo
 
-`brand/logo/` has the full logo, icon, favicon, one-color black and white versions, and a link-preview banner, each as SVG and PNG. `brand/make_logo.py` redraws the SVGs.
+`brand/logo/` has the full logo, the round M&C mark used in the illustrations (`mat-and-cage-emblem`), icon, favicon, one-color black and white versions, and a link-preview banner, each as SVG and PNG. `brand/make_logo.py` redraws the SVGs.
 
 Colors: mat yellow `#ffcf1a`, cage black `#111111`, belt red `#d3202b`, white. Lettering: Sofia Sans Extra Condensed Black (SIL Open Font License).
