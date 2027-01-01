@@ -53,6 +53,43 @@
    "url": "https://jitsmagazine.com/feed/",
    "lang": "en",
    "sport": "bjj"
+  },
+  {
+   "source": "boxingnews",
+   "url": "https://www.boxingnewsonline.net/feed/",
+   "lang": "en",
+   "sport": "striking"
+  },
+  {
+   "source": "boxinginsider",
+   "url": "https://www.boxinginsider.com/feed/",
+   "lang": "en",
+   "sport": "striking"
+  },
+  {
+   "source": "fightmag",
+   "url": "https://www.fightmag.com/feed/",
+   "lang": "en",
+   "sport": "striking"
+  },
+  {
+   "source": "win",
+   "url": "https://www.win-magazine.com/feed/",
+   "lang": "en",
+   "sport": "wrestling"
+  },
+  {
+   "source": "mattalk",
+   "url": "https://mattalkonline.substack.com/feed",
+   "lang": "en",
+   "sport": "wrestling"
+  },
+  {
+   "source": "britishjudo",
+   "url": "https://www.britishjudo.org.uk/feed/",
+   "lang": "en",
+   "sport": "wrestling",
+   "section": "judo"
   }
  ],
  "skip": [
@@ -68,7 +105,12 @@
   "betting",
   "how to watch",
   "chatbot",
-  "parody"
+  "parody",
+  "invitation to tender",
+  "support and advice",
+  "vacancy",
+  "dan grade promotions",
+  "vote here"
  ],
  "hold": [
   "arrest",
@@ -155,19 +197,6 @@
    ]
   },
   "mma": {
-   "crossover": [
-    "boxing",
-    "boxer",
-    "kickboxing",
-    "k-1",
-    "muay thai",
-    " raf ",
-    "wrestling",
-    "bkfc",
-    "bare-knuckle",
-    "jake paul",
-    "mayweather"
-   ],
    "leagues": [
     "pfl",
     "mvp",
@@ -188,17 +217,77 @@
     "dana white",
     "meta apex"
    ]
+  },
+  "striking": {
+   "kick": [
+    "kickbox",
+    "muay thai",
+    "k-1",
+    "glory ",
+    "one friday fights",
+    "wfl"
+   ]
+  },
+  "wrestling": {
+   "judo": [
+    "judo",
+    "ijf"
+   ]
   }
  },
  "fallback": {
   "bjj": "culture",
-  "mma": "news"
+  "mma": "news",
+  "striking": "boxing",
+  "wrestling": "wrestling"
  },
- "bjjWords": [
-  "bjj",
-  "jiu-jitsu",
-  "jiu jitsu",
-  "adcc",
-  "ibjjf"
+ "route": [
+  {
+   "sport": "bjj",
+   "words": [
+    "bjj",
+    "jiu-jitsu",
+    "jiu jitsu",
+    "adcc",
+    "ibjjf"
+   ]
+  },
+  {
+   "sport": "wrestling",
+   "words": [
+    " raf ",
+    " raf’s",
+    "wrestling match",
+    "freestyle wrestling",
+    "greco",
+    "judo"
+   ]
+  },
+  {
+   "sport": "mma",
+   "words": [
+    "pfl",
+    "mvp mma",
+    "mvp’s",
+    "mvp ceo",
+    "rizin",
+    "oktagon"
+   ]
+  },
+  {
+   "sport": "striking",
+   "words": [
+    "boxing",
+    "boxer",
+    "kickbox",
+    "muay thai",
+    "k-1",
+    "bkfc",
+    "bare-knuckle",
+    "jake paul",
+    "mayweather",
+    "ksi "
+   ]
+  }
  ]
 }

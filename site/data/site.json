@@ -15,6 +15,16 @@
    "https://www.bjjee.com/bjj-news/mica-galvao-to-skip-cji-3-amid-legal-case-involving-his-father/",
    "https://www.flograppling.com/articles/16703468-europeu-2027-torneio-alcanca-capacidade-maxima-em-portugal",
    "https://www.bjjee.com/bjj-news/ufc-bjj-15-books-deiveson-figueiredo-vs-brandon-moreno/"
+  ],
+  "striking": [
+   "https://www.fightmag.com/boxing-kazuto-ioka-vs-reymart-gaballo-live-results/",
+   "https://boxingnewsonline.net/news/benavidez-on-usyk-calling-him-out/",
+   "https://www.mmanews.com/article/k-1-world-max-2026-results-jones-coliseu-buakaw-farewell"
+  ],
+  "wrestling": [
+   "https://www.sherdog.com/news/news/Islam-Makhachev-to-face-Jason-Jackson-in-RAF-17-wrestling-headliner-204166",
+   "https://www.win-magazine.com/2026/12/28/one-match-two-winners-larkin-bassett-deliver-powerful-lesson-in-sportsmanship/",
+   "https://www.britishjudo.org.uk/2026-british-champions-crowned-in-nottingham/"
   ]
  },
  "picksUntil": "2027-01-08",
@@ -74,6 +84,30 @@
   "bjjheroes": {
    "n": "BJJ Heroes",
    "h": "https://www.bjjheroes.com/"
+  },
+  "boxingnews": {
+   "n": "Boxing News",
+   "h": "https://boxingnewsonline.net/"
+  },
+  "boxinginsider": {
+   "n": "Boxing Insider",
+   "h": "https://www.boxinginsider.com/"
+  },
+  "fightmag": {
+   "n": "FIGHTMAG",
+   "h": "https://www.fightmag.com/"
+  },
+  "win": {
+   "n": "WIN Magazine",
+   "h": "https://www.win-magazine.com/"
+  },
+  "mattalk": {
+   "n": "Mat Talk Online",
+   "h": "https://mattalkonline.substack.com/"
+  },
+  "britishjudo": {
+   "n": "British Judo",
+   "h": "https://www.britishjudo.org.uk/"
   }
  },
  "results": [
@@ -88,6 +122,15 @@
    "h": "https://cagesidepress.com/2026/12/30/super-rizin-6-full-results/"
   },
   {
+   "n": "Tokyo boxing",
+   "d": "2026-12-31",
+   "sp": "striking",
+   "r": [
+    "Reymart Gaballo stopped Kazuto Ioka"
+   ],
+   "h": "https://www.fightmag.com/boxing-kazuto-ioka-vs-reymart-gaballo-live-results/"
+  },
+  {
    "n": "Oktagon 100",
    "d": "2026-12-29",
    "sp": "mma",
@@ -95,6 +138,24 @@
     "Makhmud Muradov def. Krzysztof Jotko, decision"
    ],
    "h": "https://cagesidepress.com/2026/12/29/oktagon-100-full-results/"
+  },
+  {
+   "n": "Midlands Championships",
+   "d": "2026-12-30",
+   "sp": "wrestling",
+   "r": [
+    "Stanford, men’s team title"
+   ],
+   "h": "https://www.win-magazine.com/2026/12/31/midlands-championships-medal-match-results/"
+  },
+  {
+   "n": "K-1 World MAX",
+   "d": "2026-12-29",
+   "sp": "striking",
+   "r": [
+    "Jones Coliseu won the title"
+   ],
+   "h": "https://www.mmanews.com/article/k-1-world-max-2026-results-jones-coliseu-buakaw-farewell"
   },
   {
    "n": "CFFC BJJ 19",
@@ -163,6 +224,18 @@
    "headline": "White belts can’t use the straight foot lock from January 1",
    "deck": "The IBJJF’s 2027 rulebook makes it illegal for adult and master white belts, and for 16- and 17-year-olds at any belt. Academies can still teach it.",
    "belt": "white",
+   "until": "2027-01-08"
+  },
+  "striking": {
+   "u": "https://www.fightmag.com/inoue-announces-2027-as-final-chapter-of-his-career/",
+   "headline": "Naoya Inoue says 2027 is his last year in boxing",
+   "deck": "He moves up to featherweight on March 9, when he challenges Bruce Carrington for the WBC title in Tokyo.",
+   "until": "2027-01-10"
+  },
+  "wrestling": {
+   "u": "https://www.win-magazine.com/2026/12/31/midlands-championships-medal-match-results/",
+   "headline": "Stanford wins the Midlands team title",
+   "deck": "See the final standings and every medal match from one of college wrestling’s big holiday tournaments.",
    "until": "2027-01-08"
   }
  }

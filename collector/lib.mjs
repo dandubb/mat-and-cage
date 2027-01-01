@@ -40,11 +40,15 @@ export function triage(a, cfg) {
   if (has(t, cfg.hold)) return 'hold';
   return 'publish';
 }
-/** Which sport and section a story belongs to. MMA outlets' jiu-jitsu stories go to the jiu-jitsu section. */
+/** Which sport and section a story belongs to. `route` moves a story when its headline names another sport. */
 export function place(a, cfg, feed) {
-  const t = ` ${a.t.toLowerCase()} `, sp = feed.sport === 'mma' && has(t, cfg.bjjWords) ? 'bjj' : feed.sport;
-  if (feed.section) return { sp, c: feed.section };
-  const rules = cfg.sections[sp];
+  const t = ` ${a.t.toLowerCase().replace(/'/g, '’')} `;
+  // Outlets that cover one sport keep their own stories, except jiu-jitsu outlets writing about judo or wrestling.
+  const routed = feed.sport === 'mma' ? cfg.route.find(r => has(t, r.words))
+    : feed.sport === 'bjj' && !has(t, cfg.route[0].words) && !t.includes('mma') ? cfg.route.find(r => r.sport === 'wrestling' && has(t, r.words)) : null;
+  const sp = routed?.sport ?? feed.sport;
+  if (feed.section && sp === feed.sport) return { sp, c: feed.section };
+  const rules = cfg.sections[sp] ?? {};
   return { sp, c: Object.keys(rules).find(k => has(t, rules[k])) ?? cfg.fallback[sp] };
 }
 

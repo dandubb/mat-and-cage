@@ -1,6 +1,6 @@
 # Mat & Cage
 
-A static news site plus a collector that reads MMA and BJJ outlets' RSS feeds and adds new stories to a growing archive.
+A static news site plus a collector that reads MMA, jiu-jitsu, boxing, wrestling and judo outlets' RSS feeds and adds new stories to a growing archive.
 
 ## Put it online
 
@@ -23,7 +23,7 @@ Optional AI summaries: add a repository secret called `ANTHROPIC_API_KEY`. Witho
 | File | What it controls |
 | --- | --- |
 | `collector/feeds.json` | Feeds, words that skip a story, words that hold it for review, sport and section keywords |
-| `site/data/site.json` | Lead stories and top picks for Home, MMA and Jiu-jitsu, results, source names |
+| `site/data/site.json` | Lead stories and top picks for Home and each sport, results, source names |
 | `site/data/events.json` | The events calendar, one per line, in date order. `k`: `enter` or `watch`. `m`: 1 for major events shown on the front page |
 | `site/data/athletes.json` | Athlete profiles, UFC champions (`ufc`) and title holders. `k` lists the lowercase names that link news stories to the profile. Update `checked` when you refresh records |
 | `site/data/articles.json` | The story archive, one per line |

@@ -27,6 +27,13 @@ test('sorts into sport and section', () => {
   assert.deepEqual(place({ t: 'RIZIN Books Hawaii Show' }, cfg, mma), { sp: 'mma', c: 'leagues' });
   assert.deepEqual(place({ t: 'Veteran Announces Retirement' }, cfg, mma), { sp: 'mma', c: 'news' });
   assert.equal(place({ t: 'UFC BJJ 15 Adds Two Matches' }, cfg, mma).sp, 'bjj');
+  assert.deepEqual(place({ t: 'Champion Signs For RAF 19 Main Event' }, cfg, mma), { sp: 'wrestling', c: 'wrestling' });
+  assert.deepEqual(place({ t: 'Jake Paul Returns To Boxing' }, cfg, mma), { sp: 'striking', c: 'boxing' });
+  assert.deepEqual(place({ t: 'K-1 World MAX Results' }, cfg, mma), { sp: 'striking', c: 'kick' });
+  assert.deepEqual(place({ t: 'Jake Paul’s MVP Signs PFL Champion' }, cfg, mma), { sp: 'mma', c: 'leagues' });
+  assert.deepEqual(place({ t: 'Olympic Judoka Retires' }, cfg, bjj), { sp: 'wrestling', c: 'judo' });
+  assert.deepEqual(place({ t: 'BJJ Coach Says Judo Helps' }, cfg, bjj).sp, 'bjj');
+  assert.deepEqual(place({ t: 'National Randori Dates Announced' }, cfg, { sport: 'wrestling', section: 'judo' }), { sp: 'wrestling', c: 'judo' });
 });
 test('merge keeps the archive, skips repeats, joins the same story', () => {
   const d = '2026-12-31T00:00:00Z', old = { u: 'https://a/1', t: 'Gordon Ryan Returns Against Felipe Pena In Austin', d, s: 'a', l: 'en' };
