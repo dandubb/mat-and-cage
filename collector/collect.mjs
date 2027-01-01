@@ -12,7 +12,7 @@ for (const f of cfg.feeds) {
   try {
     const r = await fetch(f.url, { headers: { 'user-agent': 'MatAndCage/1.0 (+https://matandcage.com)' }, signal: AbortSignal.timeout(20000) });
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    const items = parseFeed(await r.text()).filter(i => !known.has(i.u));
+    const items = parseFeed(await r.text()).filter(i => !known.has(i.u) && Date.now() - new Date(i.d) < 90 * 864e5); // some feeds go back years
     ok++;
     let kept = 0;
     for (const i of items) {
