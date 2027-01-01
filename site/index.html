@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mat &amp; Cage</title>
+<meta name="claude:search" content="Mat &amp; Cage is a combat sports news site covering MMA and Brazilian jiu-jitsu. It gathers headlines from many outlets and links to each original story. Readers browse MMA and BJJ sections, search, save stories, use an events calendar, and check UFC champions, title holders and athlete records. Yellow mat and black cage look, with a red belt ampersand logo. Also: MMA news hub, BJJ news aggregator, fight calendar.">
+<meta name="description" content="MMA and jiu-jitsu news, events, results and records in one place.">
+<meta property="og:title" content="Mat &amp; Cage">
+<meta property="og:description" content="MMA and jiu-jitsu news, events, results and records in one place.">
+<meta property="og:image" content="assets/banner.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#111,#f4f4f1);--soft:light-dark(#555,#b5b5b0);--line:light-dark(#d9d9d6,#383836);--mat:#ffcf1a;--gi:#1b4fd0;--link:light-dark(#1b4fd0,#8fb0ff);--red:#d3202b;--head:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.w{max-width:1272px;margin:auto;padding-inline:16px}
+ul{list-style:none;margin:0;padding:0}[hidden]{display:none!important}
+.meta{font-size:15px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:18px;font-weight:600;line-height:1.25}.logo:hover{text-decoration:none}.logo img{height:78px;width:auto;display:block}
+.top .meta{text-align:right}
+.belt{background:#111;color:#fff;position:sticky;top:0;z-index:5;box-shadow:inset 0 5px #111,inset 0 6px #444,inset 0 -5px #111,inset 0 -6px #444}
+.belt .w{display:flex;padding-right:0}
+.belt nav{display:flex;overflow-x:auto;flex:1;scrollbar-width:none}
+.belt nav a{flex:none;padding:0 14px;min-height:56px;display:flex;align-items:center;font-weight:600}
+.belt nav a:first-child{margin-left:-14px}
+.belt nav a[aria-current]{box-shadow:inset 0 -6px var(--mat)}
+.bar{flex:none;background:var(--red);border-inline:10px solid #fff;margin-right:28px;display:flex;align-items:center;padding-inline:10px}
+.bar input{width:190px;height:44px;border:0;background:none;color:#fff}.bar input::placeholder{color:#fff;opacity:1}
+.bar input:focus-visible{outline-color:#fff;outline-offset:-3px}
+@media(max-width:860px){.logo img{height:62px}.belt .w{flex-wrap:wrap;padding-right:16px}.belt nav{flex:1 0 100%}.bar{width:100%;margin:0 0 10px}.bar input{width:100%}.belt{position:static}}
+@media(max-width:430px){.top .meta,.logo span{display:none}}
+.sub{border-bottom:1px solid var(--line)}.sub .w{display:flex;align-items:center;gap:22px;overflow-x:auto;scrollbar-width:none}.sub b{font:900 36px/1 var(--head);padding-block:12px;flex:none}.sub a{flex:none;min-height:52px;display:flex;align-items:center;font-weight:600}.sub a[aria-current]{box-shadow:inset 0 -4px var(--red)}
+</style>
+<header>
+  <div class="w top">
+    <a class="logo" href="#home"><img src="assets/logo.svg" alt="Mat &amp; Cage" width="1162" height="280"><span>MMA and<br>jiu-jitsu news</span></a>
+    <p class="meta" id="updated"></p>
+  </div>
+  <div class="belt"><div class="w">
+    <nav id="nav" aria-label="Sections"></nav>
+    <div class="bar"><input id="q" type="search" placeholder="Search stories" aria-label="Search stories"></div>
+  </div></div>
+  <nav class="sub" id="sub" aria-label="In this section" hidden></nav>
+</header>
+
+<style>
+.lead{background:var(--mat);color:#111;overflow:hidden;background-image:linear-gradient(90deg,#0002 2px,transparent 2px),linear-gradient(#0002 2px,transparent 2px);background-size:220px 220px;background-position:50% 60px}
+.lead .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;min-height:470px}
+.lead div div{align-self:center;padding-block:36px}
+.lead h1{font-size:clamp(44px,5.6vw,76px);font-weight:900;line-height:.95}
+.lead.cage{background:#111;color:#fff}.lead.cage .meta{color:#fff}.lead.cage .go{background:var(--mat);color:#111}.lead.cage :focus-visible{outline-color:#fff}
+.lead p{font-size:19px;margin-top:16px;max-width:34em}.lead .meta{font-size:16px}.lead:not(.cage) .meta{color:#111}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;margin-top:20px;background:#111;color:#fff;font-weight:700}
+.lead svg{align-self:end;width:100%;height:100%;min-height:470px;display:block;overflow:visible}
+#cageart{clip-path:inset(0 -100vw 0 -24px)}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.picks article{padding:22px 24px 24px 0}.picks article+article{padding-left:24px;border-left:1px solid var(--line)}
+.picks h2{font-size:28px;margin-bottom:8px}
+@media(max-width:640px){.lead .w{grid-template-columns:minmax(0,1fr);gap:0}.lead div div{padding-bottom:12px}.lead svg{height:260px;min-height:0}.lead #cageart{height:320px;clip-path:none}.picks{grid-template-columns:minmax(0,1fr)}.picks article,.picks article+article{padding:16px 0;border-left:0}.picks article+article{border-top:1px solid var(--line)}}
+</style>
+<main>
+<div id="front">
+<section class="lead" id="lead" aria-label="Lead story"><div class="w">
+  <div><h1><a id="lh" href="#"></a></h1><p id="ld"></p><p class="meta" id="lm"></p><a class="go" id="lg" href="#">Read the story</a></div>
+  <svg viewBox="0 0 640 540" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Illustration of a fight cage corner with the Mat &amp; Cage belt on the canvas" id="cageart">
+    <defs>
+      <pattern id="fence" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 0L44 44M44 0L0 44" stroke="#000" stroke-width="8"/><path d="M0 0L44 44M44 0L0 44" stroke="#a9a9a4" stroke-width="4"/></pattern>
+      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111"/><stop offset="1" stop-color="#4a3c12"/></linearGradient>
+      <linearGradient id="padr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8434c"/><stop offset=".45" stop-color="#d3202b"/><stop offset="1" stop-color="#7f1018"/></linearGradient>
+      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0b000"/><stop offset=".5" stop-color="#ffcf1a"/></linearGradient>
+    </defs>
+    <path d="M-60 0H1400V400H-60Z" fill="url(#haze)"/>
+    <path d="M70 0H130L300 380H-60ZM300 0H350L470 380H180ZM530 0H590L760 380H400Z" fill="url(#beam)" opacity=".5"/>
+    <g fill="#fff"><rect x="66" y="-6" width="68" height="16" rx="5"/><rect x="292" y="-6" width="68" height="16" rx="5"/><rect x="526" y="-6" width="68" height="16" rx="5"/></g>
+    <g fill="#0b0b0b"><path d="M-60 400V300Q-30 262 0 300Q24 256 58 298Q84 262 116 296Q146 254 178 298Q206 266 236 298Q266 256 298 296Q326 264 356 298Q386 258 416 298Q446 266 476 296Q506 256 538 298Q566 264 598 296Q626 260 660 298Q690 262 720 298Q760 262 800 298L1400 300V400Z"/></g>
+    <g transform="matrix(1 -.14 0 1 0 0)"><path d="M-60 138H424V446H-60Z" fill="url(#fence)"/></g>
+    <g transform="matrix(1 .22 0 1 0 0)"><path d="M424 -13H1400V294H424Z" fill="url(#fence)"/></g>
+    <path d="M-60 404L424 346L1400 563V800H-60Z" fill="url(#floor)"/>
+    <path d="M-60 404L424 346L1400 563V589L424 368L-60 430Z" fill="#111"/><path d="M-60 430L424 368L1400 589V603L424 378L-60 444Z" fill="#000" opacity=".28"/>
+    <path d="M-60 142L424 76L1400 293" fill="none" stroke="#7f1018" stroke-width="44"/><path d="M-60 137L424 71L1400 288" fill="none" stroke="#d3202b" stroke-width="34"/><path d="M-60 127L424 61L1400 278" fill="none" stroke="#f0666e" stroke-width="5"/>
+    <path d="M120 108V126M262 88V108M560 96V114" stroke="#7f1018" stroke-width="4"/>
+    <rect x="394" y="42" width="60" height="338" rx="12" fill="url(#padr)"/><path d="M394 128H454M394 214H454M394 300H454" stroke="#7f1018" stroke-width="4"/><path d="M408 54V368" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="300" cy="496" rx="214" ry="58" fill="none" stroke="#111" stroke-width="7"/>
+    <g transform="matrix(1 0 -.25 .42 212 440)"><g transform="translate(0 0) scale(1)" fill="none" stroke-linejoin="round"><path d="M196 232L74 96C46 64 58 24 98 24C138 24 148 66 116 92" stroke="#111" stroke-width="50"/><path d="M196 232L74 96C46 64 58 24 98 24C138 24 148 66 116 92" stroke="#d3202b" stroke-width="37"/><path d="M196 232L74 96C46 64 58 24 98 24C138 24 148 66 116 92" stroke="#fff" stroke-width="25"/><path d="M196 232L74 96C46 64 58 24 98 24C138 24 148 66 116 92" stroke="#d3202b" stroke-width="20"/><path d="M116 92L66 130C18 166 34 226 88 226C138 226 172 190 186 134" stroke="#111" stroke-width="50"/><path d="M116 92L66 130C18 166 34 226 88 226C138 226 172 190 186 134" stroke="#d3202b" stroke-width="37"/><path d="M116 92L66 130C18 166 34 226 88 226C138 226 172 190 186 134" stroke="#fff" stroke-width="25"/><path d="M116 92L66 130C18 166 34 226 88 226C138 226 172 190 186 134" stroke="#d3202b" stroke-width="20"/><path d="M120 89L112 95" stroke="#d3202b" stroke-width="37"/><path d="M122 87L110 97" stroke="#fff" stroke-width="25"/><path d="M124 85L108 98" stroke="#d3202b" stroke-width="20"/></g></g>
+  </svg>
+  <svg viewBox="0 0 640 540" preserveAspectRatio="xMinYMin slice" role="img" aria-label="Illustration of a blue gi jacket tied with a belt" id="gi" hidden style="--belt:#111;--edge:#3d3d3d;--tip:#d3202b">
+    <defs>
+      <pattern id="weave" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 2.5h6M5 7.5h6" stroke="#fff" stroke-opacity=".13" stroke-width="2"/></pattern>
+      <path id="b1" d="M88 352Q320 392 552 350"/><path id="b2" d="M318 372C290 430 262 470 238 580"/><path id="b3" d="M326 372C368 420 404 470 432 580"/>
+      <path id="b4" d="M284 346Q322 372 358 402"/>
+    </defs>
+    <path d="M118 0C40 30 6 150-30 330V560H110L132 220ZM522 0C600 30 634 150 670 330V560H530L508 220Z" fill="#143ca4"/>
+    <path d="M118 0C40 30 6 150-30 330V560H110L132 220ZM522 0C600 30 634 150 670 330V560H530L508 220Z" fill="url(#weave)"/>
+    <path id="body" d="M118 0C128 130 104 260 92 350C82 430 66 500 54 560H586C574 500 558 430 548 350C536 260 512 130 522 0Z" fill="#1b4fd0"/>
+    <path d="M118 0C128 130 104 260 92 350C82 430 66 500 54 560H586C574 500 558 430 548 350C536 260 512 130 522 0Z" fill="url(#weave)"/>
+    <path d="M522 0C512 130 536 260 548 350C558 430 574 500 586 560H500C480 420 470 200 486 0Z" fill="#0c2f8c" opacity=".55"/>
+    <path d="M232 0H408L318 236Z" fill="#111"/>
+    <path d="M196 0H256L402 372H338Z" fill="#2c62e6"/><path d="M212 0L352 372M240 0L388 372M226 0L370 372" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-dasharray="7 4"/>
+    <path d="M444 0L262 372L210 560H246L292 400Z" fill="#0c2f8c" opacity=".6"/>
+    <path d="M384 0H444L268 372L206 560H134L204 372Z" fill="#3a70f2"/><path d="M399 0L221 372L152 560M429 0L252 372L189 560M414 0L236 372L170 560" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="7 4"/>
+    <g fill="none">
+      <use href="#b1" y="14" stroke="#06184a" stroke-opacity=".5" stroke-width="66"/>
+      <g id="wrap"><use href="#b1" stroke="var(--belt)" stroke-width="64"/><use href="#b1" stroke="var(--edge)" stroke-width="50"/><use href="#b1" stroke="var(--belt)" stroke-width="47"/><use href="#b1" stroke="var(--edge)" stroke-width="31"/><use href="#b1" stroke="var(--belt)" stroke-width="28"/><use href="#b1" stroke="var(--edge)" stroke-width="12"/><use href="#b1" stroke="var(--belt)" stroke-width="9"/></g>
+      <use href="#b2" x="12" y="10" stroke="#06184a" stroke-opacity=".5" stroke-width="62"/>
+      <use href="#b2" stroke="var(--belt)" stroke-width="62"/><use href="#b2" stroke="var(--edge)" stroke-width="48"/><use href="#b2" stroke="var(--belt)" stroke-width="45"/><use href="#b2" stroke="var(--edge)" stroke-width="29"/><use href="#b2" stroke="var(--belt)" stroke-width="26"/><use href="#b2" stroke="var(--edge)" stroke-width="10"/><use href="#b2" stroke="var(--belt)" stroke-width="7"/>
+      <use href="#b3" x="12" y="10" stroke="#06184a" stroke-opacity=".5" stroke-width="62"/>
+      <use href="#b3" stroke="var(--belt)" stroke-width="62"/><use href="#b3" stroke="var(--edge)" stroke-width="48"/><use href="#b3" stroke="var(--belt)" stroke-width="45"/><use href="#b3" stroke="var(--edge)" stroke-width="29"/><use href="#b3" stroke="var(--belt)" stroke-width="26"/><use href="#b3" stroke="var(--edge)" stroke-width="10"/><use href="#b3" stroke="var(--belt)" stroke-width="7"/>
+      <use href="#b3" stroke="var(--tip)" stroke-width="62" stroke-dasharray="70 400" stroke-dashoffset="-92"/>
+      <use href="#b4" x="5" y="9" stroke="#000" stroke-opacity=".35" stroke-width="76"/>
+      <use href="#b4" stroke="var(--belt)" stroke-width="74"/><use href="#b4" stroke="var(--edge)" stroke-width="58"/><use href="#b4" stroke="var(--belt)" stroke-width="55"/><use href="#b4" stroke="var(--edge)" stroke-width="36"/><use href="#b4" stroke="var(--belt)" stroke-width="33"/><use href="#b4" stroke="var(--edge)" stroke-width="13"/><use href="#b4" stroke="var(--belt)" stroke-width="10"/>
+    </g>
+  </svg>
+</div></section>
+<div class="w"><div class="picks" id="picks"></div></div>
+</div>
+
+<style>
+.band{background:var(--mat);color:#111;padding-block:32px;background-image:linear-gradient(90deg,#0002 2px,transparent 2px),linear-gradient(#0002 2px,transparent 2px);background-size:220px 220px;background-position:50% 60px}
+.band h1{font-size:clamp(50px,7vw,88px);font-weight:900;line-height:.9}.band .w>p{margin-top:12px;font-size:19px;max-width:60ch}
+.band :focus-visible{outline-color:#111}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.seg button,.seg a{min-height:46px;padding:0 18px;border:2px solid #111;background:#fff;color:#111;font-weight:700;cursor:pointer;display:inline-flex;align-items:center}
+.seg button[aria-pressed=true]{background:#111;color:#fff}.seg a{border-color:transparent;background:none;text-decoration:underline;text-underline-offset:3px}
+.month{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px 56px;padding-block:36px;border-bottom:1px solid var(--line)}
+.month h2{font-size:44px;font-weight:900;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font-size:15px}
+.grid span,.grid button{height:40px;display:grid;place-items:center;padding:0;border:0;background:none;font-size:15px}.grid .wd{height:26px;color:var(--soft)}
+.grid button{background:var(--mat);color:#111;font-weight:700;cursor:pointer}
+.evt{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 20px;padding:14px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+.evt:first-child{border-top:0;padding-top:4px}.evt>b{font:800 27px/1.05 var(--head)}.evt h3{font-size:27px}
+.evt.big h3{font-size:34px;font-weight:900}.evt.on{background:#ffcf1a40}
+.evt .meta a{color:var(--link);font-weight:600;display:inline-block;padding:8px 18px 4px 0}
+@media(max-width:800px){.month{grid-template-columns:minmax(0,1fr)}.grid{max-width:420px}.evt{grid-template-columns:82px minmax(0,1fr)}}
+</style>
+<section id="cal" hidden><div class="band"><div class="w"><h1>Events</h1><p id="next"></p>
+  <div class="seg" id="kind"><button data-k="" aria-pressed="true">All events</button><button data-k="mma" aria-pressed="false">MMA</button><button data-k="bjj" aria-pressed="false">Jiu-jitsu</button><button data-k="enter" aria-pressed="false">Tournaments to enter</button><a href="https://smoothcomp.com/">Find local tournaments on Smoothcomp</a></div>
+</div></div><div class="w" id="months"></div></section>
+
+<style>
+.lst{padding-block:28px 12px}.lst>header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:10px}.lst h2{font-size:40px;font-weight:900}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) 110px minmax(0,1.3fr) minmax(0,.8fr);gap:6px 28px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.row:hover{text-decoration:none}.row:hover h3{text-decoration:underline;text-underline-offset:3px}
+.row h3{font-size:30px}.row b{font:800 34px/1 var(--head);white-space:nowrap}
+.fin{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:10px;align-items:center;font-weight:700}.fin i{display:block;height:18px;background:var(--line)}.fin i i{background:var(--link)}
+.row.hd{padding:0 0 8px;border:0;color:var(--soft);font-size:15px}
+.hold{background:var(--gi);color:#fff;padding-block:36px 44px;margin-top:28px}.hold h2{font-size:44px;font-weight:900;margin-bottom:18px}.hold h3{font-size:28px}.hold :focus-visible{outline-color:#fff}
+.hold .w>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}.hold .meta{color:#fff;margin-bottom:8px}.hold .meta a{text-decoration:underline}
+.hold li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid #fff6}.hold li span:last-child{text-align:right;font-weight:700}.hold li a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr) auto}.row.hd{display:none}}
+</style>
+<section id="ath" hidden><div class="band"><div class="w"><h1>Athletes</h1><p>Champions across MMA and jiu-jitsu, plus ten jiu-jitsu profiles with records, titles and finishing habits.</p></div></div>
+  <div class="w lst"><header><h2>Jiu-jitsu by the numbers</h2><select id="sort" aria-label="Sort athletes"><option value="rate">Highest finish rate</option><option value="w">Most wins</option><option value="pct">Best win rate</option><option value="n">Name</option></select></header>
+  <div class="row hd"><span>Athlete</span><span>Record</span><span>Wins by submission</span><span>Most common finish</span></div><div id="rows"></div>
+  <p class="meta" id="chk" style="padding-top:12px;border-top:1px solid var(--line)"></p></div>
+  <div class="hold"><div class="w"><h2>Who holds the titles</h2><div id="hold"></div></div></div>
+</section>
+
+<style>
+.pro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:end}.pro ul{margin-top:14px;font-size:19px;font-weight:700}
+.rec{font:900 clamp(96px,15vw,190px)/.78 var(--head);white-space:nowrap}
+.stack3{display:flex;height:46px;margin-top:20px;border:2px solid #111}.stack3 i:nth-child(1){background:#111}.stack3 i:nth-child(2){background:var(--gi)}.stack3 i:nth-child(3){background:#fff}
+.key{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:8px;font-weight:600}.key span::before{content:"";display:inline-block;width:13px;height:13px;margin-right:7px;border:2px solid #111;background:var(--c)}
+.back{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px 56px;padding-block:32px 8px}.two h2{font-size:36px;font-weight:900;margin-bottom:8px}
+.two li,.two dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px;padding:10px 0;border-top:1px solid var(--line)}.two li b{font:800 25px/1.1 var(--head)}
+dl,dd{margin:0}dt{color:var(--soft)}dd{font-weight:600}
+@media(max-width:700px){.pro,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pro" hidden></section>
+
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;padding-block:32px 56px}
+.cols>div>header{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.cols h2{font-size:40px;font-weight:900}
+select{height:44px;border:1px solid var(--ink);background:var(--bg);padding:0 10px;max-width:100%}
+.day{font-weight:700;padding:22px 0 8px;border-bottom:3px solid var(--ink)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.item h3{font-size:27px}.item h3 a:visited{color:var(--soft)}
+.item p{margin-top:5px;max-width:64ch}
+.item .meta a{color:var(--link);font-weight:600}
+.save{width:44px;height:44px;background:none;border:0;cursor:pointer;padding:10px}.save svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;display:block}
+.save[aria-pressed=true] svg{fill:var(--red);stroke:var(--red)}
+.more{margin-top:22px;min-height:48px;padding:0 22px;background:var(--ink);color:var(--bg);border:0;font-weight:700;cursor:pointer}
+.none{padding:36px 0}
+aside h2{margin-bottom:6px}aside section+section{margin-top:40px}
+aside li{border-top:1px solid var(--line)}
+.ev a{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:12px 0}
+.ev b{font:800 27px/1 var(--head);white-space:nowrap}.ev strong,.rs strong{display:block;line-height:1.3}
+.rs a{display:block;padding:12px 0}.rs span{display:block;font-size:16px}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr);gap:40px}aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}aside section+section{margin:0}}
+</style>
+<div class="w cols">
+  <div>
+    <header><h2 id="title">Latest news</h2><select id="src" aria-label="Filter by source"><option value="">All sources</option></select></header>
+    <div id="feed" aria-live="polite"><p class="none">Loading stories…</p></div>
+    <button class="more" id="more" hidden>Show more stories</button>
+  </div>
+  <aside>
+    <section><h2>Coming up</h2><ul class="ev" id="ev"></ul><p><a class="back" href="#events">See the full calendar</a></p></section>
+    <section><h2>Recent results</h2><ul class="rs" id="rs"></ul></section>
+  </aside>
+</div>
+
+<style>
+.mat{background:var(--gi);color:#fff;padding-block:40px 48px}
+.mat h2{font-size:44px;font-weight:900;margin-bottom:20px}
+.mat ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px}
+.champ b{display:block;font:900 32px/1 var(--head);margin:4px 0}.champ span{display:block}
+.mat .back{margin-top:4px}
+.mat li{border-top:2px solid #fff;padding:14px 0 22px}.mat h3{font-size:28px;margin-bottom:6px}.mat .meta{color:#fff}
+footer{background:#111;color:#fff;padding-block:36px 48px}
+footer .w{display:grid;grid-template-columns:1fr 1fr;gap:32px 56px}footer h2{font-size:28px;margin-bottom:10px}
+footer ul{columns:2}footer li a{display:inline-flex;min-height:36px;align-items:center;text-decoration:underline;text-underline-offset:3px}footer :focus-visible,.mat :focus-visible{outline-color:#fff}
+@media(max-width:700px){footer .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="mat" id="champs" hidden><div class="w"><h2>UFC champions</h2><ul id="cl"></ul><p class="meta" id="cs"></p></div></section>
+<section class="mat" id="tech"><div class="w"><h2 id="th"></h2><ul id="tl"></ul><a class="back" id="tm" href="#bjj">See all jiu-jitsu news</a></div></section>
+</main>
+<footer><div class="w">
+  <div><h2>About Mat &amp; Cage</h2><p>The mat for jiu-jitsu and grappling, the cage for MMA. We collect headlines from across combat sports. They belong to the outlets that wrote them, and every link goes to the original story. Short summaries are ours.</p></div>
+  <div><h2>Where the news comes from</h2><ul id="sl"></ul></div>
+</div></footer>
+
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+url=u=>/^https?:\/\//.test(u)?esc(u):'#',
+when=d=>d.length===10?new Date(d+'T12:00'):new Date(d),
+S={home:'Home',mma:'MMA',bjj:'Jiu-jitsu',events:'Events',athletes:'Athletes',saved:'Saved'},
+SUB={mma:{ufc:'UFC',leagues:'Other leagues',crossover:'Boxing and wrestling',news:'More news'},bjj:{competition:'Competition',athletes:'Athletes',training:'Training',rules:'Rules',culture:'Culture',gear:'Reviews'}},
+BELT={white:['#fbfbf8','#c3c3bd','#111'],blue:['#2f8fe8','#1c62a8','#111'],purple:['#6b3fa0','#472a70','#111'],brown:['#6b4226','#472a17','#111'],black:['#111','#3d3d3d','#d3202b']},
+md=d=>when(d).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+let A=[],C={},E=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set;
+try{saved=new Set(JSON.parse(localStorage.getItem('mc-saved')||localStorage.getItem('bash-saved')||'[]'))}catch{}
+const src=s=>C.sources[s]?.n||s,
+sec=()=>{const h=location.hash.slice(1);return S[h]||who()||SUB[h.split('-')[0]]?.[h.split('-')[1]]?h:'home'},
+sport=()=>{const k=sec().split('-')[0];return SUB[k]?k:''},
+who=()=>P.athletes.find(a=>'athlete-'+a.id===location.hash.slice(1)),
+flat=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),
+about=(p,a)=>p.k.some(k=>flat(a.t+' '+a.x).includes(k)),
+rec=p=>p.w+'–'+p.l+(p.dr?'–'+p.dr:''),rate=p=>Math.round(p.sub/p.w*100),
+page=n=>{const p=P.athletes.find(a=>a.n===n);return p?`<a href="#athlete-${esc(p.id)}">${esc(n)}</a>`:esc(n)},
+meta=a=>esc(src(a.s))+(a.l==='pt'?', in Portuguese':''),
+live=d=>!d||when(d)>=new Date;
+function front(){
+  const sp=sport(),k=sp||'home',T=sp?A.filter(a=>a.sp===sp):A,c=C.leads[k],l=c&&live(c.until)&&A.find(a=>a.u===c.u),a=l||T.find(a=>a.l==='en'&&(a.c==='ufc'||a.c==='competition'))||T[0];if(!a)return;
+  const t=l?c.headline:a.t,bjj=a.sp==='bjj';
+  $('lead').classList.toggle('cage',!bjj);$('gi').toggleAttribute('hidden',!bjj);$('cageart').toggleAttribute('hidden',bjj);
+  $('lh').textContent=t;$('lh').href=$('lg').href=a.u;$('ld').textContent=l?c.deck:a.x;$('lm').textContent='Reported by '+src(a.s)+', '+md(a.d);
+  const b=BELT[(l&&c.belt)||(t.match(/\b(white|blue|purple|brown|black) belt/i)||[])[1]?.toLowerCase()]||BELT.black;
+  ['--belt','--edge','--tip'].forEach((k,i)=>$('gi').style.setProperty(k,b[i]));
+  const p=live(C.picksUntil)?(C.picks[k]||[]).map(u=>A.find(x=>x.u===u)).filter(x=>x&&x!==a):[];
+  for(const x of T)if(p.length<3&&x!==a&&!p.includes(x)&&!p.some(y=>y.c===x.c))p.push(x);
+  $('picks').innerHTML=p.slice(0,3).map(x=>`<article><h2><a href="${url(x.u)}" lang="${esc(x.l)}">${esc(x.t)}</a></h2>${x.x?`<p>${esc(x.x)}</p>`:''}<p class="meta">${meta(x)}</p></article>`).join('');
+  const J=A.filter(a=>a.sp==='bjj'&&a.l==='en'),seen=p.concat(a);
+  $('th').textContent=sp?'Take this to class':'From the mats';$('tm').hidden=!!sp;
+  $('tl').innerHTML=(sp?J.filter(a=>a.c==='training'&&a.s==='grapplearts'):J.filter(a=>!seen.includes(a))).slice(0,4).map(a=>`<li><h3><a href="${url(a.u)}">${esc(a.t)}</a></h3><p>${esc(a.x)}</p><p class="meta">${meta(a)}</p></li>`).join('');
+}
+function side(){
+  const sp=who()?'bjj':sport(),now=new Date;now.setHours(0,0,0,0);
+  $('ev').innerHTML=E.filter(e=>e.m&&(!sp||e.sp===sp)&&when(e.e||e.d)>=now).slice(0,6).map(e=>`<li><a href="${url(e.h)}"><b>${md(e.d)}</b><span><strong>${esc(e.n)}</strong><span class="meta">${[e.p,e.e&&'until '+md(e.e)].filter(Boolean).map(esc).join(', ')}</span></span></a></li>`).join('')||'<li class="none">No events listed yet.</li>';
+  $('rs').innerHTML=C.results.filter(r=>!sp||r.sp===sp).slice(0,5).map(r=>`<li><a href="${url(r.h)}"><strong>${esc(r.n)}</strong>${r.r.map(x=>`<span>${esc(x)}</span>`).join('')}</a></li>`).join('');
+}
+function feed(){
+  const s=sec(),me=who(),sp=sport(),sub=sp&&s.split('-')[1],plain=!$('q').value.trim()&&!$('src').value,q=$('q').value.trim().toLowerCase(),f=$('src').value,
+  L=A.filter(a=>(s==='home'||(me?about(me,a):s==='saved'?saved.has(a.u):s==='athletes'?a.sp==='bjj'&&a.c==='athletes':a.sp===sp&&(!sub||a.c===sub)))&&(!f||a.s===f||a.also?.some(x=>x.s===f))&&(!q||q.split(/\s+/).every(w=>(a.t+' '+a.x+' '+src(a.s)).toLowerCase().includes(w))));
+  $('front').hidden=!(plain&&(s==='home'||s===sp));$('tech').hidden=!(plain&&(s==='home'||s==='bjj'));$('champs').hidden=!(plain&&s==='mma');
+  $('sub').hidden=!sp;$('sub').innerHTML=sp?`<div class="w"><b>${S[sp]}</b>${Object.entries({'':'All',...SUB[sp]}).map(([k,v])=>`<a href="#${sp}${k&&'-'+k}"${(sub||'')===k?' aria-current="page"':''}>${v}</a>`).join('')}</div>`:'';
+  $('cal').hidden=s!=='events';$('ath').hidden=s!=='athletes';$('pro').hidden=!me;document.querySelector('.cols').hidden=s==='events';
+  $('title').textContent=me?'In the news':s==='athletes'&&!q?'Athlete news':q?`${L.length} ${L.length===1?'story':'stories'} for “${$('q').value.trim()}”${sp?' in '+S[sp]:''}`:s==='home'?'Latest news':sub?SUB[sp][sub]:sp?'Latest in '+(sp==='mma'?'MMA':'jiu-jitsu'):S[s];
+  $('nav').innerHTML=Object.entries(S).map(([k,v])=>`<a href="#${k}"${k===s||k===sp||me&&k==='athletes'?' aria-current="page"':''}>${v}${k==='saved'&&saved.size?` (${saved.size})`:''}</a>`).join('');
+  let day='';
+  $('feed').innerHTML=L.slice(0,n).map(a=>{
+    const d=when(a.d).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}),h=d===day?'':`<p class="day">${day=d}</p>`;
+    return h+`<article class="item"><div><h3><a href="${url(a.u)}" lang="${esc(a.l)}">${esc(a.t)}</a></h3>${a.x?`<p>${esc(a.x)}</p>`:''}<p class="meta">${sp||me||s==='athletes'?'':`<a href="#${a.sp}">${S[a.sp]}</a>, `}${meta(a)}${a.also?'. Also at '+a.also.map(x=>`<a href="${url(x.u)}">${esc(src(x.s))}</a>`).join(', '):''}${P.athletes.filter(p=>p!==me&&about(p,a)).map(p=>`. <a href="#athlete-${esc(p.id)}">${esc(p.n)}’s page</a>`).join('')}</p></div><button class="save" data-u="${esc(a.u)}" aria-pressed="${saved.has(a.u)}" aria-label="Save story: ${esc(a.t)}"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg></button></article>`}).join('')
+  ||`<p class="none">${me&&!f?'No stories in the archive mention '+esc(me.n)+' yet. New ones will appear here.':s==='saved'&&!q&&!f?'Nothing saved yet. Use the bookmark beside any story to keep it here, in this browser.':'No stories match. Try a shorter search, or choose all sources.'}</p>`;
+  $('more').hidden=L.length<=n;
+}
+const iso=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-'),
+add=(d,k)=>{const x=when(d);x.setDate(x.getDate()+k);return iso(x)},
+days=e=>{const o=[];for(let d=e.d;d<=(e.e||e.d);d=add(d,1))o.push(d);return o},
+gcal=e=>'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(e.n)+'&dates='+e.d.replace(/-/g,'')+'/'+add(e.e||e.d,1).replace(/-/g,'')+(e.p?'&location='+encodeURIComponent(e.p):'');
+function months(){
+  const today=iso(new Date),L=E.filter(e=>(e.e||e.d)>=today&&(!kind||e.k===kind||e.sp===kind)).sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:0),by={};
+  for(const e of L)(by[e.d.slice(0,7)]??=[]).push(e);
+  const big=E.find(e=>e.m&&(e.k==='enter'||e.sp==='mma')&&e.d>today),left=big&&Math.round((when(big.d)-when(today))/864e5);
+  $('next').textContent=big?`${big.n} starts in ${left} ${left===1?'day':'days'}${big.p?', in '+big.p:''}.`:'';
+  const hit=new Set(L.flatMap(days));
+  $('months').innerHTML=Object.entries(by).map(([m,es])=>{
+    const first=when(m+'-01'),len=new Date(first.getFullYear(),first.getMonth()+1,0).getDate();
+    const g='SMTWTFS'.split('').map(x=>`<span class="wd">${x}</span>`).join('')+'<span></span>'.repeat(first.getDay())+Array.from({length:len},(_,i)=>{const d=m+'-'+String(i+1).padStart(2,'0');return hit.has(d)?`<button data-go="${d}" aria-label="Show events on ${md(d)}">${i+1}</button>`:`<span>${i+1}</span>`}).join('');
+    return `<section class="month"><div><h2>${first.toLocaleDateString('en-US',{month:'long',year:'numeric'})}</h2><div class="grid">${g}</div></div><div>${es.map(e=>{
+      const end=e.e&&(e.e.slice(0,7)===m?' to '+ +e.e.slice(8):' to '+md(e.e));
+      return `<article class="evt${e.m?' big':''}" data-days="${days(e).join(' ')}"><b>${md(e.d)}${end||''}</b><div><h3>${esc(e.n)}</h3><p>${[(e.sp==='mma'?'':'Jiu-jitsu ')+(e.k==='enter'?'tournament':e.sp==='mma'?'Pro card':'pro card'),e.p||'location not listed'].map(esc).join(', ')}${e.x?'. '+esc(e.x):''}</p><p class="meta"><a href="${url(e.h)}">Event details</a><a href="${url(gcal(e))}">Add to Google Calendar</a></p></div></article>`}).join('')}</div></section>`}).join('')||'<p class="none">No upcoming events of this kind.</p>';
+}
+function rows(){
+  const k=$('sort').value,v={rate,w:p=>p.w,pct:p=>p.w/(p.w+p.l+p.dr)}[k];
+  $('rows').innerHTML=[...P.athletes].sort((a,b)=>v?v(b)-v(a)||a.n.localeCompare(b.n):a.n.localeCompare(b.n)).map(p=>`<a class="row" href="#athlete-${esc(p.id)}"><div><h3>${esc(p.n)}</h3><span class="meta">${esc(p.holds[0]||p.team)}</span></div><b>${rec(p)}</b><div class="fin"><i><i style="width:${rate(p)}%"></i></i><span>${rate(p)}%</span></div><span>${esc(p.f)}</span></a>`).join('');
+}
+function profile(){
+  const p=who();if(!p){$('pro').innerHTML='';return}
+  const T=p.w+p.l+p.dr,o=p.w-p.sub;
+  $('pro').innerHTML=`<div class="band"><div class="w"><a class="back" href="#athletes">All athletes</a><div class="pro"><div><h1>${esc(p.n)}</h1>${p.holds.length?`<ul>${p.holds.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:''}</div><div><div class="rec">${rec(p)}</div><div class="stack3" role="img" aria-label="${p.sub} wins by submission, ${o} other wins, ${p.l} losses"><i style="width:${p.sub/T*100}%"></i><i style="width:${o/T*100}%"></i><i style="flex:1"></i></div><div class="key"><span style="--c:#111">${p.sub} by submission (${rate(p)}% of wins)</span><span style="--c:var(--gi)">${o} other wins</span><span style="--c:#fff">${p.l} losses${p.dr?`, ${p.dr} ${p.dr===1?'draw':'draws'}`:''}</span></div></div></div></div></div>
+  <div class="w two"><section><h2>Major titles</h2><ul>${p.t.map(([y,t])=>`<li><b>${esc(y)}</b><span>${esc(t)}</span></li>`).join('')}</ul></section><section><h2>Profile</h2><dl>${[['Most common finish',p.f],['Team',p.team],['From',p.from],['Listed weight',p.div],['Black belt from',p.by]].map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl><a class="back" href="${url(p.h)}">Full match history on BJJ Heroes</a></section></div>`;
+}
+$('feed').addEventListener('click',e=>{const b=e.target.closest('.save');if(!b)return;const u=b.dataset.u;saved.has(u)?saved.delete(u):saved.add(u);
+  try{localStorage.setItem('mc-saved',JSON.stringify([...saved]))}catch{}
+  feed();[...document.querySelectorAll('.save')].find(x=>x.dataset.u===u)?.focus({preventScroll:true})});
+$('q').addEventListener('input',()=>{n=20;if(sec()==='events'||sec()==='athletes'||who())location.hash='home';else feed()});
+$('sort').addEventListener('change',rows);
+$('kind').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;for(const x of $('kind').querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);months()});
+$('months').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;document.querySelectorAll('.evt.on').forEach(x=>x.classList.remove('on'));const r=[...document.querySelectorAll('.evt')].filter(x=>x.dataset.days.split(' ').includes(b.dataset.go));r.forEach(x=>x.classList.add('on'));r[0]?.scrollIntoView({block:'nearest'})});$('src').addEventListener('change',()=>{n=20;feed()});
+$('more').addEventListener('click',()=>{n+=20;feed()});
+addEventListener('hashchange',()=>{n=20;if(sec()==='events'||sec()==='athletes'||who()){$('q').value='';$('src').value=''}profile();front();side();feed();scrollTo(0,0)});
+(async()=>{
+  try{[A,C,E,P]=await Promise.all(['articles','site','events','athletes'].map(f=>fetch(`data/${f}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()})))}
+  catch{$('front').hidden=$('tech').hidden=true;$('feed').innerHTML='<p class="none">Stories didn’t load. Reload the page to try again.</p>';return}
+  $('updated').textContent='Updated '+new Date(C.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  $('src').insertAdjacentHTML('beforeend',Object.entries(C.sources).map(([k,v])=>`<option value="${esc(k)}">${esc(v.n)}</option>`).join(''));
+  $('sl').innerHTML=Object.values(C.sources).map(v=>`<li><a href="${url(v.h)}">${esc(v.n)}</a></li>`).join('');
+  $('cl').innerHTML=P.ufc.r.map(c=>`<li class="champ"><span>${esc(c.d)}</span><b>${esc(c.n)}</b><span>${esc(c.r)}, champion since ${when(c.since).toLocaleDateString('en-US',{month:'short',year:'numeric'})}</span><span>${c.nx?'Next: '+esc(c.nx):c.df?`${c.df} title ${c.df===1?'defence':'defences'}`:'No defence yet'}</span></li>`).join('').replace(/defence/g,'defense');
+  $('cs').innerHTML=`As of ${md(P.ufc.checked)}. <a href="${url(P.ufc.h)}"><u>Source</u></a>`;
+  P.holders.unshift({n:'UFC champions',s:'As of '+md(P.ufc.checked),h:P.ufc.h,r:P.ufc.r.map(c=>[c.d,c.n])});
+  $('chk').textContent='Records come from BJJ Heroes, checked '+md(P.checked)+'. Some include matches from before black belt.';
+  $('hold').innerHTML=P.holders.map(h=>`<section><h3>${esc(h.n)}</h3><p class="meta">${esc(h.s)}. <a href="${url(h.h)}">Source</a></p><ul>${h.r.map(([d,x])=>`<li><span>${esc(d)}</span><span>${page(x)}</span></li>`).join('')}</ul></section>`).join('');
+  months();rows();profile();front();side();feed();
+})();
+}</script>
+</body>
+</html>

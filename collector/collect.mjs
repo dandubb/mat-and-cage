@@ -1,0 +1,35 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { parseFeed, triage, place, merge, toLines } from './lib.mjs';
+import { summarize } from './summarize.mjs';
+
+const at = p => new URL(p, import.meta.url);
+const read = async (p, or) => { try { return JSON.parse(await readFile(at(p), 'utf8')); } catch (e) { if (or !== undefined && e.code === 'ENOENT') return or; throw e; } };
+const cfg = await read('feeds.json'), archive = await read('../site/data/articles.json'), site = await read('../site/data/site.json'), held = await read('held.json', []);
+const known = new Set([...archive.flatMap(a => [a.u, ...(a.also ?? []).map(x => x.u)]), ...held.map(h => h.u)]);
+
+let ok = 0; const fresh = [];
+for (const f of cfg.feeds) {
+  try {
+    const r = await fetch(f.url, { headers: { 'user-agent': 'MatAndCage/1.0 (+https://matandcage.com)' }, signal: AbortSignal.timeout(20000) });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const items = parseFeed(await r.text()).filter(i => !known.has(i.u));
+    ok++;
+    let kept = 0;
+    for (const i of items) {
+      const verdict = triage(i, cfg);
+      if (verdict === 'hold') held.push({ u: i.u, t: i.t, d: i.d, s: f.source });
+      if (verdict !== 'publish') continue;
+      const a = { u: i.u, t: i.t, d: i.d, s: f.source, ...place(i, cfg, f), l: f.lang, x: '' };
+      try { a.x = await summarize({ ...a, body: i.body }); } catch (e) { console.warn(`  ${e.message}`); }
+      fresh.push(a); kept++;
+    }
+    console.log(`${f.source}: ${kept} new, ${items.length - kept} skipped or held`);
+  } catch (e) { console.warn(`${f.source}: ${e.message}`); }
+}
+if (!ok) { console.error('No feed could be read. Nothing was changed.'); process.exit(1); }
+const added = merge(archive, fresh);
+site.updated = new Date().toISOString();
+await writeFile(at('../site/data/articles.json'), toLines(archive));
+await writeFile(at('../site/data/site.json'), JSON.stringify(site, null, 1) + '\n');
+await writeFile(at('held.json'), JSON.stringify(held, null, 1) + '\n');
+console.log(`${added} stories added, ${archive.length} in the archive, ${held.length} held for review`);

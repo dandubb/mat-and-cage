@@ -1,0 +1,44 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { parseFeed, triage, place, merge, cleanUrl } from './lib.mjs';
+import { summarize } from './summarize.mjs';
+const cfg = JSON.parse(readFileSync(new URL('feeds.json', import.meta.url)));
+const rss = `<?xml version="1.0"?><rss><channel><item><title>Danaher&#8217;s &lt;b&gt;Guard&lt;/b&gt; &amp; Grips</title><link>https://a.com/x/?utm_source=rss&#038;p=1</link><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate><description><![CDATA[<p>Hello &#8220;there&#8221;</p>]]></description></item><item><title>Bad</title><link>javascript:alert(1)</link><pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate></item></channel></rss>`;
+test('parses RSS, decodes text, drops unsafe links', () => {
+  const r = parseFeed(rss);
+  assert.equal(r.length, 1); assert.equal(r[0].t, 'Danaher’s Guard & Grips'); assert.equal(r[0].u, 'https://a.com/x/?p=1'); assert.equal(r[0].body, 'Hello “there”');
+});
+test('parses Atom', () => {
+  const r = parseFeed(`<feed><entry><title>T</title><link rel="alternate" href="https://a.com/y"/><updated>2026-12-31T00:00:00Z</updated></entry></feed>`);
+  assert.equal(r[0].u, 'https://a.com/y');
+});
+test('rejects a web page served in place of a feed', () => assert.throws(() => parseFeed('<html><body>no</body></html>')));
+test('holds criminal allegations, skips off-topic', () => {
+  assert.equal(triage({ t: 'Coach Arrested In Texas' }, cfg), 'hold');
+  assert.equal(triage({ t: 'Looksmaxxer Claims Gyms Are Bad' }, cfg), 'skip');
+  assert.equal(triage({ t: 'Polaris 41 Card Announced' }, cfg), 'publish');
+});
+test('sorts into sport and section', () => {
+  const bjj = { sport: 'bjj' }, mma = { sport: 'mma' };
+  assert.deepEqual(place({ t: 'Polaris 40 Full Results' }, cfg, bjj), { sp: 'bjj', c: 'competition' });
+  assert.deepEqual(place({ t: 'IBJJF Rulebook Update' }, cfg, bjj), { sp: 'bjj', c: 'rules' });
+  assert.deepEqual(place({ t: 'UFC 336 Adds Title Fight' }, cfg, mma), { sp: 'mma', c: 'ufc' });
+  assert.deepEqual(place({ t: 'RIZIN Books Hawaii Show' }, cfg, mma), { sp: 'mma', c: 'leagues' });
+  assert.deepEqual(place({ t: 'Veteran Announces Retirement' }, cfg, mma), { sp: 'mma', c: 'news' });
+  assert.equal(place({ t: 'UFC BJJ 15 Adds Two Matches' }, cfg, mma).sp, 'bjj');
+});
+test('merge keeps the archive, skips repeats, joins the same story', () => {
+  const d = '2026-12-31T00:00:00Z', old = { u: 'https://a/1', t: 'Gordon Ryan Returns Against Felipe Pena In Austin', d, s: 'a', l: 'en' };
+  const list = [old];
+  const fresh = [{ ...old }, { u: 'https://b/1', t: 'Felipe Pena Faces Gordon Ryan: Austin Date Set', d, s: 'b', l: 'en' }, { u: 'https://b/2', t: 'New Triangle Variation Explained Step By Step', d, s: 'b', l: 'en' }];
+  assert.equal(merge(list, fresh), 2); assert.equal(list.length, 2);
+  assert.deepEqual(list.find(a => a.u === old.u).also, [{ s: 'b', u: 'https://b/1' }]);
+  assert.equal(merge(list, fresh), 0);
+});
+test('summary: used when good, dropped when NONE', async () => {
+  const reply = text => async () => ({ ok: true, json: async () => ({ content: [{ type: 'text', text }] }) }), a = { t: 'T', body: 'x'.repeat(300) };
+  assert.equal(await summarize(a, { key: 'k', fetchFn: reply('A fact.') }), 'A fact.');
+  assert.equal(await summarize(a, { key: 'k', fetchFn: reply('NONE') }), '');
+  assert.equal(await summarize(a, { key: '' }), '');
+});

@@ -1,0 +1,678 @@
+{
+ "checked": "2027-01-01",
+ "athletes": [
+  {
+   "id": "pawel-jaworski",
+   "n": "Pawel Jaworski",
+   "k": [
+    "jaworski"
+   ],
+   "team": "Academia Gorila",
+   "div": "88.3 kg",
+   "by": "Jędrzej Loska and Marcin Polczyk",
+   "w": 97,
+   "l": 11,
+   "dr": 0,
+   "sub": 59,
+   "f": "Inside heel hook",
+   "holds": [
+    "ADCC champion, 88 kg",
+    "No-Gi world champion, medium heavy and absolute"
+   ],
+   "t": [
+    [
+     "2026",
+     "IBJJF No-Gi Worlds, double gold"
+    ],
+    [
+     "2026",
+     "ADCC World Championship"
+    ],
+    [
+     "2025",
+     "IBJJF No-Gi Worlds"
+    ],
+    [
+     "2025",
+     "IBJJF No-Gi Pan"
+    ],
+    [
+     "2025",
+     "IBJJF No-Gi European"
+    ],
+    [
+     "2025",
+     "ADCC Europe, Middle East and Africa Trials"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/pawel-jaworski",
+   "from": "Poland"
+  },
+  {
+   "id": "martyna-kapuscinska",
+   "n": "Martyna Kapuscinska",
+   "k": [
+    "kapuscinska"
+   ],
+   "team": "Academia Gorila",
+   "div": "74 kg",
+   "by": "Marcin Polczyk, 2026",
+   "w": 23,
+   "l": 3,
+   "dr": 0,
+   "sub": 19,
+   "f": "Heel hook",
+   "holds": [
+    "No-Gi world champion, medium heavy and absolute"
+   ],
+   "t": [
+    [
+     "2026",
+     "IBJJF No-Gi Worlds, double gold"
+    ],
+    [
+     "2026",
+     "IBJJF No-Gi European, double gold"
+    ],
+    [
+     "2026",
+     "IBJJF No-Gi Pan"
+    ],
+    [
+     "2026",
+     "CBJJ No-Gi Brazilian Nationals"
+    ],
+    [
+     "2025",
+     "IBJJF No-Gi Worlds, brown belt"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/martyna-kapuscinska",
+   "from": "Poland"
+  },
+  {
+   "id": "helena-crevar",
+   "n": "Helena Crevar",
+   "k": [
+    "crevar"
+   ],
+   "team": "New Wave",
+   "div": "65 kg",
+   "by": "John Danaher, 2025",
+   "w": 60,
+   "l": 4,
+   "dr": 1,
+   "sub": 50,
+   "f": "Rear naked choke",
+   "holds": [
+    "ADCC champion, over 65 kg",
+    "No-Gi world champion, super heavy"
+   ],
+   "t": [
+    [
+     "2026",
+     "IBJJF No-Gi Worlds"
+    ],
+    [
+     "2026",
+     "ADCC World Championship"
+    ],
+    [
+     "2025",
+     "IBJJF No-Gi Worlds"
+    ],
+    [
+     "2025",
+     "CJI 2 openweight"
+    ],
+    [
+     "2024",
+     "Polaris 70 kg title"
+    ],
+    [
+     "2024",
+     "ADCC West Coast Trials"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/helena-crevar",
+   "from": "Las Vegas, USA"
+  },
+  {
+   "id": "andrew-tackett",
+   "n": "Andrew Tackett",
+   "k": [
+    "andrew tackett"
+   ],
+   "team": "Brazilian Fight Factory",
+   "div": "82.3 kg",
+   "by": "Rodrigo Cabral, 2022",
+   "w": 46,
+   "l": 3,
+   "dr": 0,
+   "sub": 36,
+   "f": "Rear naked choke",
+   "holds": [
+    "UFC BJJ welterweight champion"
+   ],
+   "t": [
+    [
+     "2026",
+     "UFC BJJ welterweight title, fifth defense"
+    ],
+    [
+     "2025",
+     "UFC BJJ welterweight title"
+    ],
+    [
+     "2024",
+     "ADCC West Coast Trials"
+    ],
+    [
+     "2022",
+     "IBJJF No-Gi Worlds, brown belt"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/andrew-tackett",
+   "from": "Austin, USA"
+  },
+  {
+   "id": "william-tackett",
+   "n": "William Tackett",
+   "k": [
+    "william tackett"
+   ],
+   "team": "Brazilian Fight Factory",
+   "div": "84 kg",
+   "by": "Rodrigo Cabral, 2021",
+   "w": 66,
+   "l": 17,
+   "dr": 0,
+   "sub": 47,
+   "f": "Rear naked choke",
+   "holds": [
+    "UFC BJJ middleweight champion"
+   ],
+   "t": [
+    [
+     "2026",
+     "UFC BJJ middleweight title"
+    ],
+    [
+     "2022",
+     "ADCC West Coast Trials"
+    ],
+    [
+     "2019",
+     "Jitz King Grand Prix, 165 lb"
+    ],
+    [
+     "2018",
+     "IBJJF No-Gi Worlds, blue belt"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/william-tackett",
+   "from": "Austin, USA"
+  },
+  {
+   "id": "cassia-moura",
+   "n": "Cassia Moura",
+   "k": [
+    "cassia moura"
+   ],
+   "team": "Team LEAD",
+   "div": "58.5 kg",
+   "by": "Bruno Bastos, 2024",
+   "w": 34,
+   "l": 5,
+   "dr": 0,
+   "sub": 10,
+   "f": "Rear naked choke",
+   "holds": [
+    "UFC BJJ women’s flyweight champion"
+   ],
+   "t": [
+    [
+     "2026",
+     "UFC BJJ women’s flyweight title"
+    ],
+    [
+     "2025",
+     "IBJJF No-Gi Worlds"
+    ],
+    [
+     "2025",
+     "CBJJ Brazilian Nationals"
+    ],
+    [
+     "2024",
+     "IBJJF No-Gi Worlds"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/cassia-moura",
+   "from": "Rio de Janeiro, Brazil"
+  },
+  {
+   "id": "mayssa-bastos",
+   "n": "Mayssa Bastos",
+   "k": [
+    "mayssa"
+   ],
+   "team": "AOJ",
+   "div": "48.5 kg and 53.5 kg",
+   "by": "Júlio César Pereira",
+   "w": 150,
+   "l": 17,
+   "dr": 0,
+   "sub": 75,
+   "f": "Choke from the back",
+   "holds": [
+    "No-Gi world champion, rooster"
+   ],
+   "t": [
+    [
+     "2026",
+     "IBJJF No-Gi Worlds"
+    ],
+    [
+     "2019, 2021 to 2025",
+     "IBJJF Worlds"
+    ],
+    [
+     "2018, 2021, 2023, 2024",
+     "IBJJF No-Gi Worlds"
+    ],
+    [
+     "2019, 2020, 2023, 2024",
+     "IBJJF Pan"
+    ],
+    [
+     "2019, 2020, 2022, 2023, 2025",
+     "IBJJF European"
+    ],
+    [
+     "2023 to 2025",
+     "CBJJ Brazilian Nationals"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/mayssa-bastos",
+   "from": "Niterói, Brazil"
+  },
+  {
+   "id": "gordon-ryan",
+   "n": "Gordon Ryan",
+   "k": [
+    "gordon ryan"
+   ],
+   "team": "New Wave",
+   "div": "100.5 kg",
+   "by": "Garry Tonon, 2016",
+   "w": 102,
+   "l": 5,
+   "dr": 3,
+   "sub": 82,
+   "f": "Rear naked choke",
+   "holds": [],
+   "t": [
+    [
+     "2024",
+     "ADCC superfight titles"
+    ],
+    [
+     "2022",
+     "ADCC World Championship and superfight"
+    ],
+    [
+     "2022",
+     "WNO heavyweight title"
+    ],
+    [
+     "2019",
+     "ADCC World Championship"
+    ],
+    [
+     "2018",
+     "IBJJF No-Gi Worlds"
+    ],
+    [
+     "2017",
+     "ADCC World Championship"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/gordon-ryan",
+   "from": "New Jersey, USA"
+  },
+  {
+   "id": "diogo-reis",
+   "n": "Diogo Reis",
+   "k": [
+    "diogo reis"
+   ],
+   "team": "Melqui Galvão / Fight Sports",
+   "div": "64 kg",
+   "by": "Melqui Galvão, 2020",
+   "w": 98,
+   "l": 12,
+   "dr": 3,
+   "sub": 34,
+   "f": "Armbar",
+   "holds": [],
+   "t": [
+    [
+     "2025",
+     "IBJJF European"
+    ],
+    [
+     "2024",
+     "ADCC World Championship"
+    ],
+    [
+     "2023",
+     "IBJJF Pan"
+    ],
+    [
+     "2022",
+     "ADCC World Championship"
+    ],
+    [
+     "2022, 2023",
+     "CBJJ Brazilian Nationals"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/diogo-reis",
+   "from": "Manaus, Brazil"
+  },
+  {
+   "id": "garry-tonon",
+   "n": "Garry Tonon",
+   "k": [
+    "tonon"
+   ],
+   "team": "Renzo Gracie Academy",
+   "div": "76.2 kg",
+   "by": "Tom deBlass and Ricardo Almeida, 2013",
+   "w": 72,
+   "l": 29,
+   "dr": 2,
+   "sub": 50,
+   "f": "Inside heel hook",
+   "holds": [
+    "Polaris lightweight champion"
+   ],
+   "t": [
+    [
+     "2026",
+     "Polaris lightweight title"
+    ],
+    [
+     "2016",
+     "EBI light heavyweight"
+    ],
+    [
+     "2015",
+     "EBI lightweight"
+    ],
+    [
+     "2015",
+     "IBJJF No-Gi Pan"
+    ]
+   ],
+   "h": "https://www.bjjheroes.com/bjj-fighters/garry-tonon",
+   "from": "New Jersey, USA"
+  }
+ ],
+ "holders": [
+  {
+   "n": "UFC BJJ champions",
+   "s": "As of December 14, 2026",
+   "h": "https://en.wikipedia.org/wiki/UFC_BJJ",
+   "r": [
+    [
+     "Light heavyweight",
+     "Mason Fowler"
+    ],
+    [
+     "Middleweight",
+     "William Tackett"
+    ],
+    [
+     "Welterweight",
+     "Andrew Tackett"
+    ],
+    [
+     "Lightweight",
+     "Renato Canuto"
+    ],
+    [
+     "Bantamweight",
+     "Jalen Fonacier"
+    ],
+    [
+     "Women’s featherweight",
+     "Aurélie Le Vern"
+    ],
+    [
+     "Women’s flyweight",
+     "Cassia Moura"
+    ]
+   ]
+  },
+  {
+   "n": "ADCC champions",
+   "s": "Kraków, September 2026",
+   "h": "https://www.elitesports.com/blogs/news/bjj-competition-2026",
+   "r": [
+    [
+     "Absolute",
+     "Felipe Pena"
+    ],
+    [
+     "Over 99 kg",
+     "Victor Hugo"
+    ],
+    [
+     "99 kg",
+     "Luke Griffith"
+    ],
+    [
+     "88 kg",
+     "Pawel Jaworski"
+    ],
+    [
+     "77 kg",
+     "Magomed Dzharbaev"
+    ],
+    [
+     "66 kg",
+     "Kennedy Maciel"
+    ],
+    [
+     "Women over 65 kg",
+     "Helena Crevar"
+    ],
+    [
+     "Women 65 kg",
+     "Ana Carolina Vieira"
+    ],
+    [
+     "Women 55 kg",
+     "Jasmine Rocha"
+    ]
+   ]
+  },
+  {
+   "n": "No-Gi Worlds, men",
+   "s": "Las Vegas, December 2026",
+   "h": "https://www.flograppling.com/articles/16609215-2026-ibjjf-no-gi-worlds-results-black-belt-champions",
+   "r": [
+    [
+     "Absolute",
+     "Pawel Jaworski"
+    ],
+    [
+     "Ultra heavy",
+     "Vinicius Gazola"
+    ],
+    [
+     "Super heavy",
+     "Elder Cruz"
+    ],
+    [
+     "Heavy",
+     "Luuk van Nieuwamerongen"
+    ],
+    [
+     "Medium heavy",
+     "Pawel Jaworski"
+    ],
+    [
+     "Middle",
+     "Alexandre de Jesus"
+    ],
+    [
+     "Light",
+     "Cole Abate"
+    ],
+    [
+     "Feather",
+     "Steven Gomez"
+    ],
+    [
+     "Light feather",
+     "Vinicius Inacio"
+    ],
+    [
+     "Rooster",
+     "Lukas Pessoa"
+    ]
+   ]
+  },
+  {
+   "n": "No-Gi Worlds, women",
+   "s": "Las Vegas, December 2026",
+   "h": "https://www.flograppling.com/articles/16609215-2026-ibjjf-no-gi-worlds-results-black-belt-champions",
+   "r": [
+    [
+     "Absolute",
+     "Martyna Kapuscinska"
+    ],
+    [
+     "Super heavy",
+     "Helena Crevar"
+    ],
+    [
+     "Heavy",
+     "Maria Vicentini"
+    ],
+    [
+     "Medium heavy",
+     "Martyna Kapuscinska"
+    ],
+    [
+     "Middle",
+     "Nadia Frankland"
+    ],
+    [
+     "Light",
+     "Gabi McComb"
+    ],
+    [
+     "Feather",
+     "Sabrina Gondim"
+    ],
+    [
+     "Light feather",
+     "Ashlee Funegra"
+    ],
+    [
+     "Rooster",
+     "Mayssa Bastos"
+    ]
+   ]
+  }
+ ],
+ "ufc": {
+  "checked": "2026-12-31",
+  "h": "https://www.ufcalendar.com/blog/ufc-champions-2027-every-belt-next-defense",
+  "r": [
+   {
+    "d": "Heavyweight",
+    "n": "Ciryl Gane",
+    "r": "15–2",
+    "since": "2026-06-14",
+    "df": 1
+   },
+   {
+    "d": "Light heavyweight",
+    "n": "Carlos Ulberg",
+    "r": "14–1",
+    "since": "2026-04-11",
+    "df": 0
+   },
+   {
+    "d": "Middleweight",
+    "n": "Sean Strickland",
+    "r": "31–7",
+    "since": "2026-05-09",
+    "df": 0,
+    "nx": "Nassourdine Imavov, UFC 337"
+   },
+   {
+    "d": "Welterweight",
+    "n": "Islam Makhachev",
+    "r": "29–1",
+    "since": "2025-11-15",
+    "df": 1
+   },
+   {
+    "d": "Lightweight",
+    "n": "Justin Gaethje",
+    "r": "28–5",
+    "since": "2026-06-14",
+    "df": 0
+   },
+   {
+    "d": "Featherweight",
+    "n": "Alexander Volkanovski",
+    "r": "29–4",
+    "since": "2025-04-12",
+    "df": 2
+   },
+   {
+    "d": "Bantamweight",
+    "n": "Petr Yan",
+    "r": "21–5",
+    "since": "2025-12-06",
+    "df": 1
+   },
+   {
+    "d": "Flyweight",
+    "n": "Joshua Van",
+    "r": "18–2",
+    "since": "2025-12-06",
+    "df": 2,
+    "nx": "Manel Kape, UFC 336"
+   },
+   {
+    "d": "Women’s bantamweight",
+    "n": "Kayla Harrison",
+    "r": "20–1",
+    "since": "2025-06-07",
+    "df": 1
+   },
+   {
+    "d": "Women’s flyweight",
+    "n": "Natalia Silva",
+    "r": "21–5–1",
+    "since": "2026-10-03",
+    "df": 0
+   },
+   {
+    "d": "Women’s strawweight",
+    "n": "Mackenzie Dern",
+    "r": "17–5",
+    "since": "2025-10-25",
+    "df": 1
+   }
+  ]
+ }
+}

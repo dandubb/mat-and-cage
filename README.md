@@ -1,0 +1,44 @@
+# Mat & Cage
+
+A static news site plus a collector that reads MMA and BJJ outlets' RSS feeds and adds new stories to a growing archive.
+
+## Put it online
+
+1. Create a GitHub repository and push this folder to its `main` branch.
+2. In the repository: **Settings > Pages > Source: GitHub Actions**.
+3. In **Actions**, run "Update news and publish" once. After that it runs hourly.
+4. Register matandcage.com first, then add it under **Settings > Pages > Custom domain** and point your DNS at GitHub Pages.
+
+Optional AI summaries: add a repository secret called `ANTHROPIC_API_KEY`. Without it, new stories show the headline only. Use of the API is billed to your account.
+
+## Run it yourself
+
+    npm install
+    npm test
+    npm run collect
+    npm start
+
+## What to edit
+
+| File | What it controls |
+| --- | --- |
+| `collector/feeds.json` | Feeds, words that skip a story, words that hold it for review, sport and section keywords |
+| `site/data/site.json` | Lead stories and top picks for Home, MMA and Jiu-jitsu, results, source names |
+| `site/data/events.json` | The events calendar, one per line, in date order. `k`: `enter` or `watch`. `m`: 1 for major events shown on the front page |
+| `site/data/athletes.json` | Athlete profiles, UFC champions (`ufc`) and title holders. `k` lists the lowercase names that link news stories to the profile. Update `checked` when you refresh records |
+| `site/data/articles.json` | The story archive, one per line |
+| `collector/held.json` | Stories naming crimes or allegations. Never published automatically. To run one, copy it into `articles.json` |
+
+The lead and picks stop showing after their `until` dates; the newest stories then take their place. Events, results, athlete records and title holders are edited by hand; `npm test` checks the calendar and records for mistakes. Past events drop off by themselves. FloGrappling, IBJJF and FightBook stories in the starter archive were also added by hand: they have no feed in `feeds.json`.
+
+## Ground rules
+
+Headlines link to the original story. The site does not copy article text or photos. Check each outlet's terms before launch and remove any outlet that asks.
+
+## Logo
+
+`brand/logo/` has the full logo, icon, favicon, one-color black and white versions, and a link-preview banner, each as SVG and PNG. `brand/make_logo.py` redraws the SVGs.
+
+Colors: mat yellow `#ffcf1a`, cage black `#111111`, belt red `#d3202b`, white. Lettering: Sofia Sans Extra Condensed Black (SIL Open Font License).
+
+Once the domain is live, change `og:image` in `site/index.html` to the full address, `https://matandcage.com/assets/banner.png`, so link previews show it.

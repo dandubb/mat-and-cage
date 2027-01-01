@@ -1,0 +1,11 @@
+{
+  "name": "mat-and-cage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node collector/collect.mjs",
+    "test": "node --test",
+    "start": "npx --yes serve site"
+  },
+  "dependencies": { "fast-xml-parser": "^4.5.0" }
+}

@@ -1,0 +1,206 @@
+{
+ "feeds": [
+  {
+   "source": "mmanews",
+   "url": "https://www.mmanews.com/feed/",
+   "lang": "en",
+   "sport": "mma"
+  },
+  {
+   "source": "sherdog",
+   "url": "https://www.sherdog.com/rss/news.xml",
+   "lang": "en",
+   "sport": "mma"
+  },
+  {
+   "source": "cageside",
+   "url": "https://cagesidepress.com/feed/",
+   "lang": "en",
+   "sport": "mma"
+  },
+  {
+   "source": "lowkick",
+   "url": "https://www.lowkickmma.com/feed/",
+   "lang": "en",
+   "sport": "mma"
+  },
+  {
+   "source": "bjjee",
+   "url": "https://www.bjjee.com/feed/",
+   "lang": "en",
+   "sport": "bjj"
+  },
+  {
+   "source": "bjjdoc",
+   "url": "https://bjjdoc.com/feed/",
+   "lang": "en",
+   "sport": "bjj"
+  },
+  {
+   "source": "bjjworld",
+   "url": "https://bjj-world.com/feed",
+   "lang": "en",
+   "sport": "bjj"
+  },
+  {
+   "source": "graciemag",
+   "url": "https://www.graciemag.com/feed",
+   "lang": "pt",
+   "sport": "bjj"
+  },
+  {
+   "source": "jits",
+   "url": "https://jitsmagazine.com/feed/",
+   "lang": "en",
+   "sport": "bjj"
+  },
+  {
+   "source": "grapplearts",
+   "url": "https://www.grapplearts.com/feed",
+   "lang": "en",
+   "section": "training",
+   "sport": "bjj"
+  }
+ ],
+ "skip": [
+  "looksmaxx",
+  "gynecomastia",
+  "insulin",
+  "bodybuilder",
+  "clavicular",
+  "zuckerberg",
+  "elon musk",
+  "mma news today",
+  "odds",
+  "betting",
+  "how to watch",
+  "chatbot",
+  "parody"
+ ],
+ "hold": [
+  "arrest",
+  "charged",
+  "abuse",
+  "assault",
+  "rape",
+  "se*ual",
+  "sexual",
+  "molest",
+  "murder",
+  "lawsuit",
+  "accused",
+  "allegation",
+  "convicted",
+  "preso",
+  "abuso",
+  "estupro",
+  "acusado"
+ ],
+ "sections": {
+  "bjj": {
+   "rules": [
+    "rule",
+    "rulebook",
+    "ban ",
+    "banned",
+    "regra"
+   ],
+   "gear": [
+    "review",
+    "dvd",
+    "best gi"
+   ],
+   "competition": [
+    "results",
+    "championship",
+    "worlds",
+    "ufc bjj",
+    "adcc",
+    "cji",
+    "polaris",
+    "trials",
+    " vs",
+    "tournament",
+    "submits",
+    "chokes",
+    "wins",
+    "mundial",
+    "europeu",
+    "torneio",
+    "pan "
+   ],
+   "training": [
+    "how to",
+    "technique",
+    "guard",
+    "escape",
+    "choke from",
+    "drill",
+    "tips",
+    "training",
+    "coach",
+    "guia",
+    "treino"
+   ],
+   "athletes": [
+    "danaher",
+    "ryan",
+    "gracie",
+    "galvao",
+    "ruotolo",
+    "musumeci",
+    "tackett",
+    "interview",
+    "black belt",
+    "ranking",
+    "medalha"
+   ]
+  },
+  "mma": {
+   "crossover": [
+    "boxing",
+    "boxer",
+    "kickboxing",
+    "k-1",
+    "muay thai",
+    " raf ",
+    "wrestling",
+    "bkfc",
+    "bare-knuckle",
+    "jake paul",
+    "mayweather"
+   ],
+   "leagues": [
+    "pfl",
+    "mvp",
+    "rizin",
+    "oktagon",
+    "one championship",
+    "one fc",
+    "bellator",
+    "cage warriors",
+    "ksw",
+    "lfa",
+    "cffc",
+    "ki mma",
+    "invicta"
+   ],
+   "ufc": [
+    "ufc",
+    "dana white",
+    "meta apex"
+   ]
+  }
+ },
+ "fallback": {
+  "bjj": "culture",
+  "mma": "news"
+ },
+ "bjjWords": [
+  "bjj",
+  "jiu-jitsu",
+  "jiu jitsu",
+  "adcc",
+  "ibjjf"
+ ]
+}

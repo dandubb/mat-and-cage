@@ -1,0 +1,169 @@
+{
+ "updated": "2027-01-01T16:20:00Z",
+ "picks": {
+  "home": [
+   "https://www.sherdog.com/news/news/Islam-Makhachev-to-face-Jason-Jackson-in-RAF-17-wrestling-headliner-204166",
+   "https://www.bjjee.com/bjj-news/mica-galvao-to-skip-cji-3-amid-legal-case-involving-his-father/",
+   "https://www.sherdog.com/news/news/Rajabali-Shaidullaev-retains-title-Shinya-Aoki-retires-with-win-at-Super-Rizin-6-204174"
+  ],
+  "mma": [
+   "https://www.mmanews.com/article/brandon-moreno-admits-he-cant-pick-winner-ufc-336-fight",
+   "https://www.mmanews.com/article/rizin-first-us-event-hawaii-ufc-japan-ren-hiramoto",
+   "https://www.mmanews.com/article/dana-white-says-ufc-simulcasts-tnt-tbs-will-start-2027-thats"
+  ],
+  "bjj": [
+   "https://www.bjjee.com/bjj-news/mica-galvao-to-skip-cji-3-amid-legal-case-involving-his-father/",
+   "https://www.flograppling.com/articles/16703468-europeu-2027-torneio-alcanca-capacidade-maxima-em-portugal",
+   "https://www.bjjee.com/bjj-news/ufc-bjj-15-books-deiveson-figueiredo-vs-brandon-moreno/"
+  ]
+ },
+ "picksUntil": "2027-01-08",
+ "sources": {
+  "mmanews": {
+   "n": "MMA News",
+   "h": "https://www.mmanews.com/"
+  },
+  "sherdog": {
+   "n": "Sherdog",
+   "h": "https://www.sherdog.com/"
+  },
+  "cageside": {
+   "n": "Cageside Press",
+   "h": "https://cagesidepress.com/"
+  },
+  "lowkick": {
+   "n": "LowKick MMA",
+   "h": "https://www.lowkickmma.com/"
+  },
+  "bjjee": {
+   "n": "BJJ Eastern Europe",
+   "h": "https://www.bjjee.com/"
+  },
+  "bjjdoc": {
+   "n": "BJJ Doc",
+   "h": "https://bjjdoc.com/"
+  },
+  "bjjworld": {
+   "n": "BJJ World",
+   "h": "https://bjj-world.com/"
+  },
+  "graciemag": {
+   "n": "Graciemag",
+   "h": "https://www.graciemag.com/"
+  },
+  "jits": {
+   "n": "Jits Magazine",
+   "h": "https://jitsmagazine.com/"
+  },
+  "grapplearts": {
+   "n": "Grapplearts",
+   "h": "https://www.grapplearts.com/"
+  },
+  "flo": {
+   "n": "FloGrappling",
+   "h": "https://www.flograppling.com/"
+  },
+  "ibjjf": {
+   "n": "IBJJF",
+   "h": "https://ibjjf.com/news"
+  },
+  "fightbook": {
+   "n": "FightBook MMA",
+   "h": "https://www.fightbookmma.com/"
+  },
+  "bjjheroes": {
+   "n": "BJJ Heroes",
+   "h": "https://www.bjjheroes.com/"
+  }
+ },
+ "results": [
+  {
+   "n": "Super RIZIN 6",
+   "d": "2026-12-31",
+   "sp": "mma",
+   "r": [
+    "Shaidullaev kept the featherweight title",
+    "Shinya Aoki def. Taisei Sakuraba, decision"
+   ],
+   "h": "https://cagesidepress.com/2026/12/30/super-rizin-6-full-results/"
+  },
+  {
+   "n": "Oktagon 100",
+   "d": "2026-12-29",
+   "sp": "mma",
+   "r": [
+    "Makhmud Muradov def. Krzysztof Jotko, decision"
+   ],
+   "h": "https://cagesidepress.com/2026/12/29/oktagon-100-full-results/"
+  },
+  {
+   "n": "CFFC BJJ 19",
+   "d": "2026-12-29",
+   "r": [
+    "Oliver Taza def. Jacob Couch, heel hook",
+    "Keith Krikorian def. Alex West, armbar"
+   ],
+   "h": "https://fightbookmma.com/cffc-bjj-19-results",
+   "sp": "bjj"
+  },
+  {
+   "n": "UFC 335",
+   "d": "2026-12-12",
+   "sp": "mma",
+   "r": [
+    "Diego Lopes def. Charles Oliveira, knockout"
+   ],
+   "h": "https://www.lowkickmma.com/paddy-pimblett-once-challenged-charles-oliveira-but-now-believes-its-time-for-do-bronxs-to-retire/"
+  },
+  {
+   "n": "IBJJF No-Gi Worlds",
+   "d": "2026-12-12",
+   "r": [
+    "Pawel Jaworski, double gold",
+    "Martyna Kapuscinska, double gold"
+   ],
+   "h": "https://www.flograppling.com/articles/16622295-mundial-no-gi-2026-pawel-jaworski-e-martyna-kapuscinska-reinam",
+   "sp": "bjj"
+  },
+  {
+   "n": "UFC BJJ 14",
+   "d": "2026-12-03",
+   "r": [
+    "Andrew Tackett def. Chris Wojcik",
+    "Aurélie Le Vern won the women’s featherweight title"
+   ],
+   "h": "https://en.wikipedia.org/wiki/UFC_BJJ",
+   "sp": "bjj"
+  },
+  {
+   "n": "Polaris 40",
+   "d": "",
+   "r": [
+    "Garry Tonon def. Sam McNally, kimura"
+   ],
+   "h": "https://jitsmagazine.com/polaris-40-full-results-and-highlights/",
+   "sp": "bjj"
+  }
+ ],
+ "leads": {
+  "home": {
+   "u": "https://www.mmanews.com/article/mvp-releases-pfl-fighters-roster-overhaul-mvp-mma",
+   "headline": "The PFL becomes MVP MMA, and fighters are being cut",
+   "deck": "Jake Paul’s MVP took on the roster in a July merger. The day before the January 1 name change, it began letting fighters go.",
+   "until": "2027-01-04"
+  },
+  "mma": {
+   "u": "https://www.mmanews.com/article/diego-lopes-wants-justin-gaethje-two-belts-line-theres-major",
+   "headline": "Who fights next for the UFC lightweight title?",
+   "deck": "Diego Lopes wants Justin Gaethje in March or April. Gaethje hasn’t said whether he will fight again, and Arman Tsarukyan is waiting too.",
+   "until": "2027-01-08"
+  },
+  "bjj": {
+   "u": "https://jitsmagazine.com/ibjjf-announces-straight-foot-lock-ban-for-white-belts-starting-in-2027/",
+   "headline": "White belts can’t use the straight foot lock from January 1",
+   "deck": "The IBJJF’s 2027 rulebook makes it illegal for adult and master white belts, and for 16- and 17-year-olds at any belt. Academies can still teach it.",
+   "belt": "white",
+   "until": "2027-01-08"
+  }
+ }
+}
