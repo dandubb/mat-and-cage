@@ -53,13 +53,6 @@
    "url": "https://jitsmagazine.com/feed/",
    "lang": "en",
    "sport": "bjj"
-  },
-  {
-   "source": "grapplearts",
-   "url": "https://www.grapplearts.com/feed",
-   "lang": "en",
-   "section": "training",
-   "sport": "bjj"
   }
  ],
  "skip": [
@@ -94,7 +87,12 @@
   "preso",
   "abuso",
   "estupro",
-  "acusado"
+  "acusado",
+  "exposed",
+  "fake black belt",
+  "fake bjj",
+  "fraud",
+  "scam"
  ],
  "sections": {
   "bjj": {

@@ -29,7 +29,7 @@ Optional AI summaries: add a repository secret called `ANTHROPIC_API_KEY`. Witho
 | `site/data/articles.json` | The story archive, one per line |
 | `collector/held.json` | Stories naming crimes or allegations. Never published automatically. To run one, copy it into `articles.json` |
 
-The lead and picks stop showing after their `until` dates; the newest stories then take their place. Events, results, athlete records and title holders are edited by hand; `npm test` checks the calendar and records for mistakes. Past events drop off by themselves. FloGrappling, IBJJF and FightBook stories in the starter archive were also added by hand: they have no feed in `feeds.json`.
+The lead and picks stop showing after their `until` dates; the newest stories then take their place. Events, results, athlete records and title holders are edited by hand; `npm test` checks the calendar and records for mistakes. Past events drop off by themselves. FloGrappling, IBJJF, FightBook and Grapplearts stories in the starter archive have no feed in `feeds.json` (Grapplearts blocks the collector), so new ones must be added by hand.
 
 ## Ground rules
 
