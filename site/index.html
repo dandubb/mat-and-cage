@@ -23,6 +23,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .w{max-width:1272px;margin:auto;padding-inline:16px}
 ul{list-style:none;margin:0;padding:0}[hidden]{display:none!important}
 .meta{font-size:15px;color:var(--soft)}
+.langs{display:flex;align-items:center;gap:10px;min-height:44px;width:fit-content;cursor:pointer}.langs input{width:20px;height:20px;margin:0;accent-color:#111}
 a[target=_blank]::after{content:" (opens in a new tab)";position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -232,6 +233,7 @@ aside li{border-top:1px solid var(--line)}
 <div class="w cols">
   <div>
     <header><h2 id="title">Latest news</h2><select id="src" aria-label="Filter by source"><option value="">All sources</option></select></header>
+    <label class="langs" id="langs" hidden><input type="checkbox" id="lang"><span>Include stories in other languages</span></label>
     <div id="feed" aria-live="polite"><p class="none">Loading stories…</p></div>
     <button class="more" id="more" hidden>Show more stories</button>
   </div>
@@ -274,8 +276,8 @@ SUB={mma:{ufc:'UFC',leagues:'Other leagues',news:'More news'},bjj:{competition:'
 ART={mma:'cageart',bjj:'gi',striking:'ring',wrestling:'circle',karate:'boards'},
 BELT={white:['#fbfbf8','#c3c3bd','#111'],blue:['#2f8fe8','#1c62a8','#111'],purple:['#6b3fa0','#472a70','#111'],brown:['#6b4226','#472a17','#111'],black:['#111','#3d3d3d','#d3202b']},
 md=d=>when(d).toLocaleDateString('en-US',{month:'short',day:'numeric'});
-let A=[],C={},E=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set;
-try{saved=new Set(JSON.parse(localStorage.getItem('mc-saved')||localStorage.getItem('bash-saved')||'[]'))}catch{}
+let A=[],C={},E=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set,langs=false;
+try{saved=new Set(JSON.parse(localStorage.getItem('mc-saved')||localStorage.getItem('bash-saved')||'[]'));langs=localStorage.getItem('mc-langs')==='1'}catch{}
 const src=s=>C.sources[s]?.n||s,
 sec=()=>{const h=location.hash.slice(1);return S[h]||who()||SUB[h.split('-')[0]]?.[h.split('-')[1]]?h:'home'},
 sport=()=>{const k=sec().split('-')[0];return SUB[k]?k:''},
@@ -285,15 +287,16 @@ about=(p,a)=>p.k.some(k=>flat(a.t+' '+a.x).includes(k)),
 rec=p=>p.w+'–'+p.l+(p.dr?'–'+p.dr:''),rate=p=>Math.round(p.sub/p.w*100),
 page=n=>{const p=P.athletes.find(a=>a.n===n);return p?`<a href="#athlete-${esc(p.id)}">${esc(n)}</a>`:esc(n)},
 meta=a=>esc(src(a.s))+({pt:', in Portuguese',fr:', in French'}[a.l]||''),
-live=d=>!d||when(d)>=new Date;
+live=d=>!d||when(d)>=new Date,
+reads=a=>langs||a.l==='en';
 function front(){
-  const sp=sport(),k=sp||'home',T=sp?A.filter(a=>a.sp===sp):A,c=C.leads[k],l=c&&live(c.until)&&A.find(a=>a.u===c.u),a=l||T.find(a=>a.l==='en'&&(a.c==='ufc'||a.c==='competition'||sp&&sp!=='mma'&&sp!=='bjj'))||T[0];if(!a)return;
+  const sp=sport(),k=sp||'home',T=A.filter(a=>reads(a)&&(!sp||a.sp===sp)),c=C.leads[k],l=c&&live(c.until)&&A.find(a=>a.u===c.u),a=l||T.find(a=>a.l==='en'&&(a.c==='ufc'||a.c==='competition'||sp&&sp!=='mma'&&sp!=='bjj'))||T[0];if(!a)return;
   const t=l?c.headline:a.t;
   $('lead').className='lead '+({mma:'cage',striking:'cage',wrestling:'blue',karate:'red'}[a.sp]||'');for(const k in ART)$(ART[k]).toggleAttribute('hidden',k!==a.sp);
   $('lh').textContent=t;$('lh').href=$('lg').href=a.u;$('ld').textContent=l?c.deck:a.x;$('lm').textContent='Reported by '+src(a.s)+', '+md(a.d);
   const b=BELT[(l&&c.belt)||(t.match(/\b(white|blue|purple|brown|black) belt/i)||[])[1]?.toLowerCase()]||BELT.black;
   ['--belt','--edge','--tip'].forEach((k,i)=>$('gi').style.setProperty(k,b[i]));
-  const p=live(C.picksUntil)?(C.picks[k]||[]).map(u=>A.find(x=>x.u===u)).filter(x=>x&&x!==a):[];
+  const p=live(C.picksUntil)?(C.picks[k]||[]).map(u=>A.find(x=>x.u===u)).filter(x=>x&&x!==a&&reads(x)):[];
   for(const x of T)if(p.length<3&&x!==a&&!p.includes(x)&&!p.some(y=>y.c===x.c))p.push(x);
   $('picks').innerHTML=p.slice(0,3).map(x=>`<article><h2><a href="${url(x.u)}" lang="${esc(x.l)}">${esc(x.t)}</a></h2>${x.x?`<p>${esc(x.x)}</p>`:''}<p class="meta">${meta(x)}</p></article>`).join('');
   const J=A.filter(a=>a.sp==='bjj'&&a.l==='en'),seen=p.concat(a);
@@ -307,7 +310,10 @@ function side(){
 }
 function feed(){
   const s=sec(),me=who(),sp=sport(),sub=sp&&s.split('-')[1],plain=!$('q').value.trim()&&!$('src').value,q=$('q').value.trim().toLowerCase(),f=$('src').value,
-  L=A.filter(a=>(s==='home'||(me?about(me,a):s==='saved'?saved.has(a.u):s==='athletes'?a.sp==='bjj'&&a.c==='athletes':a.sp===sp&&(!sub||a.c===sub)))&&(!f||a.s===f||a.also?.some(x=>x.s===f))&&(!q||q.split(/\s+/).every(w=>(a.t+' '+a.x+' '+src(a.s)).toLowerCase().includes(w))));
+  M=A.filter(a=>(s==='home'||(me?about(me,a):s==='saved'?saved.has(a.u):s==='athletes'?a.sp==='bjj'&&a.c==='athletes':a.sp===sp&&(!sub||a.c===sub)))&&(!f||a.s===f||a.also?.some(x=>x.s===f))&&(!q||q.split(/\s+/).every(w=>(a.t+' '+a.x+' '+src(a.s)).toLowerCase().includes(w)))),
+  // Saved stories, and a source the reader picked, always show in any language.
+  any=s==='saved'||!!f,L=any?M:M.filter(reads);
+  $('langs').hidden=any||M.every(a=>a.l==='en');$('lang').checked=langs;
   $('front').hidden=!(plain&&(s==='home'||s===sp));$('tech').hidden=!(plain&&(s==='home'||s==='bjj'));$('champs').hidden=!(plain&&s==='mma');
   $('sub').hidden=!sp;$('sub').innerHTML=sp?`<div class="w"><b>${S[sp]}</b>${Object.entries({'':'All',...SUB[sp]}).map(([k,v])=>`<a href="#${sp}${k&&'-'+k}"${(sub||'')===k?' aria-current="page"':''}>${v}</a>`).join('')}</div>`:'';
   $('cal').hidden=s!=='events';$('ath').hidden=s!=='athletes';$('pro').hidden=!me;document.querySelector('.cols').hidden=s==='events';
@@ -354,6 +360,7 @@ $('q').addEventListener('input',()=>{n=20;if(sec()==='events'||sec()==='athletes
 $('sort').addEventListener('change',rows);
 $('kind').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;for(const x of $('kind').querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);months()});
 $('months').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;document.querySelectorAll('.evt.on').forEach(x=>x.classList.remove('on'));const r=[...document.querySelectorAll('.evt')].filter(x=>x.dataset.days.split(' ').includes(b.dataset.go));r.forEach(x=>x.classList.add('on'));r[0]?.scrollIntoView({block:'nearest'})});$('src').addEventListener('change',()=>{n=20;feed()});
+$('lang').addEventListener('change',e=>{langs=e.target.checked;try{localStorage.setItem('mc-langs',langs?'1':'0')}catch{}n=20;front();feed()});
 $('more').addEventListener('click',()=>{n+=20;feed()});
 addEventListener('hashchange',()=>{n=20;if(sec()==='events'||sec()==='athletes'||who()){$('q').value='';$('src').value=''}profile();front();side();feed();scrollTo(0,0)});
 (async()=>{
