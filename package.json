@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "collect": "node collector/collect.mjs",
+    "guide": "node collector/guide.mjs",
     "test": "node --test",
     "start": "npx --yes serve site"
   },

@@ -33,6 +33,10 @@ The lead and picks stop showing after their `until` dates; the newest stories th
 
 Feed options: `section` fixes the section, `mixed` sorts a promotion that runs several sports, `english` keeps only the English copy of stories posted in two languages.
 
+## Weekly fight guide
+
+`collector/guide.mjs` writes `site/guides/<Friday>.html` on every update, from the calendar, results and story archive. It uses no AI. A new edition opens each Friday (US Eastern) and covers ten days; older editions stay as they were. It is only as good as `events.json` and the `results` in `site.json`, so keep those current. Run it by hand with `npm run guide`.
+
 ## Ground rules
 
 Headlines link to the original story. The site does not copy article text or photos. Check each outlet's terms before launch and remove any outlet that asks.

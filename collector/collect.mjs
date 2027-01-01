@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseFeed, english, triage, place, merge, toLines } from './lib.mjs';
 import { summarize } from './summarize.mjs';
+import { writeGuide, load } from './guide.mjs';
 
 const at = p => new URL(p, import.meta.url);
 const read = async (p, or) => { try { return JSON.parse(await readFile(at(p), 'utf8')); } catch (e) { if (or !== undefined && e.code === 'ENOENT') return or; throw e; } };
@@ -34,3 +35,4 @@ await writeFile(at('../site/data/articles.json'), toLines(archive));
 await writeFile(at('../site/data/site.json'), JSON.stringify(site, null, 1) + '\n');
 await writeFile(at('held.json'), JSON.stringify(held, null, 1) + '\n');
 console.log(`${added} stories added, ${archive.length} in the archive, ${held.length} held for review`);
+try { console.log(`guide: ${(await writeGuide(await load()))?.title ?? 'nothing to write'}`); } catch (e) { console.warn(`guide: ${e.message}`); }
