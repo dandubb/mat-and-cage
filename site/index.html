@@ -160,6 +160,12 @@ a[target=_blank]::after{content:" (opens in a new tab)";position:absolute;width:
 </div>
 
 <style>
+.join{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 0;max-width:520px;width:100%}.join label{grid-column:1/-1;font-weight:700}.join input{height:54px;border:3px solid #111;border-right:0;background:#fff;color:#111;padding:0 14px;font:inherit;border-radius:0}.join button{height:54px;border:0;background:#111;color:#fff;padding:0 22px;font:inherit;font-weight:700;cursor:pointer}
+@media(max-width:480px){.join{grid-template-columns:minmax(0,1fr);gap:8px}.join input{border-right:3px solid #111}}
+.news{background:var(--mat);color:#111;padding-block:30px 34px}.news .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:center}.news h2{font-size:56px;font-weight:900;line-height:.95}.news p{margin-top:8px;font-size:19px;max-width:40ch}.news .meta{color:#111;font-size:15px}.news :focus-visible{outline-color:#111}@media(max-width:760px){.news .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="news" id="news" hidden aria-label="Newsletter"><div class="w"><div><h2>The Warm-Up</h2><p>Your week in martial arts, in about five minutes. Free, every Friday.</p></div><div><div id="join"></div><p class="meta">One email a week. Unsubscribe any time. <a href="privacy.html" style="text-decoration:underline">Privacy</a></p></div></div></section>
+<style>
 .band{background:var(--mat);color:#111;padding-block:32px;background-image:linear-gradient(90deg,#0002 2px,transparent 2px),linear-gradient(#0002 2px,transparent 2px);background-size:220px 220px;background-position:50% 60px}
 .band h1{font-size:clamp(50px,7vw,88px);font-weight:900;line-height:.9}.band .w>p{margin-top:12px;font-size:19px;max-width:60ch}
 .band :focus-visible{outline-color:#111}
@@ -280,7 +286,7 @@ SUB={mma:{ufc:'UFC',leagues:'Other leagues',news:'More news'},bjj:{competition:'
 ART={mma:'cageart',bjj:'gi',striking:'ring',wrestling:'circle',taekwondo:'boards'},
 BELT={white:['#fbfbf8','#c3c3bd','#111'],blue:['#2f8fe8','#1c62a8','#111'],purple:['#6b3fa0','#472a70','#111'],brown:['#6b4226','#472a17','#111'],black:['#111','#3d3d3d','#d3202b']},
 md=d=>when(d).toLocaleDateString('en-US',{month:'short',day:'numeric'});
-let A=[],C={},E=[],G=[],F=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set,langs=false;
+let joined=false,A=[],C={},E=[],G=[],F=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set,langs=false;
 try{saved=new Set(JSON.parse(localStorage.getItem('mc-saved')||localStorage.getItem('bash-saved')||'[]'));langs=localStorage.getItem('mc-langs')==='1'}catch{}
 const src=s=>C.sources[s]?.n||s,
 sec=()=>{const h=location.hash.slice(1);return S[h]||who()||SUB[h.split('-')[0]]?.[h.split('-')[1]]?h:'home'},
@@ -320,7 +326,7 @@ function feed(){
   // Saved stories, and a source the reader picked, always show in any language.
   any=s==='saved'||!!f,L=any?M:M.filter(reads);
   $('langs').hidden=any||M.every(a=>a.l==='en');$('lang').checked=langs;
-  $('front').hidden=!(plain&&(s==='home'||s===sp)&&A.some(a=>!sp||a.sp===sp));$('tech').hidden=!(plain&&(s==='home'||s==='bjj'));$('champs').hidden=!(plain&&s==='mma');
+  $('news').hidden=!(joined&&plain&&(s==='home'||s===sp));$('front').hidden=!(plain&&(s==='home'||s===sp)&&A.some(a=>!sp||a.sp===sp));$('tech').hidden=!(plain&&(s==='home'||s==='bjj'));$('champs').hidden=!(plain&&s==='mma');
   $('sub').hidden=!sp;$('sub').innerHTML=sp?`<div class="w"><b>${S[sp]}</b>${Object.entries(Object.keys(SUB[sp]).length?{'':'All',...SUB[sp]}:{}).map(([k,v])=>`<a href="#${sp}${k&&'-'+k}"${(sub||'')===k?' aria-current="page"':''}>${v}</a>`).join('')}</div>`:'';
   $('cal').hidden=s!=='events';$('ath').hidden=s!=='athletes';$('pro').hidden=!me;document.querySelector('.cols').hidden=s==='events';
   $('title').textContent=me?'In the news':s==='athletes'&&!q?'Athlete news':q?`${L.length} ${L.length===1?'story':'stories'} for “${$('q').value.trim()}”${sp?' in '+S[sp]:''}`:s==='home'?'Latest news':sub?SUB[sp][sub]:sp?'Latest in '+(sp==='mma'?'MMA':S[sp].toLowerCase()):S[s];
@@ -374,6 +380,7 @@ addEventListener('hashchange',()=>{n=20;if(sec()==='events'||sec()==='athletes'|
   fetch('data/features.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(g=>{F=g;if(A.length)front()}).catch(()=>{});
   try{[A,C,E,P]=await Promise.all(['articles','site','events','athletes'].map(f=>fetch(`data/${f}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()})))}
   catch{$('front').hidden=$('tech').hidden=true;$('feed').innerHTML='<p class="none">Stories didn’t load. Reload the page to try again.</p>';return}
+  import('./assets/signup.js').then(m=>{joined=m.signup($('join'),C.newsletter);feed()}).catch(()=>{});
   $('updated').textContent='Updated '+new Date(C.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
   $('src').insertAdjacentHTML('beforeend',Object.entries(C.sources).map(([k,v])=>`<option value="${esc(k)}">${esc(v.n)}</option>`).join(''));
   $('sl').innerHTML=Object.values(C.sources).map(v=>`<li><a href="${url(v.h)}">${esc(v.n)}</a></li>`).join('');

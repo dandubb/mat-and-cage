@@ -18,3 +18,5 @@ a[target=_blank]::after{content:" (opens in a new tab)";position:absolute;width:
 footer{background:#111;color:#fff}footer .w{display:flex;gap:28px;padding-block:18px}footer a{min-height:44px;display:flex;align-items:center}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}nav :focus-visible,footer :focus-visible{outline-color:#fff}
 @media(max-width:600px){header img{height:62px}}
+.join{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 0;max-width:520px;width:100%}.join label{grid-column:1/-1;font-weight:700}.join input{height:54px;border:3px solid #111;border-right:0;background:#fff;color:#111;padding:0 14px;font:inherit;border-radius:0}.join button{height:54px;border:0;background:#111;color:#fff;padding:0 22px;font:inherit;font-weight:700;cursor:pointer}
+@media(max-width:480px){.join{grid-template-columns:minmax(0,1fr);gap:8px}.join input{border-right:3px solid #111}}
