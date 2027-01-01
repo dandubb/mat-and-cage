@@ -49,14 +49,14 @@ test('summary: used when good, dropped when NONE', async () => {
   assert.equal(await summarize(a, { key: 'k', fetchFn: reply('NONE') }), '');
   assert.equal(await summarize(a, { key: '' }), '');
 });
-test('karate, taekwondo and Muay Thai sources', () => {
+test('taekwondo and Muay Thai sources', () => {
   const feed = s => cfg.feeds.find(f => f.source === s), one = feed('onefc');
   assert.deepEqual(place({ t: 'Muaythai X Opens The Season' }, cfg, feed('ifma')), { sp: 'striking', c: 'kick' });
   assert.deepEqual(place({ t: 'Rodtang: What Is Next', body: 'The Muay Thai star has five options.' }, cfg, one), { sp: 'striking', c: 'kick' });
   assert.deepEqual(place({ t: 'Heavyweight Gold On The Line', body: 'They meet for the MMA title. The card has Muay Thai too.' }, cfg, one), { sp: 'mma', c: 'leagues' });
   assert.equal(place({ t: 'Ruotolo Wins Submission Of The Year', body: '' }, cfg, one).sp, 'bjj');
-  assert.deepEqual(place({ t: 'Karate Combat Adds Title Fight' }, cfg, { sport: 'mma' }), { sp: 'karate', c: 'karate' });
-  assert.deepEqual(place({ t: 'Kukkiwon Names President' }, cfg, { sport: 'karate' }), { sp: 'karate', c: 'taekwondo' });
+  assert.equal(place({ t: 'Taekwondo Champion Moves To MMA Gym' }, cfg, { sport: 'mma' }).sp, 'taekwondo');
+  assert.deepEqual(place({ t: 'Kukkiwon Names President' }, cfg, { sport: 'taekwondo' }), { sp: 'taekwondo', c: 'taekwondo' });
   assert.equal(english({ t: 'India to host World Taekwondo Grand Prix Challenge in 2027', body: '' }), true);
   assert.equal(english({ t: 'India será sede del Grand Prix Challenge de Taekwondo en 2027', body: '' }), false);
   assert.equal(triage({ t: 'Iran: Hadi Saei’s presidency under judicial review' }, cfg), 'hold');

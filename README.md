@@ -1,6 +1,6 @@
 # Mat & Cage
 
-A static news site plus a collector that reads MMA, jiu-jitsu, boxing, Muay Thai, wrestling, judo, karate and taekwondo outlets' RSS feeds and adds new stories to a growing archive.
+A static news site plus a collector that reads MMA, jiu-jitsu, boxing, Muay Thai, wrestling, judo and taekwondo outlets' RSS feeds and adds new stories to a growing archive.
 
 ## Put it online
 
@@ -29,7 +29,7 @@ Optional AI summaries: add a repository secret called `ANTHROPIC_API_KEY`. Witho
 | `site/data/articles.json` | The story archive, one per line |
 | `collector/held.json` | Stories naming crimes or allegations. Never published automatically. To run one, copy it into `articles.json` |
 
-The lead and picks stop showing after their `until` dates; the newest stories then take their place. Events, results, athlete records and title holders are edited by hand; `npm test` checks the calendar and records for mistakes. Past events drop off by themselves. FloGrappling, IBJJF, FightBook, Grapplearts and Mat Talk Online stories in the starter archive have no feed in `feeds.json` (Grapplearts and Mat Talk Online block the collector), so new ones must be added by hand. The World Karate Federation has no feed either, so its stories are added by hand.
+The lead and picks stop showing after their `until` dates; the newest stories then take their place. Events, results, athlete records and title holders are edited by hand; `npm test` checks the calendar and records for mistakes. Past events drop off by themselves. FloGrappling, IBJJF, FightBook, Grapplearts and Mat Talk Online stories in the starter archive have no feed in `feeds.json` (Grapplearts and Mat Talk Online block the collector), so new ones must be added by hand.
 
 Feed options: `section` fixes the section, `mixed` sorts a promotion that runs several sports, `english` keeps only the English copy of stories posted in two languages.
 

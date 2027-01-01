@@ -131,7 +131,7 @@
    "source": "mastkd",
    "url": "https://www.mastkd.com/feed/",
    "lang": "en",
-   "sport": "karate",
+   "sport": "taekwondo",
    "section": "taekwondo",
    "english": true
   },
@@ -139,15 +139,8 @@
    "source": "britishtkd",
    "url": "https://www.britishtaekwondo.org.uk/feed/",
    "lang": "en",
-   "sport": "karate",
+   "sport": "taekwondo",
    "section": "taekwondo"
-  },
-  {
-   "source": "francsjeux",
-   "url": "https://www.francsjeux.com/en/tag/karate/feed/",
-   "lang": "fr",
-   "sport": "karate",
-   "section": "karate"
   }
  ],
  "skip": [
@@ -301,14 +294,6 @@
     "judo",
     "ijf"
    ]
-  },
-  "karate": {
-   "taekwondo": [
-    "taekwondo",
-    "tae kwon",
-    "kukkiwon",
-    "poomsae"
-   ]
   }
  },
  "fallback": {
@@ -316,7 +301,7 @@
   "mma": "news",
   "striking": "boxing",
   "wrestling": "wrestling",
-  "karate": "karate"
+  "taekwondo": "taekwondo"
  },
  "route": [
   {
@@ -330,9 +315,8 @@
    ]
   },
   {
-   "sport": "karate",
+   "sport": "taekwondo",
    "words": [
-    "karate",
     "taekwondo",
     "tae kwon"
    ]

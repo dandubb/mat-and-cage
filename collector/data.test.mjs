@@ -14,5 +14,5 @@ test('athletes: unique ids, sensible records', () => {
 });
 test('stories: known sport, source and link', () => {
   const { sources } = load('site');
-  for (const a of load('articles')) { assert.ok(['mma', 'bjj', 'striking', 'wrestling', 'karate'].includes(a.sp), a.t); assert.ok(sources[a.s], a.t); web(a.u); }
+  for (const a of load('articles')) { assert.ok(['mma', 'bjj', 'striking', 'wrestling', 'taekwondo'].includes(a.sp), a.t); assert.ok(sources[a.s], a.t); web(a.u); }
 });

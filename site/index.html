@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Mat &amp; Cage</title>
-<meta name="description" content="Martial arts news in one place: MMA, jiu-jitsu, boxing, Muay Thai, kickboxing, wrestling, judo, karate and taekwondo, with events, results and champions.">
+<meta name="description" content="Martial arts news in one place: MMA, jiu-jitsu, boxing, Muay Thai, kickboxing, wrestling, judo and taekwondo, with events, results and champions.">
 <meta property="og:title" content="Mat &amp; Cage">
 <meta property="og:description" content="Martial arts news, events, results and champions in one place.">
 <meta property="og:image" content="https://matandcage.com/assets/banner.png">
@@ -174,7 +174,7 @@ a[target=_blank]::after{content:" (opens in a new tab)";position:absolute;width:
 @media(max-width:800px){.month{grid-template-columns:minmax(0,1fr)}.grid{max-width:420px}.evt{grid-template-columns:82px minmax(0,1fr)}}
 </style>
 <section id="cal" hidden><div class="band"><div class="w"><h1>Events</h1><p id="next"></p>
-  <div class="seg" id="kind"><button data-k="" aria-pressed="true">All events</button><button data-k="mma" aria-pressed="false">MMA</button><button data-k="bjj" aria-pressed="false">Jiu-jitsu</button><button data-k="striking" aria-pressed="false">Striking</button><button data-k="wrestling" aria-pressed="false">Wrestling and judo</button><button data-k="karate" aria-pressed="false">Karate and taekwondo</button><button data-k="enter" aria-pressed="false">Tournaments to enter</button><a href="https://smoothcomp.com/">Find local tournaments on Smoothcomp</a></div>
+  <div class="seg" id="kind"><button data-k="" aria-pressed="true">All events</button><button data-k="mma" aria-pressed="false">MMA</button><button data-k="bjj" aria-pressed="false">Jiu-jitsu</button><button data-k="striking" aria-pressed="false">Striking</button><button data-k="wrestling" aria-pressed="false">Wrestling and judo</button><button data-k="taekwondo" aria-pressed="false">Taekwondo</button><button data-k="enter" aria-pressed="false">Tournaments to enter</button><a href="https://smoothcomp.com/">Find local tournaments on Smoothcomp</a></div>
 </div></div><div class="w" id="months"></div></section>
 
 <style>
@@ -260,7 +260,7 @@ footer ul{columns:2}footer li a{display:inline-flex;min-height:36px;align-items:
 <section class="mat" id="tech"><div class="w"><h2 id="th"></h2><ul id="tl"></ul><a class="back" id="tm" href="#bjj">See all jiu-jitsu news</a></div></section>
 </main>
 <footer><div class="w">
-  <div><h2>About Mat &amp; Cage</h2><p>Martial arts from the mat, the cage and the ring: MMA, jiu-jitsu, boxing, Muay Thai, kickboxing, wrestling, judo, karate and taekwondo. We collect headlines from outlets across the sports. They belong to the outlets that wrote them, and every link goes to the original story, in a new tab. Short summaries are ours.</p><p class="more-links"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></p></div>
+  <div><h2>About Mat &amp; Cage</h2><p>Martial arts from the mat, the cage and the ring: MMA, jiu-jitsu, boxing, Muay Thai, kickboxing, wrestling, judo and taekwondo. We collect headlines from outlets across the sports. They belong to the outlets that wrote them, and every link goes to the original story, in a new tab. Short summaries are ours.</p><p class="more-links"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></p></div>
   <div><h2>Where the news comes from</h2><ul id="sl"></ul></div>
 </div></footer>
 
@@ -271,9 +271,9 @@ new MutationObserver(tabs).observe(document.body,{childList:true,subtree:true,at
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
 url=u=>/^https?:\/\//.test(u)?esc(u):'#',
 when=d=>d.length===10?new Date(d+'T12:00'):new Date(d),
-S={home:'Home',mma:'MMA',bjj:'Jiu-jitsu',striking:'Striking',wrestling:'Wrestling and judo',karate:'Karate and taekwondo',events:'Events',athletes:'Athletes',saved:'Saved'},
-SUB={mma:{ufc:'UFC',leagues:'Other leagues',news:'More news'},bjj:{competition:'Competition',athletes:'Athletes',training:'Training',rules:'Rules',culture:'Culture',gear:'Reviews'},striking:{boxing:'Boxing',kick:'Kickboxing and Muay Thai'},wrestling:{wrestling:'Wrestling',judo:'Judo'},karate:{karate:'Karate',taekwondo:'Taekwondo'}},
-ART={mma:'cageart',bjj:'gi',striking:'ring',wrestling:'circle',karate:'boards'},
+S={home:'Home',mma:'MMA',bjj:'Jiu-jitsu',striking:'Striking',wrestling:'Wrestling and judo',taekwondo:'Taekwondo',events:'Events',athletes:'Athletes',saved:'Saved'},
+SUB={mma:{ufc:'UFC',leagues:'Other leagues',news:'More news'},bjj:{competition:'Competition',athletes:'Athletes',training:'Training',rules:'Rules',culture:'Culture',gear:'Reviews'},striking:{boxing:'Boxing',kick:'Kickboxing and Muay Thai'},wrestling:{wrestling:'Wrestling',judo:'Judo'},taekwondo:{}},
+ART={mma:'cageart',bjj:'gi',striking:'ring',wrestling:'circle',taekwondo:'boards'},
 BELT={white:['#fbfbf8','#c3c3bd','#111'],blue:['#2f8fe8','#1c62a8','#111'],purple:['#6b3fa0','#472a70','#111'],brown:['#6b4226','#472a17','#111'],black:['#111','#3d3d3d','#d3202b']},
 md=d=>when(d).toLocaleDateString('en-US',{month:'short',day:'numeric'});
 let A=[],C={},E=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set,langs=false;
@@ -292,7 +292,7 @@ reads=a=>langs||a.l==='en';
 function front(){
   const sp=sport(),k=sp||'home',T=A.filter(a=>reads(a)&&(!sp||a.sp===sp)),c=C.leads[k],l=c&&live(c.until)&&A.find(a=>a.u===c.u),a=l||T.find(a=>a.l==='en'&&(a.c==='ufc'||a.c==='competition'||sp&&sp!=='mma'&&sp!=='bjj'))||T[0];if(!a)return;
   const t=l?c.headline:a.t;
-  $('lead').className='lead '+({mma:'cage',striking:'cage',wrestling:'blue',karate:'red'}[a.sp]||'');for(const k in ART)$(ART[k]).toggleAttribute('hidden',k!==a.sp);
+  $('lead').className='lead '+({mma:'cage',striking:'cage',wrestling:'blue',taekwondo:'red'}[a.sp]||'');for(const k in ART)$(ART[k]).toggleAttribute('hidden',k!==a.sp);
   $('lh').textContent=t;$('lh').href=$('lg').href=a.u;$('ld').textContent=l?c.deck:a.x;$('lm').textContent='Reported by '+src(a.s)+', '+md(a.d);
   const b=BELT[(l&&c.belt)||(t.match(/\b(white|blue|purple|brown|black) belt/i)||[])[1]?.toLowerCase()]||BELT.black;
   ['--belt','--edge','--tip'].forEach((k,i)=>$('gi').style.setProperty(k,b[i]));
@@ -315,7 +315,7 @@ function feed(){
   any=s==='saved'||!!f,L=any?M:M.filter(reads);
   $('langs').hidden=any||M.every(a=>a.l==='en');$('lang').checked=langs;
   $('front').hidden=!(plain&&(s==='home'||s===sp));$('tech').hidden=!(plain&&(s==='home'||s==='bjj'));$('champs').hidden=!(plain&&s==='mma');
-  $('sub').hidden=!sp;$('sub').innerHTML=sp?`<div class="w"><b>${S[sp]}</b>${Object.entries({'':'All',...SUB[sp]}).map(([k,v])=>`<a href="#${sp}${k&&'-'+k}"${(sub||'')===k?' aria-current="page"':''}>${v}</a>`).join('')}</div>`:'';
+  $('sub').hidden=!sp;$('sub').innerHTML=sp?`<div class="w"><b>${S[sp]}</b>${Object.entries(Object.keys(SUB[sp]).length?{'':'All',...SUB[sp]}:{}).map(([k,v])=>`<a href="#${sp}${k&&'-'+k}"${(sub||'')===k?' aria-current="page"':''}>${v}</a>`).join('')}</div>`:'';
   $('cal').hidden=s!=='events';$('ath').hidden=s!=='athletes';$('pro').hidden=!me;document.querySelector('.cols').hidden=s==='events';
   $('title').textContent=me?'In the news':s==='athletes'&&!q?'Athlete news':q?`${L.length} ${L.length===1?'story':'stories'} for “${$('q').value.trim()}”${sp?' in '+S[sp]:''}`:s==='home'?'Latest news':sub?SUB[sp][sub]:sp?'Latest in '+(sp==='mma'?'MMA':S[sp].toLowerCase()):S[s];
   $('nav').innerHTML=Object.entries(S).map(([k,v])=>`<a href="#${k}"${k===s||k===sp||me&&k==='athletes'?' aria-current="page"':''}>${v}${k==='saved'&&saved.size?` (${saved.size})`:''}</a>`).join('');
