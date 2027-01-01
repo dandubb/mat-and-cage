@@ -7,14 +7,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/touch-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="assets/page.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<header><div class="w"><a href="./"><img src="assets/logo.svg" alt="Mat &amp; Cage home" width="1162" height="280"></a></div>
-<nav aria-label="Sections"><div class="w"><a href="./#home">Home</a><a href="./#mma">MMA</a><a href="./#bjj">Jiu-jitsu</a><a href="./#striking">Striking</a><a href="./#wrestling">Wrestling and judo</a><a href="./#taekwondo">Taekwondo</a><a href="./#events">Events</a><a href="./#athletes">Athletes</a></div></nav></header>
+<header><div class="w top"><a class="mark" href="./">Mat <i>&amp;</i> Cage</a><nav class="nav" aria-label="Sections"><a href="./#mma">MMA</a><a href="./#bjj">Jiu-jitsu</a><a href="./#striking">Striking</a><a href="./#wrestling">Wrestling and judo</a><a href="./#taekwondo">Taekwondo</a><a href="./#events">Events</a><a href="./#athletes">Athletes</a></nav><a class="go sm" href="guides/index.html">Read the fight guide</a></div></header>
 <main>
-<div class="band"><div class="w"><h1>Mat &amp; Cage Weekly</h1><p>Your week in martial arts, in about five minutes. Free, every Friday.</p><div id="join" style="margin-top:20px"><p><strong>Sign-ups open soon.</strong></p></div></div></div>
+<div class="belt page cloth"><div class="w"><h1><span class="thread">Mat &amp; Cage Weekly</span></h1><p>Your week in martial arts, in about five minutes. Free, every Friday.</p><div id="join" style="margin-top:20px"><p><strong>Sign-ups open soon.</strong></p></div><div class="bar cloth" aria-hidden="true"></div></div></div>
 <div class="w text">
 <h2>What you get</h2>
 <ul><li>The stories that mattered, in a few plain sentences each, with a link to the full report.</li><li>Quick hits from MMA, jiu-jitsu, boxing, Muay Thai, kickboxing, wrestling, judo and taekwondo.</li><li>The fights and tournaments coming up, so you don’t miss one.</li><li>A term explained, a number worth knowing and a quiz.</li></ul>
@@ -22,7 +21,7 @@
 <p>Daily emails, betting tips or rumors. We don’t sell or rent your address, and every email has an unsubscribe link.</p>
 </div>
 </main>
-<footer><div class="w"><a href="./">Home</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div></footer>
+<footer class="foot"><div class="w"><div><a class="mark" href="./">Mat <i>&amp;</i> Cage</a><p>Independent martial arts news. Not affiliated with any league, promotion or team we cover.</p></div><nav aria-label="About this site"><a href="guides/index.html">Fight guides</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></footer>
 <script type="module">
 import{signup}from'./assets/signup.js';
 fetch('data/site.json',{cache:'no-cache'}).then(r=>r.json()).then(c=>signup(document.getElementById('join'),c.newsletter)).catch(()=>{});

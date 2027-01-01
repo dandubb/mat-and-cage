@@ -71,7 +71,7 @@ const head = (title, deck, path, dir) => `<!DOCTYPE html>
 /** Wraps a guide in the same header and footer as the contact page. */
 export function page(shell, { title, deck, body }, path, dir = 'guides') {
   const rest = shell.slice(shell.indexOf('<link rel="icon"')), cut = rest.indexOf('<main>'), end = rest.indexOf('</main>');
-  return head(title, deck, path, dir) + rest.slice(0, cut) + `<main>\n<div class="band"><div class="w"><h1>${esc(title)}</h1><p>${esc(deck)}</p></div></div>\n<div class="w text">\n${body}\n</div>\n` + rest.slice(end);
+  return head(title, deck, path, dir) + rest.slice(0, cut) + `<main>\n<div class="belt page cloth"><div class="w"><h1><span class="thread">${esc(title)}</span></h1><p>${esc(deck)}</p><div class="bar cloth" aria-hidden="true"></div></div></div>\n<div class="w text">\n${body}\n</div>\n` + rest.slice(end);
 }
 
 export async function writeSitemap() {

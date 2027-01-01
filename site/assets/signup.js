@@ -1,9 +1,9 @@
 // Shows the newsletter sign-up once site.json has "newsletter": { "embed": "https://…" } (a form page to frame) or { "action": "https://…", "field": "email" } (a plain form).
-export function signup(box, n) {
+export function signup(box, n, id = 'je') {
   const ok = u => /^https:\/\//.test(u || '');
   if (ok(n?.action)) {
     const f = document.createElement('form'); f.method = 'post'; f.action = n.action; f.target = '_blank'; f.className = 'join';
-    f.innerHTML = '<label for="je">Email address</label><input id="je" type="email" required autocomplete="email" placeholder="you@example.com"><button>Sign up free</button>';
+    f.innerHTML = `<label for="${id}">Your email address</label><input id="${id}" type="email" required autocomplete="email" placeholder="you@example.com"><button>Send me Friday’s email</button>`;
     f.querySelector('input').name = n.field || 'email'; box.replaceChildren(f); return true;
   }
   if (ok(n?.embed)) {

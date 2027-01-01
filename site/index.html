@@ -10,269 +10,103 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/touch-icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#111,#f4f4f1);--soft:light-dark(#555,#b5b5b0);--line:light-dark(#d9d9d6,#383836);--mat:#ffcf1a;--gi:#1b4fd0;--link:light-dark(#1b4fd0,#8fb0ff);--red:#d3202b;--head:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
-p{margin:0}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
-button,input,select{font:inherit;font-size:16px;color:inherit}
-:focus-visible{outline:3px solid var(--link);outline-offset:2px}
-.w{max-width:1272px;margin:auto;padding-inline:16px}
-ul{list-style:none;margin:0;padding:0}[hidden]{display:none!important}
-.meta{font-size:15px;color:var(--soft)}
-.langs{display:flex;align-items:center;gap:10px;min-height:44px;width:fit-content;cursor:pointer}.langs input{width:20px;height:20px;margin:0;accent-color:#111}
-a[target=_blank]::after{content:" (opens in a new tab)";position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h2{font-size:68px}.meta{font-size:16px;color:var(--soft)}button,input,select{font:inherit;color:inherit;border-radius:0}.sec{padding-block:104px}
+.belt#belt h1{white-space:nowrap;font-size:min(124px,calc((100vw - 320px)/(var(--len,10)*.36)))}
+.split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px 80px;align-items:end}
+#hero{padding-block:88px 72px}#hero h1{font-size:clamp(68px,11.4vw,164px);line-height:.86;letter-spacing:-.01em}#hero .w>div{display:grid;gap:26px;justify-items:start}#hero p{font-size:21px;line-height:1.5;max-width:32em}#hero .meta{font-size:16px;margin-top:-12px}
+#card .w{position:relative}#card .in{padding-right:300px}#card h2{margin-bottom:30px}
+.tail{position:absolute;right:56px;top:-104px;width:160px;height:560px;box-shadow:14px 16px 26px -12px rgba(0,0,0,.45)}.tail div:nth-child(1){height:380px;background-color:#1b1b1b}.tail div:nth-child(2){height:104px;background-color:#c01b26;border:solid #f4f4f1;border-width:10px 0}.tail div:nth-child(3){height:76px;background-color:#1b1b1b}
+.nx{border-top:2px solid #111}.nx a{display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}.nx b{font:700 36px/1 var(--head)}.nx strong{display:block;font-size:24px;line-height:1.25}.nx a:hover{text-decoration:none}.nx a:hover strong{text-decoration:underline;text-underline-offset:4px}.nx em{font-style:normal;font-weight:600;color:var(--red)}
+#front{padding-block:76px 72px}#front.home{padding-block:104px;background:var(--pale)}
+.lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px 80px;align-items:end}.lead h2{font-size:clamp(50px,7vw,100px);line-height:.92}.lead p{font-size:20px;max-width:34em}.lead .meta{font-size:17px;margin-bottom:14px;font-weight:500}.lead .go{margin-top:24px}
+#pic{display:none}.home .lead{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"p h" "p d";gap:20px 72px;align-items:start}.home .lead h2{font-size:clamp(48px,5.6vw,80px)}
+.home #pic{grid-area:p;position:relative;display:flex;justify-content:flex-end;height:430px;align-self:center;background-color:var(--belt);box-shadow:0 24px 40px -24px rgba(0,0,0,.4)}.home .lead>div:nth-child(2){grid-area:h;align-self:end}.home .lead>div:nth-child(3){grid-area:d}
+#pic.pale{background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.045) 0 1px,transparent 1px 4px),linear-gradient(0deg,rgba(0,0,0,.14) 0 1px,transparent 1px);background-size:auto,100% 20px}#pic>div{width:42%;margin-right:13%;background-color:var(--bar);display:grid;place-items:center}#pic svg{width:74%;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:72px}.picks article{border-top:2px solid #111;padding-top:20px}.picks h3{font-weight:700;font-size:33px;line-height:1.04}.picks p{margin-top:10px}
+.fea{margin-top:64px;border-top:2px solid #111;padding-top:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center}.fea h2{font-size:52px;margin-bottom:8px}
+.arts{display:grid;gap:26px;margin-top:44px}.arts li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px 48px;align-items:center}.arts .cloth{height:100px;display:flex;align-items:center;padding:0 28px;box-shadow:0 12px 18px -12px rgba(0,0,0,.5);transition:transform .18s}.arts .cloth:hover{transform:translateX(10px);text-decoration:none}.arts .thread{font:800 54px/1.1 var(--head);white-space:nowrap}.arts strong{display:block}
+#trust{border-top:1px solid var(--line)}#trust .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:40px 80px}#trust .w>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px}#trust h3{font:700 22px/1.3 "Sofia Sans",sans-serif;margin-bottom:8px}#trust p a{text-decoration:underline;text-underline-offset:3px}
+#close{background:var(--mat);padding-block:104px}#close .w{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px 80px;align-items:center}#close h2{font-size:clamp(60px,8vw,116px);line-height:.88}#close .lede{margin:22px 0 30px;font-size:21px;max-width:28em}#close .acts{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.inside{background:#fff;padding:34px 34px 24px;box-shadow:0 30px 44px -28px rgba(0,0,0,.5)}.inside h3{font-size:38px;margin-bottom:14px}.inside li{padding:13px 0;border-top:1px solid var(--line)}
+#hj .join button{background:var(--mat);color:#111}
+body:not(.joined) .ifj,body.joined .ifg{display:none!important}
+.sub{border-bottom:1px solid var(--line);margin-top:10px}.sub .w{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}.sub a{flex:none;min-height:58px;display:flex;align-items:center;font-weight:600}.sub a[aria-current]{box-shadow:inset 0 -3px var(--c,#111)}.sub a:focus-visible{outline-offset:-3px}
+.cols{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:64px 80px;padding-block:72px 104px}.cols h2{font-size:52px}.cols aside h2{font-size:42px;border-top:2px solid #111;padding-top:20px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.tools input[type=search]{flex:1 1 220px}.tools :is(input[type=search],select),#sort{height:50px;border:1.5px solid #111;background:#fff;padding:0 14px;font-size:17px;max-width:100%}
+.langs{display:flex;align-items:center;gap:10px;min-height:48px;width:fit-content;cursor:pointer}.langs input{width:20px;height:20px;margin:0;accent-color:#111}
+.day{font-weight:600;color:var(--soft);padding:30px 0 10px;border-bottom:2px solid #111}
+.item{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px 20px;padding:22px 0;border-bottom:1px solid var(--line)}.item h3{font-weight:700;font-size:31px;line-height:1.05}.item h3 a:visited{color:var(--soft)}.item p{margin-top:8px;max-width:64ch}.item .meta a{color:var(--link);font-weight:600}
+.save{width:44px;height:44px;background:none;border:0;cursor:pointer;padding:10px}.save svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;display:block}.save[aria-pressed=true] svg{fill:var(--red);stroke:var(--red)}
+#more{margin-top:28px}.none{padding:36px 0}aside section+section{margin-top:52px}aside li{border-bottom:1px solid var(--line)}
+.ev a{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:16px 0}.ev b{font:700 28px/1.05 var(--head);white-space:nowrap}.ev strong,.rs strong{display:block;line-height:1.35}.rs a{display:block;padding:16px 0}.rs span{display:block;font-size:16px;color:var(--soft)}
+.page-in{padding-top:56px}.page-in>p{font-size:21px;max-width:60ch}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.seg button,.seg a{min-height:46px;padding:0 17px;border:1.5px solid #111;background:#fff;font-weight:600;font-size:17px;cursor:pointer;display:inline-flex;align-items:center}.seg button[aria-pressed=true]{background:#111;color:#fff}.seg a{border-color:transparent;text-decoration:underline;text-underline-offset:4px}
+.month{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px 64px;padding-block:52px;border-bottom:1px solid var(--line)}.month h2{font-size:46px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font-size:15px}.grid span,.grid button{height:40px;display:grid;place-items:center;padding:0;border:0;background:none;font-size:15px}.grid .wd{height:26px;color:var(--soft)}.grid button{background:var(--mat);font-weight:700;cursor:pointer}
+.evt{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 20px;padding:18px 0;border-top:1px solid var(--line)}.evt:first-child{border-top:0;padding-top:4px}.evt>b{font:700 29px/1.05 var(--head)}.evt h3{font-weight:700;font-size:28px;margin-bottom:4px}.evt.big h3{font-size:36px;font-weight:800}.evt.on{background:#ffcf1a40}.evt .meta a{color:var(--link);font-weight:600;display:inline-block;padding:8px 18px 4px 0}
+.lst{padding-block:56px 12px}.lst>header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:16px}.lst h2,.two h2{font-size:46px}
+.row{display:grid;grid-template-columns:minmax(0,1.5fr) 120px minmax(0,1.3fr) minmax(0,.8fr);gap:6px 28px;align-items:center;padding:17px 0;border-top:1px solid var(--line)}.row:hover{text-decoration:none}.row:hover h3{text-decoration:underline;text-underline-offset:3px}.row h3{font-size:32px;font-weight:700}.row b{font:800 34px/1 var(--head);white-space:nowrap}.row.hd{padding:0 0 8px;border:0;color:var(--soft);font-size:16px}
+.fin{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:10px;align-items:center;font-weight:700}.fin i{display:block;height:14px;background:var(--line)}.fin i i{background:#111}
+.hold{background:var(--pale);padding-block:80px;margin-top:64px}.hold h3{font-size:31px;margin-bottom:4px}.hold .w>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px 48px;margin-top:32px}.hold .meta{margin-bottom:10px}.hold .meta a{text-decoration:underline}.hold li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #cfcfca}.hold li span:last-child{text-align:right;font-weight:700}.hold li a{text-decoration:underline;text-underline-offset:3px}
+.pro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:end;margin-top:20px}.pro ul{font-size:22px;font-weight:600}.rec{font:800 clamp(96px,15vw,190px)/.8 var(--head);white-space:nowrap}
+.stack3{display:flex;height:40px;margin-top:22px;border:2px solid #111}.stack3 i:nth-child(1){background:#111}.stack3 i:nth-child(2){background:var(--gi)}.stack3 i:nth-child(3){background:#fff}.key{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px;font-size:17px}.key span::before{content:"";display:inline-block;width:13px;height:13px;margin-right:7px;border:2px solid #111;background:var(--c)}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px 72px;padding-block:72px 8px}.two h2{margin-bottom:10px}.two li,.two dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px;padding:12px 0;border-top:1px solid var(--line)}.two li b{font:700 27px/1.1 var(--head)}dl,dd{margin:0}dt{color:var(--soft)}dd{font-weight:600}
+.champ-sec{background:var(--pale);padding-block:88px}.champ-sec ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:36px 48px;margin:40px 0 28px}.champ-sec li{border-top:2px solid #111;padding-top:16px}.champ-sec b{display:block;font:800 36px/1 var(--head);margin:6px 0}.champ-sec li span{display:block}.champ-sec li h3{font-weight:700;font-size:30px;margin-bottom:8px}
+.foot .src{flex:1 1 100%;border-top:1px solid #444;padding-top:28px}.foot h2{font-size:28px;margin-bottom:10px}.foot .src ul{columns:4 150px;font-size:16px}.foot .src a{display:inline-flex;min-height:36px;align-items:center}.foot .about{max-width:60ch}
+@media(max-width:900px){h2{font-size:56px}.sec,#front.home,#close{padding-block:72px}#hero{padding-block:52px 56px}.belt#belt h1{font-size:min(66px,calc((100vw - 150px)/(var(--len,10)*.36)))}
+.split,.lead,.home .lead,#trust .w,#close .w,.cols,.pro,.two,.month{grid-template-columns:minmax(0,1fr)}.home .lead{grid-template-areas:"p" "h" "d"}.home #pic{height:240px}#hero .go,#close .go{width:100%}
+.tail{display:none}#card .in{padding-right:0}.nx a{grid-template-columns:84px minmax(0,1fr);gap:24px}.nx em{display:none}.nx b{font-size:32px}.nx strong{font-size:22px}
+.picks{grid-template-columns:minmax(0,1fr);margin-top:52px}.fea{grid-template-columns:minmax(0,1fr)}.cols{gap:56px;padding-block:56px 72px}.grid{max-width:420px}}
+@media(max-width:700px){.arts li{grid-template-columns:minmax(0,1fr)}.arts .thread{font-size:46px}.arts .cloth{padding-inline:20px}#trust .w>div{grid-template-columns:minmax(0,1fr);gap:28px}.row{grid-template-columns:minmax(0,1fr) auto}.row.hd{display:none}.evt{grid-template-columns:88px minmax(0,1fr)}.inside{padding-inline:22px}}
 </style>
 </head>
 <body>
-
-<style>
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
-.logo{display:flex;align-items:center;gap:18px;font-weight:600;line-height:1.25}.logo:hover{text-decoration:none}.logo img{height:78px;width:auto;display:block}
-.top .meta{text-align:right}
-.belt{background:#111;color:#fff;position:sticky;top:0;z-index:5;box-shadow:inset 0 5px #111,inset 0 6px #444,inset 0 -5px #111,inset 0 -6px #444}
-.belt .w{display:flex;padding-right:0}
-.belt nav{display:flex;overflow-x:auto;flex:1;scrollbar-width:none}
-.belt nav a{flex:none;padding:0 14px;min-height:56px;display:flex;align-items:center;font-weight:600}
-.belt nav a:first-child{margin-left:-14px}
-.belt nav a[aria-current]{box-shadow:inset 0 -6px var(--mat)}
-.bar{flex:none;background:var(--red);border-inline:10px solid #fff;margin-right:28px;display:flex;align-items:center;padding-inline:10px}
-.bar input{width:190px;height:44px;border:0;background:none;color:#fff}.bar input::placeholder{color:#fff;opacity:1}
-.bar input:focus-visible{outline-color:#fff;outline-offset:-3px}
-@media(max-width:860px){.logo img{height:62px}.belt .w{flex-wrap:wrap;padding-right:16px}.belt nav{flex:1 0 100%}.bar{width:100%;margin:0 0 10px}.bar input{width:100%}.belt{position:static}}
-@media(max-width:430px){.top .meta,.logo span{display:none}}
-.sub{border-bottom:1px solid var(--line)}.sub .w{display:flex;align-items:center;gap:22px;overflow-x:auto;scrollbar-width:none}.sub b{font:900 36px/1 var(--head);padding-block:12px;flex:none}.sub a{flex:none;min-height:52px;display:flex;align-items:center;font-weight:600}.sub a[aria-current]{box-shadow:inset 0 -4px var(--red)}
-</style>
-<header>
-  <div class="w top">
-    <a class="logo" href="#home"><img src="assets/logo.svg" alt="Mat &amp; Cage" width="1162" height="280"><span>Martial arts<br>news</span></a>
-    <p class="meta" id="updated"></p>
-  </div>
-  <div class="belt"><div class="w">
-    <nav id="nav" aria-label="Sections"></nav>
-    <div class="bar"><input id="q" type="search" placeholder="Search stories" aria-label="Search stories"></div>
-  </div></div>
-  <nav class="sub" id="sub" aria-label="In this section" hidden></nav>
-</header>
-
-<style>
-.lead{background:var(--mat);color:#111;overflow:hidden;background-image:linear-gradient(90deg,#0002 2px,transparent 2px),linear-gradient(#0002 2px,transparent 2px);background-size:220px 220px;background-position:50% 60px}
-.lead .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;min-height:470px}
-.lead div div{align-self:center;padding-block:36px}
-.lead h1{font-size:clamp(44px,5.6vw,76px);font-weight:900;line-height:.95}
-.lead.cage{background:#111;color:#fff}.lead.cage .meta{color:#fff}.lead.cage .go{background:var(--mat);color:#111}.lead.cage :focus-visible{outline-color:#fff}
-.lead.blue{background:#1b4fd0;color:#fff}.lead.blue .meta{color:#fff}.lead.blue .go{background:#fff;color:#111}.lead.blue :focus-visible{outline-color:#fff}
-.lead.red{background:#b81a24;color:#fff}.lead.red .meta{color:#fff}.lead.red .go{background:#fff;color:#111}.lead.red :focus-visible{outline-color:#fff}
-.lead p{font-size:19px;margin-top:16px;max-width:34em}.lead .meta{font-size:16px}.lead:not(.cage,.blue,.red) .meta{color:#111}
-.go{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;margin-top:20px;background:#111;color:#fff;font-weight:700}
-.lead svg{align-self:end;width:100%;height:100%;min-height:470px;display:block;overflow:visible}
-#cageart,#ring,#circle,#boards{clip-path:inset(0 -100vw 0 -24px)}
-.own{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:24px;align-items:center;padding-block:24px;border-bottom:1px solid var(--line)}.own svg{width:104px;height:104px;display:block}.own h2{font-size:38px;font-weight:900;margin-bottom:6px}.own .go{margin:0;background:var(--ink);color:var(--bg)}@media(max-width:640px){.own{grid-template-columns:72px minmax(0,1fr);gap:16px}.own svg{width:72px;height:72px}.own .go{grid-column:1/-1;justify-content:center}}
-.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}
-.picks article{padding:22px 24px 24px 0}.picks article+article{padding-left:24px;border-left:1px solid var(--line)}
-.picks h2{font-size:28px;margin-bottom:8px}
-@media(max-width:640px){.lead .w{grid-template-columns:minmax(0,1fr);gap:0}.lead div div{padding-bottom:12px}.lead svg{height:260px;min-height:0}.lead :is(#cageart,#ring,#circle,#boards){height:320px;clip-path:none}.picks{grid-template-columns:minmax(0,1fr)}.picks article,.picks article+article{padding:16px 0;border-left:0}.picks article+article{border-top:1px solid var(--line)}}
-</style>
+<header><div class="w top"><a class="mark" href="#home" aria-label="Mat &amp; Cage home">Mat <i>&amp;</i> Cage</a><nav class="nav" id="nav" aria-label="Sections"></nav><a class="go sm guide ifg" href="guides/index.html">Read the fight guide</a><button class="go sm ifj" id="toj" type="button">Get the email</button></div></header>
 <main>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="mc"><circle r="214" fill="#111111"/><circle r="203" fill="#ffffff"/><circle r="188" fill="#ffcf1a"/><path d="M17.5 -187.2A188 188 0 0 1 17.5 187.2Z" fill="#111111"/><g transform="scale(.93)"><path d="M-169.8 79Q-172.7 79 -172.7 76.1L-170.6 -75.9Q-170.6 -79 -167.9 -79H-133.2Q-130.3 -79 -130 -76.8L-109 -2.8L-88.3 -76.8Q-87.6 -79 -84.9 -79H-50.2Q-47.5 -79 -47.5 -75.9L-45.4 76.1Q-45.4 79 -48.3 79H-77.9Q-80.6 79 -80.6 75.9L-81.1 23.5Q-81.3 8.8 -80.6 -1.8Q-79.9 -12.4 -78.9 -21.1H-79.4Q-81.6 -13.6 -84 -5.7Q-86.4 2.3 -89 9.8L-106.2 59Q-106.9 60.9 -108.6 60.9H-109.8Q-111.2 60.9 -111.9 59L-129.1 9.8Q-132 2.1 -134.4 -5.8Q-136.8 -13.6 -138.7 -21.1H-139.2Q-138.2 -12.4 -137.6 -1.8Q-137 8.8 -137 23.5L-137.5 75.9Q-137.5 79 -140.2 79Z" fill="#111111"/><path d="M122.9 80.4Q98 80.4 85.1 66.7Q72.2 52.9 72.2 23.3V-23.3Q72.2 -51.7 85.1 -66.1Q98 -80.4 122.9 -80.4Q140 -80.4 151.6 -73.2Q163.2 -66 168.6 -53.2Q174 -40.4 172.1 -23Q171.6 -19.9 169.7 -19.9H139.1Q136.2 -19.9 136.6 -23.3Q137.4 -35.3 134.2 -41.9Q131.1 -48.4 122.6 -48.4Q114.4 -48.4 111.2 -42.6Q107.9 -36.8 107.9 -22.3V21.6Q107.9 36.8 111.4 42.6Q114.9 48.4 122.9 48.4Q132.1 48.4 134.6 41.4Q137.1 34.4 136.6 23Q136.6 19.7 139.1 19.7H169.7Q171.9 19.7 172.3 22.8Q174.8 48.8 162.3 64.6Q149.9 80.4 122.9 80.4Z" fill="#ffffff"/><g transform="translate(-69.4 -97.5) scale(0.78)" fill="none" stroke-linejoin="round"><path d="M196 232L74 96C46 64 58 24 98 24C138 24 148 66 116 92" stroke="#ffffff" stroke-width="50"/><path d="M196 232L74 96C46 64 58 24 98 24C138 24 148 66 116 92" stroke="#d3202b" stroke-width="37"/><path d="M196 232L74 96C46 64 58 24 98 24C138 24 148 66 116 92" stroke="#ffffff" stroke-width="25"/><path d="M196 232L74 96C46 64 58 24 98 24C138 24 148 66 116 92" stroke="#d3202b" stroke-width="20"/><path d="M116 92L66 130C18 166 34 226 88 226C138 226 172 190 186 134" stroke="#ffffff" stroke-width="50"/><path d="M116 92L66 130C18 166 34 226 88 226C138 226 172 190 186 134" stroke="#d3202b" stroke-width="37"/><path d="M116 92L66 130C18 166 34 226 88 226C138 226 172 190 186 134" stroke="#ffffff" stroke-width="25"/><path d="M116 92L66 130C18 166 34 226 88 226C138 226 172 190 186 134" stroke="#d3202b" stroke-width="20"/><path d="M120 89L112 95" stroke="#d3202b" stroke-width="37"/><path d="M122 87L110 97" stroke="#ffffff" stroke-width="25"/><path d="M124 85L108 98" stroke="#d3202b" stroke-width="20"/></g></g></g></defs></svg>
-<div id="front">
-<section class="lead" id="lead" aria-label="Lead story"><div class="w">
-  <div><h1><a id="lh" href="#"></a></h1><p id="ld"></p><p class="meta" id="lm"></p><a class="go" id="lg" href="#">Read the story</a></div>
-  <svg viewBox="0 0 640 540" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a fight cage corner with the M&amp;C logo on the canvas" id="cageart">
-    <defs>
-      <pattern id="fence" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 0L44 44M44 0L0 44" stroke="#000" stroke-width="8"/><path d="M0 0L44 44M44 0L0 44" stroke="#a9a9a4" stroke-width="4"/></pattern>
-      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-      <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111"/><stop offset="1" stop-color="#4a3c12"/></linearGradient>
-      <linearGradient id="padr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8434c"/><stop offset=".45" stop-color="#d3202b"/><stop offset="1" stop-color="#7f1018"/></linearGradient>
-      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0b000"/><stop offset=".5" stop-color="#ffcf1a"/></linearGradient>
-    </defs>
-    <path d="M-60 0H1400V400H-60Z" fill="url(#haze)"/>
-    <path d="M70 0H130L300 380H-60ZM300 0H350L470 380H180ZM530 0H590L760 380H400Z" fill="url(#beam)" opacity=".5"/>
-    <g fill="#fff"><rect x="66" y="-6" width="68" height="16" rx="5"/><rect x="292" y="-6" width="68" height="16" rx="5"/><rect x="526" y="-6" width="68" height="16" rx="5"/></g>
-    <g fill="#0b0b0b"><path d="M-60 400V300Q-30 262 0 300Q24 256 58 298Q84 262 116 296Q146 254 178 298Q206 266 236 298Q266 256 298 296Q326 264 356 298Q386 258 416 298Q446 266 476 296Q506 256 538 298Q566 264 598 296Q626 260 660 298Q690 262 720 298Q760 262 800 298L1400 300V400Z"/></g>
-    <g transform="matrix(1 -.14 0 1 0 0)"><path d="M-60 138H424V446H-60Z" fill="url(#fence)"/></g>
-    <g transform="matrix(1 .22 0 1 0 0)"><path d="M424 -13H1400V294H424Z" fill="url(#fence)"/></g>
-    <path d="M-60 404L424 346L1400 563V800H-60Z" fill="url(#floor)"/>
-    <path d="M-60 404L424 346L1400 563V589L424 368L-60 430Z" fill="#111"/><path d="M-60 430L424 368L1400 589V603L424 378L-60 444Z" fill="#000" opacity=".28"/>
-    <path d="M-60 142L424 76L1400 293" fill="none" stroke="#7f1018" stroke-width="44"/><path d="M-60 137L424 71L1400 288" fill="none" stroke="#d3202b" stroke-width="34"/><path d="M-60 127L424 61L1400 278" fill="none" stroke="#f0666e" stroke-width="5"/>
-    <path d="M120 108V126M262 88V108M560 96V114" stroke="#7f1018" stroke-width="4"/>
-    <rect x="394" y="42" width="60" height="338" rx="12" fill="url(#padr)"/><path d="M394 128H454M394 214H454M394 300H454" stroke="#7f1018" stroke-width="4"/><path d="M408 54V368" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
-    <use href="#mc" transform="matrix(1 0 0 .3 300 468)"/>
-  </svg>
-  <svg viewBox="0 0 640 540" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a boxing ring corner with the M&amp;C logo on the canvas" id="ring" hidden>
-    <defs><linearGradient id="rf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfc6d6"/><stop offset=".55" stop-color="#eef1f6"/></linearGradient><linearGradient id="rp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a7cf5"/><stop offset=".45" stop-color="#1b4fd0"/><stop offset="1" stop-color="#0c2f8c"/></linearGradient></defs>
-    <path d="M-60 0H1400V420H-60Z" fill="url(#haze)"/><path d="M70 0H130L300 380H-60ZM300 0H350L470 380H180ZM530 0H590L760 380H400Z" fill="url(#beam)" opacity=".5"/>
-    <g fill="#fff"><rect x="66" y="-6" width="68" height="16" rx="5"/><rect x="292" y="-6" width="68" height="16" rx="5"/><rect x="526" y="-6" width="68" height="16" rx="5"/></g>
-    <path d="M-60 420V300Q-30 262 0 300Q24 256 58 298Q84 262 116 296Q146 254 178 298Q206 266 236 298Q266 256 298 296Q326 264 356 298Q386 258 416 298Q446 266 476 296Q506 256 538 298Q566 264 598 296Q626 260 660 298Q690 262 720 298Q760 262 800 298L1400 300V420Z" fill="#0b0b0b"/>
-    <path d="M-60 414L424 350L1400 567V800H-60Z" fill="url(#rf)"/><path d="M-60 414L424 350L1400 567V584L424 366L-60 430Z" fill="#d3202b"/>
-    <path d="M-60 184L424 118L1400 335" fill="none" stroke="#b01822" stroke-width="17"/><path d="M-60 180L424 114L1400 331" fill="none" stroke="#f0666e" stroke-width="5"/><path d="M-60 258L424 192L1400 409" fill="none" stroke="#cfcfca" stroke-width="17"/><path d="M-60 254L424 188L1400 405" fill="none" stroke="#fff" stroke-width="5"/><path d="M-60 332L424 266L1400 483" fill="none" stroke="#163f9f" stroke-width="17"/><path d="M-60 328L424 262L1400 479" fill="none" stroke="#5f8cf5" stroke-width="5"/><path d="M150 88V300M640 166V330" stroke="#111" stroke-width="7"/>
-    <rect x="412" y="60" width="24" height="310" fill="#333"/><rect x="390" y="86" width="68" height="226" rx="14" fill="url(#rp)"/><path d="M390 160H458M390 236H458" stroke="#0c2f8c" stroke-width="5"/><path d="M406 100V298" stroke="#fff" stroke-opacity=".45" stroke-width="6" stroke-linecap="round"/>
-    <use href="#mc" transform="matrix(1 0 0 .3 300 468)"/>
-  </svg>
-  <svg viewBox="0 0 640 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a wrestling mat with the M&amp;C logo at its center" id="circle" hidden>
-    <path d="M-200 130L1400 130V700H-200Z" fill="#153fae"/><path d="M-200 130H1400V136H-200Z" fill="#0c2f8c"/>
-    <g fill="none" stroke="#0c2f8c" stroke-width="3" opacity=".6"><path d="M320 130V700M120 130L-90 700M520 130L730 700M-80 130L-500 700M720 130L1140 700M-200 250H1400M-200 410H1400"/></g>
-    <ellipse cx="320" cy="342" rx="330" ry="168" fill="#0a2670" opacity=".5"/><ellipse cx="320" cy="334" rx="330" ry="168" fill="#e8662a"/><ellipse cx="320" cy="334" rx="270" ry="137" fill="#ffcf1a"/><ellipse cx="320" cy="334" rx="270" ry="137" fill="none" stroke="#fff" stroke-width="5"/>
-    <path d="M50 334H92M548 334H590" stroke="#d3202b" stroke-width="10"/><path d="M50 334H92" stroke="#1b4fd0" stroke-width="10"/>
-    <use href="#mc" transform="matrix(.8 0 0 .41 320 334)"/>
-  </svg>
-  <svg viewBox="0 0 640 540" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of three wooden boards broken across two blocks under the M&amp;C logo" id="boards" hidden>
-    <path d="M-200 400H1400V700H-200Z" fill="#9c1420"/><path d="M-200 400H1400V407H-200Z" fill="#7d0e17"/><path d="M-200 470H1400M320 400V700M60 400L-60 700M580 400L700 700M-200 400L-440 700M840 400L1080 700" stroke="#7d0e17" stroke-width="3" fill="none"/>
-    <use href="#mc" transform="translate(320 118) scale(.36)"/><ellipse cx="330" cy="456" rx="286" ry="26" fill="#111" opacity=".22"/><path d="M84 300h104v150h-104Z" fill="#9a9a95"/><path d="M84 300l26 -34h104l-26 34Z" fill="#cfcfca"/><path d="M188 300l26 -34v150l-26 34Z" fill="#6c6c68"/><path d="M102 326h28v98h-28ZM142 326h28v98h-28Z" fill="#4b4b48"/><path d="M452 300h104v150h-104Z" fill="#9a9a95"/><path d="M452 300l26 -34h104l-26 34Z" fill="#cfcfca"/><path d="M556 300l26 -34v150l-26 34Z" fill="#6c6c68"/><path d="M470 326h28v98h-28ZM510 326h28v98h-28Z" fill="#4b4b48"/><path d="M96 292L306 384l10 -12l-16.0 -11l10 -13L130 256Z" fill="#f0c98a"/><path d="M106 282L286 368M116 271L286 357" stroke="#c9924c" stroke-width="2.5" fill="none"/><path d="M96 292L306 384l-6.0 11l9.0 11L96 314Z" fill="#a8692c"/><path d="M544 292L334 384l-10 -12l16.0 -11l-10 -13L510 256Z" fill="#f0c98a"/><path d="M534 282L354 368M524 271L354 357" stroke="#c9924c" stroke-width="2.5" fill="none"/><path d="M544 292L334 384l6.0 11l-9.0 11L544 314Z" fill="#a8692c"/><path d="M96 262L306 342l10 -12l-16.0 -11l10 -13L130 226Z" fill="#f0c98a"/><path d="M106 252L286 327M116 241L286 316" stroke="#c9924c" stroke-width="2.5" fill="none"/><path d="M96 262L306 342l-6.0 11l9.0 11L96 284Z" fill="#a8692c"/><path d="M544 262L334 342l-10 -12l16.0 -11l-10 -13L510 226Z" fill="#f0c98a"/><path d="M534 252L354 327M524 241L354 316" stroke="#c9924c" stroke-width="2.5" fill="none"/><path d="M544 262L334 342l6.0 11l-9.0 11L544 284Z" fill="#a8692c"/><path d="M96 232L306 298l10 -12l-16.0 -11l10 -13L130 196Z" fill="#f0c98a"/><path d="M106 222L286 284M116 211L286 273" stroke="#c9924c" stroke-width="2.5" fill="none"/><path d="M96 232L306 298l-6.0 11l9.0 11L96 254Z" fill="#a8692c"/><path d="M544 232L334 298l-10 -12l16.0 -11l-10 -13L510 196Z" fill="#f0c98a"/><path d="M534 222L354 284M524 211L354 273" stroke="#c9924c" stroke-width="2.5" fill="none"/><path d="M544 232L334 298l6.0 11l-9.0 11L544 254Z" fill="#a8692c"/><path d="M286 212l26 8l-7 9l-26 -8Z" fill="#f0c98a"/><path d="M372 206l20 12l-7 9l-20 -12Z" fill="#f0c98a"/><path d="M196 120l16 7l-7 9l-16 -7Z" fill="#f0c98a"/><path d="M424 142l18 5l-7 9l-18 -5Z" fill="#f0c98a"/><path d="M232 168l13 9l-7 9l-13 -9Z" fill="#f0c98a"/>
-    
-  </svg>
-  <svg viewBox="0 0 640 540" preserveAspectRatio="xMinYMin slice" role="img" aria-label="Illustration of a blue gi jacket with an M&amp;C patch, tied with a belt" id="gi" hidden style="--belt:#111;--edge:#3d3d3d;--tip:#d3202b">
-    <defs>
-      <pattern id="weave" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 2.5h6M5 7.5h6" stroke="#fff" stroke-opacity=".13" stroke-width="2"/></pattern>
-      <path id="b1" d="M88 352Q320 392 552 350"/><path id="b2" d="M318 372C290 430 262 470 238 580"/><path id="b3" d="M326 372C368 420 404 470 432 580"/>
-      <path id="b4" d="M284 346Q322 372 358 402"/>
-    </defs>
-    <path d="M118 0C40 30 6 150-30 330V560H110L132 220ZM522 0C600 30 634 150 670 330V560H530L508 220Z" fill="#143ca4"/>
-    <path d="M118 0C40 30 6 150-30 330V560H110L132 220ZM522 0C600 30 634 150 670 330V560H530L508 220Z" fill="url(#weave)"/>
-    <path id="body" d="M118 0C128 130 104 260 92 350C82 430 66 500 54 560H586C574 500 558 430 548 350C536 260 512 130 522 0Z" fill="#1b4fd0"/>
-    <path d="M118 0C128 130 104 260 92 350C82 430 66 500 54 560H586C574 500 558 430 548 350C536 260 512 130 522 0Z" fill="url(#weave)"/>
-    <path d="M522 0C512 130 536 260 548 350C558 430 574 500 586 560H500C480 420 470 200 486 0Z" fill="#0c2f8c" opacity=".55"/>
-    <path d="M232 0H408L318 236Z" fill="#111"/>
-    <path d="M196 0H256L402 372H338Z" fill="#2c62e6"/><path d="M212 0L352 372M240 0L388 372M226 0L370 372" stroke="#fff" stroke-opacity=".4" stroke-width="2" stroke-dasharray="7 4"/>
-    <path d="M444 0L262 372L210 560H246L292 400Z" fill="#0c2f8c" opacity=".6"/>
-    <path d="M384 0H444L268 372L206 560H134L204 372Z" fill="#3a70f2"/><path d="M399 0L221 372L152 560M429 0L252 372L189 560M414 0L236 372L170 560" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="7 4"/>
-    <circle cx="434" cy="203" r="49" fill="#06184a" opacity=".45"/><use href="#mc" transform="translate(432 200) scale(.22)"/>
-    <g fill="none">
-      <use href="#b1" y="14" stroke="#06184a" stroke-opacity=".5" stroke-width="66"/>
-      <g id="wrap"><use href="#b1" stroke="var(--belt)" stroke-width="64"/><use href="#b1" stroke="var(--edge)" stroke-width="50"/><use href="#b1" stroke="var(--belt)" stroke-width="47"/><use href="#b1" stroke="var(--edge)" stroke-width="31"/><use href="#b1" stroke="var(--belt)" stroke-width="28"/><use href="#b1" stroke="var(--edge)" stroke-width="12"/><use href="#b1" stroke="var(--belt)" stroke-width="9"/></g>
-      <use href="#b2" x="12" y="10" stroke="#06184a" stroke-opacity=".5" stroke-width="62"/>
-      <use href="#b2" stroke="var(--belt)" stroke-width="62"/><use href="#b2" stroke="var(--edge)" stroke-width="48"/><use href="#b2" stroke="var(--belt)" stroke-width="45"/><use href="#b2" stroke="var(--edge)" stroke-width="29"/><use href="#b2" stroke="var(--belt)" stroke-width="26"/><use href="#b2" stroke="var(--edge)" stroke-width="10"/><use href="#b2" stroke="var(--belt)" stroke-width="7"/>
-      <use href="#b3" x="12" y="10" stroke="#06184a" stroke-opacity=".5" stroke-width="62"/>
-      <use href="#b3" stroke="var(--belt)" stroke-width="62"/><use href="#b3" stroke="var(--edge)" stroke-width="48"/><use href="#b3" stroke="var(--belt)" stroke-width="45"/><use href="#b3" stroke="var(--edge)" stroke-width="29"/><use href="#b3" stroke="var(--belt)" stroke-width="26"/><use href="#b3" stroke="var(--edge)" stroke-width="10"/><use href="#b3" stroke="var(--belt)" stroke-width="7"/>
-      <use href="#b3" stroke="var(--tip)" stroke-width="62" stroke-dasharray="70 400" stroke-dashoffset="-92"/>
-      <use href="#b4" x="5" y="9" stroke="#000" stroke-opacity=".35" stroke-width="76"/>
-      <use href="#b4" stroke="var(--belt)" stroke-width="74"/><use href="#b4" stroke="var(--edge)" stroke-width="58"/><use href="#b4" stroke="var(--belt)" stroke-width="55"/><use href="#b4" stroke="var(--edge)" stroke-width="36"/><use href="#b4" stroke="var(--belt)" stroke-width="33"/><use href="#b4" stroke="var(--edge)" stroke-width="13"/><use href="#b4" stroke="var(--belt)" stroke-width="10"/>
-    </g>
-  </svg>
-</div></section>
-<div class="w"><div class="picks" id="picks"></div>
-<article class="own" id="fea" hidden><svg viewBox="-216 -216 432 432" aria-hidden="true"><use href="#mc"/></svg><div><h2><a id="ft"></a></h2><p id="fx"></p></div><a class="go" id="fg">Read the feature</a></article>
-<article class="own" id="own" hidden><svg viewBox="-216 -216 432 432" aria-hidden="true"><use href="#mc"/></svg><div><h2><a id="ot"></a></h2><p id="ox"></p></div><a class="go" id="og">Read the guide</a></article></div>
-</div>
-
-<style>
-.join{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 0;max-width:520px;width:100%}.join label{grid-column:1/-1;font-weight:700}.join input{height:54px;border:3px solid #111;border-right:0;background:#fff;color:#111;padding:0 14px;font:inherit;border-radius:0}.join button{height:54px;border:0;background:#111;color:#fff;padding:0 22px;font:inherit;font-weight:700;cursor:pointer}
-@media(max-width:480px){.join{grid-template-columns:minmax(0,1fr);gap:8px}.join input{border-right:3px solid #111}}
-.news{background:var(--mat);color:#111;padding-block:30px 34px}.news .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:center}.news h2{font-size:56px;font-weight:900;line-height:.95}.news p{margin-top:8px;font-size:19px;max-width:40ch}.news .meta{color:#111;font-size:15px}.news :focus-visible{outline-color:#111}@media(max-width:760px){.news .w{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="news" id="news" hidden aria-label="Newsletter"><div class="w"><div><h2>Mat &amp; Cage Weekly</h2><p>Your week in martial arts, in about five minutes. Free, every Friday.</p></div><div><div id="join"></div><p class="meta">One email a week. Unsubscribe any time. <a href="privacy.html" style="text-decoration:underline">Privacy</a></p></div></div></section>
-<style>
-.band{background:var(--mat);color:#111;padding-block:32px;background-image:linear-gradient(90deg,#0002 2px,transparent 2px),linear-gradient(#0002 2px,transparent 2px);background-size:220px 220px;background-position:50% 60px}
-.band h1{font-size:clamp(50px,7vw,88px);font-weight:900;line-height:.9}.band .w>p{margin-top:12px;font-size:19px;max-width:60ch}
-.band :focus-visible{outline-color:#111}
-.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.seg button,.seg a{min-height:46px;padding:0 18px;border:2px solid #111;background:#fff;color:#111;font-weight:700;cursor:pointer;display:inline-flex;align-items:center}
-.seg button[aria-pressed=true]{background:#111;color:#fff}.seg a{border-color:transparent;background:none;text-decoration:underline;text-underline-offset:3px}
-.month{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px 56px;padding-block:36px;border-bottom:1px solid var(--line)}
-.month h2{font-size:44px;font-weight:900;margin-bottom:12px}
-.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;font-size:15px}
-.grid span,.grid button{height:40px;display:grid;place-items:center;padding:0;border:0;background:none;font-size:15px}.grid .wd{height:26px;color:var(--soft)}
-.grid button{background:var(--mat);color:#111;font-weight:700;cursor:pointer}
-.evt{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 20px;padding:14px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
-.evt:first-child{border-top:0;padding-top:4px}.evt>b{font:800 27px/1.05 var(--head)}.evt h3{font-size:27px}
-.evt.big h3{font-size:34px;font-weight:900}.evt.on{background:#ffcf1a40}
-.evt .meta a{color:var(--link);font-weight:600;display:inline-block;padding:8px 18px 4px 0}
-@media(max-width:800px){.month{grid-template-columns:minmax(0,1fr)}.grid{max-width:420px}.evt{grid-template-columns:82px minmax(0,1fr)}}
-</style>
-<section id="cal" hidden><div class="band"><div class="w"><h1>Events</h1><p id="next"></p>
-  <div class="seg" id="kind"><button data-k="" aria-pressed="true">All events</button><button data-k="mma" aria-pressed="false">MMA</button><button data-k="bjj" aria-pressed="false">Jiu-jitsu</button><button data-k="striking" aria-pressed="false">Striking</button><button data-k="wrestling" aria-pressed="false">Wrestling and judo</button><button data-k="taekwondo" aria-pressed="false">Taekwondo</button><button data-k="enter" aria-pressed="false">Tournaments to enter</button><a href="https://smoothcomp.com/">Find local tournaments on Smoothcomp</a></div>
-</div></div><div class="w" id="months"></div></section>
-
-<style>
-.lst{padding-block:28px 12px}.lst>header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:10px}.lst h2{font-size:40px;font-weight:900}
-.row{display:grid;grid-template-columns:minmax(0,1.5fr) 110px minmax(0,1.3fr) minmax(0,.8fr);gap:6px 28px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
-.row:hover{text-decoration:none}.row:hover h3{text-decoration:underline;text-underline-offset:3px}
-.row h3{font-size:30px}.row b{font:800 34px/1 var(--head);white-space:nowrap}
-.fin{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:10px;align-items:center;font-weight:700}.fin i{display:block;height:18px;background:var(--line)}.fin i i{background:var(--link)}
-.row.hd{padding:0 0 8px;border:0;color:var(--soft);font-size:15px}
-.hold{background:var(--gi);color:#fff;padding-block:36px 44px;margin-top:28px}.hold h2{font-size:44px;font-weight:900;margin-bottom:18px}.hold h3{font-size:28px}.hold :focus-visible{outline-color:#fff}
-.hold .w>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}.hold .meta{color:#fff;margin-bottom:8px}.hold .meta a{text-decoration:underline}
-.hold li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid #fff6}.hold li span:last-child{text-align:right;font-weight:700}.hold li a{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr) auto}.row.hd{display:none}}
-</style>
-<section id="ath" hidden><div class="band"><div class="w"><h1>Athletes</h1><p>Champions across MMA and jiu-jitsu, plus ten jiu-jitsu profiles with records, titles and finishing habits.</p></div></div>
+<section id="hero"><div class="w split"><h1>Know the fight world by Friday</h1>
+<div><p class="ifg">Our free weekly guide tells you what just happened, who made headlines and what to watch next in MMA, boxing, jiu-jitsu, wrestling, judo, Muay Thai, kickboxing and taekwondo.</p><a class="go guide gold ifg" href="guides/index.html">Read this week’s fight guide</a><p class="meta ifg">No sign-up needed. A new guide every Friday.</p>
+<p class="ifj">One short email tells you what happened in MMA, boxing, jiu-jitsu, wrestling, judo, Muay Thai, kickboxing and taekwondo, and what to watch next.</p><div class="ifj" id="hj" style="width:100%"></div><p class="meta ifj">Free. Once a week. Leave any time. <a href="privacy.html" style="text-decoration:underline">Privacy</a></p></div></div></section>
+<div class="belt cloth" id="belt"><div class="w"><h1><span class="thread" id="bt">Mat &amp; Cage</span></h1><div class="bar cloth" id="bar" aria-hidden="true"></div></div></div>
+<nav class="sub" id="sub" aria-label="In this section" hidden></nav>
+<section class="sec" id="card" hidden><div class="w"><div class="tail" aria-hidden="true"><div class="clothv"></div><div class="clothv"></div><div class="clothv"></div></div><div class="in"><h2>Next on the card</h2><div class="nx" id="nx"></div><a class="more" href="#events" id="nall" style="margin-top:20px">See all events</a></div></div></section>
+<section id="front" hidden aria-label="Top stories"><div class="w"><div class="lead"><div class="cloth" id="pic" role="img" aria-label="Close-up of a martial arts belt with the M&amp;C patch"><div class="cloth"><svg viewBox="-216 -216 432 432" aria-hidden="true"><use href="#mc"/></svg></div></div>
+<div><p class="meta" id="lm"></p><h2><a id="lh" href="#"></a></h2></div><div><p id="ld"></p><a class="go" id="lg" href="#"></a></div></div>
+<div class="picks" id="picks"></div><article class="fea" id="fea" hidden><div><h2><a id="ft"></a></h2><p id="fx"></p></div><a class="go" id="fg">Read the feature</a></article></div></section>
+<section class="sec" id="arts" hidden><div class="w"><h2>Pick your art</h2><ul class="arts" id="al"></ul></div></section>
+<section id="cal" hidden><div class="w page-in"><p id="next"></p>
+  <div class="seg" id="kind"><button data-k="" aria-pressed="true">All events</button><button data-k="mma" aria-pressed="false">MMA</button><button data-k="bjj" aria-pressed="false">Jiu-jitsu</button><button data-k="striking" aria-pressed="false">Striking</button><button data-k="wrestling" aria-pressed="false">Wrestling and judo</button><button data-k="taekwondo" aria-pressed="false">Taekwondo</button><button data-k="enter" aria-pressed="false">Tournaments to enter</button><a href="https://smoothcomp.com/">Find local tournaments on Smoothcomp</a></div></div><div class="w" id="months"></div></section>
+<section id="ath" hidden><div class="w page-in"><p>Champions across MMA and jiu-jitsu, plus ten jiu-jitsu profiles with records, titles and finishing habits.</p></div>
   <div class="w lst"><header><h2>Jiu-jitsu by the numbers</h2><select id="sort" aria-label="Sort athletes"><option value="rate">Highest finish rate</option><option value="w">Most wins</option><option value="pct">Best win rate</option><option value="n">Name</option></select></header>
   <div class="row hd"><span>Athlete</span><span>Record</span><span>Wins by submission</span><span>Most common finish</span></div><div id="rows"></div>
   <p class="meta" id="chk" style="padding-top:12px;border-top:1px solid var(--line)"></p></div>
   <div class="hold"><div class="w"><h2>Who holds the titles</h2><div id="hold"></div></div></div>
 </section>
-
-<style>
-.pro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:end}.pro ul{margin-top:14px;font-size:19px;font-weight:700}
-.rec{font:900 clamp(96px,15vw,190px)/.78 var(--head);white-space:nowrap}
-.stack3{display:flex;height:46px;margin-top:20px;border:2px solid #111}.stack3 i:nth-child(1){background:#111}.stack3 i:nth-child(2){background:var(--gi)}.stack3 i:nth-child(3){background:#fff}
-.key{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:8px;font-weight:600}.key span::before{content:"";display:inline-block;width:13px;height:13px;margin-right:7px;border:2px solid #111;background:var(--c)}
-.back{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;text-underline-offset:3px;font-weight:600}
-.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px 56px;padding-block:32px 8px}.two h2{font-size:36px;font-weight:900;margin-bottom:8px}
-.two li,.two dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px;padding:10px 0;border-top:1px solid var(--line)}.two li b{font:800 25px/1.1 var(--head)}
-dl,dd{margin:0}dt{color:var(--soft)}dd{font-weight:600}
-@media(max-width:700px){.pro,.two{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section id="pro" hidden></section>
-
-<style>
-.cols{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:56px;padding-block:32px 56px}
-.cols>div>header{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
-.cols h2{font-size:40px;font-weight:900}
-select{height:44px;border:1px solid var(--ink);background:var(--bg);padding:0 10px;max-width:100%}
-.day{font-weight:700;padding:22px 0 8px;border-bottom:3px solid var(--ink)}
-.item{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.item h3{font-size:27px}.item h3 a:visited{color:var(--soft)}
-.item p{margin-top:5px;max-width:64ch}
-.item .meta a{color:var(--link);font-weight:600}
-.save{width:44px;height:44px;background:none;border:0;cursor:pointer;padding:10px}.save svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;display:block}
-.save[aria-pressed=true] svg{fill:var(--red);stroke:var(--red)}
-.more{margin-top:22px;min-height:48px;padding:0 22px;background:var(--ink);color:var(--bg);border:0;font-weight:700;cursor:pointer}
-.none{padding:36px 0}
-aside h2{margin-bottom:6px}aside section+section{margin-top:40px}
-aside li{border-top:1px solid var(--line)}
-.ev a{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:12px 0}
-.ev b{font:800 27px/1 var(--head);white-space:nowrap}.ev strong,.rs strong{display:block;line-height:1.3}
-.rs a{display:block;padding:12px 0}.rs span{display:block;font-size:16px}
-@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr);gap:40px}aside{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}aside section+section{margin:0}}
-</style>
-<div class="w cols">
-  <div>
-    <header><h2 id="title">Latest news</h2><select id="src" aria-label="Filter by source"><option value="">All sources</option></select></header>
-    <label class="langs" id="langs" hidden><input type="checkbox" id="lang"><span>Include stories in other languages</span></label>
-    <div id="feed" aria-live="polite"><p class="none">Loading stories…</p></div>
-    <button class="more" id="more" hidden>Show more stories</button>
-  </div>
-  <aside>
-    <section><h2>Coming up</h2><ul class="ev" id="ev"></ul><p><a class="back" href="#events">See the full calendar</a></p></section>
-    <section><h2>Recent results</h2><ul class="rs" id="rs"></ul></section>
-  </aside>
-</div>
-
-<style>
-.mat{background:var(--gi);color:#fff;padding-block:40px 48px}
-.mat h2{font-size:44px;font-weight:900;margin-bottom:20px}
-.mat ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 32px}
-.champ b{display:block;font:900 32px/1 var(--head);margin:4px 0}.champ span{display:block}
-.mat .back{margin-top:4px}
-.mat li{border-top:2px solid #fff;padding:14px 0 22px}.mat h3{font-size:28px;margin-bottom:6px}.mat .meta{color:#fff}
-footer{background:#111;color:#fff;padding-block:36px 48px}
-footer .w{display:grid;grid-template-columns:1fr 1fr;gap:32px 56px}footer h2{font-size:28px;margin-bottom:10px}
-.more-links{display:flex;gap:24px;margin-top:12px}.more-links a{min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-footer ul{columns:2}footer li a{display:inline-flex;min-height:36px;align-items:center;text-decoration:underline;text-underline-offset:3px}footer :focus-visible,.mat :focus-visible{outline-color:#fff}
-@media(max-width:700px){footer .w{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="mat" id="champs" hidden><div class="w"><h2>UFC champions</h2><ul id="cl"></ul><p class="meta" id="cs"></p></div></section>
-<section class="mat" id="tech"><div class="w"><h2 id="th"></h2><ul id="tl"></ul><a class="back" id="tm" href="#bjj">See all jiu-jitsu news</a></div></section>
+<div class="w cols" id="cols"><div><h2 id="title">Latest news</h2>
+<div class="tools"><input id="q" type="search" placeholder="Search stories" aria-label="Search stories"><select id="src" aria-label="Filter by source"><option value="">All sources</option></select></div>
+<label class="langs" id="langs" hidden><input type="checkbox" id="lang"><span>Include stories in other languages</span></label>
+<div id="feed" aria-live="polite"><p class="none">Loading stories…</p></div><button class="go" id="more" hidden>Show more stories</button></div>
+<aside><section><h2>Coming up</h2><ul class="ev" id="ev"></ul><a class="more" href="#events">See the full calendar</a></section><section><h2>Recent results</h2><ul class="rs" id="rs"></ul></section></aside></div>
+<section class="champ-sec" id="champs" hidden><div class="w"><h2>UFC champions</h2><ul id="cl"></ul><p class="meta" id="cs"></p></div></section>
+<section class="champ-sec" id="tech" hidden><div class="w"><h2>Take this to class</h2><ul id="tl"></ul></div></section>
+<section class="sec" id="trust" hidden><div class="w"><h2>Why you can trust what you read here</h2><div>
+<div><h3>Every story names its source</h3><p>You see who reported it, and the link takes you straight to them.</p></div>
+<div><h3>Accusations wait for a person</h3><p>Stories about crimes and legal cases are held until someone reviews them.</p></div>
+<div><h3>No betting tips</h3><p>We cover the fights. We don’t sell you odds on them.</p></div>
+<div><h3>Mistakes get fixed</h3><p>Spot one and write to <a href="mailto:info@matandcage.com">info@matandcage.com</a>.</p></div></div></div></section>
+<section id="close" hidden><div class="w"><div><h2>Walk into the gym knowing</h2>
+<p class="lede ifg">A new fight guide comes out every Friday. Read it, and you’re the one with the answers.</p><div class="acts ifg"><a class="go guide " href="guides/index.html">Read this week’s fight guide</a><a class="more" href="guides/index.html">See past guides</a></div>
+<p class="lede ifj">Mat &amp; Cage Weekly lands every Friday. Five minutes, and you’re the one with the answers.</p><div class="ifj" id="cj"></div></div>
+<div class="inside"><h3><span class="ifg">Inside each guide</span><span class="ifj">Inside each email</span></h3>
+<ul class="ifg"><li><strong>On the calendar:</strong> ten days of fights and tournaments</li><li><strong>What just happened:</strong> the latest results</li><li><strong>Who made headlines:</strong> the names that came up most</li><li><strong>Save the date:</strong> the big events after that</li></ul>
+<ul class="ifj"><li><strong>The main card:</strong> four stories that mattered</li><li><strong>Quick hits:</strong> one line from every other sport</li><li><strong>On the calendar:</strong> the next ten days of fights</li><li><strong>Say it like a local:</strong> one term, explained</li></ul></div></div></section>
 </main>
-<footer><div class="w">
-  <div><h2>About Mat &amp; Cage</h2><p>Martial arts from the mat, the cage and the ring: MMA, jiu-jitsu, boxing, Muay Thai, kickboxing, wrestling, judo and taekwondo. We collect headlines from outlets across the sports. They belong to the outlets that wrote them, and every link goes to the original story, in a new tab. Short summaries are ours.</p><p class="more-links"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="guides/index.html">Fight guides</a></p></div>
-  <div><h2>Where the news comes from</h2><ul id="sl"></ul></div>
-</div></footer>
+<footer class="foot"><div class="w"><div class="about"><a class="mark" href="#home" aria-label="Mat &amp; Cage home">Mat <i>&amp;</i> Cage</a><p style="max-width:none">Independent martial arts news. Not affiliated with any league, promotion or team we cover. Headlines belong to the outlets that wrote them, and every link opens the original story in a new tab. Short summaries are ours.</p><p id="updated"></p></div><nav aria-label="About this site"><a href="guides/index.html">Fight guides</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<div class="src"><h2>Where the news comes from</h2><ul id="sl"></ul></div></div></footer>
 
 <script>{
 // Links to other sites open in a new tab; links within Mat & Cage stay in this one.
@@ -283,10 +117,10 @@ url=u=>/^https?:\/\//.test(u)?esc(u):'#',
 when=d=>d.length===10?new Date(d+'T12:00'):new Date(d),
 S={home:'Home',mma:'MMA',bjj:'Jiu-jitsu',striking:'Striking',wrestling:'Wrestling and judo',taekwondo:'Taekwondo',events:'Events',athletes:'Athletes',saved:'Saved'},
 SUB={mma:{ufc:'UFC',leagues:'Other leagues',news:'More news'},bjj:{competition:'Competition',athletes:'Athletes',training:'Training',rules:'Rules',culture:'Culture',gear:'Reviews'},striking:{boxing:'Boxing',kick:'Kickboxing and Muay Thai'},wrestling:{wrestling:'Wrestling',judo:'Judo'},taekwondo:{}},
-ART={mma:'cageart',bjj:'gi',striking:'ring',wrestling:'circle',taekwondo:'boards'},
-BELT={white:['#fbfbf8','#c3c3bd','#111'],blue:['#2f8fe8','#1c62a8','#111'],purple:['#6b3fa0','#472a70','#111'],brown:['#6b4226','#472a17','#111'],black:['#111','#3d3d3d','#d3202b']},
+CLR={mma:'#1b1b1b',bjj:'#1b4fd0',striking:'#b41924',wrestling:'#5b3218',taekwondo:'#1c5a3c'},
+BELT={white:'#fbfbf9',blue:'#1b4fd0',purple:'#55318a',brown:'#5b3218',black:'#1b1b1b'},
 md=d=>when(d).toLocaleDateString('en-US',{month:'short',day:'numeric'});
-let joined=false,A=[],C={},E=[],G=[],F=[],P={athletes:[],holders:[]},kind='',n=20,saved=new Set,langs=false;
+let joined=false,A=[],C={},E=[],G=[],F=[],P={athletes:[],holders:[]},kind='',n=10,saved=new Set,langs=false;
 try{saved=new Set(JSON.parse(localStorage.getItem('mc-saved')||localStorage.getItem('bash-saved')||'[]'));langs=localStorage.getItem('mc-langs')==='1'}catch{}
 const src=s=>C.sources[s]?.n||s,
 sec=()=>{const h=location.hash.slice(1);return S[h]||who()||SUB[h.split('-')[0]]?.[h.split('-')[1]]?h:'home'},
@@ -299,26 +133,45 @@ page=n=>{const p=P.athletes.find(a=>a.n===n);return p?`<a href="#athlete-${esc(p
 meta=a=>esc(src(a.s))+({pt:', in Portuguese',fr:', in French'}[a.l]||''),
 live=d=>!d||when(d)>=new Date,
 reads=a=>langs||a.l==='en';
+// The belt under the header names the page; each section has its own color.
+function belt(){
+  const s=sec(),sp=sport(),p=who(),t=p?p.n:s==='home'?'Mat & Cage':S[sp||s],b=CLR[sp]||CLR.mma,dark=b===CLR.mma;
+  $('bt').textContent=t;$('belt').style.cssText=`--belt:${b};--bar:${dark?'#c01b26':'#1b1b1b'};--len:${Math.max(10,t.length)}`;$('bar').classList.toggle('plain',!dark);
+  document.title=s==='home'?'Mat & Cage':t+' | Mat & Cage';
+}
 function front(){
   const sp=sport(),k=sp||'home',T=A.filter(a=>reads(a)&&(!sp||a.sp===sp)),c=C.leads[k],l=c&&live(c.until)&&A.find(a=>a.u===c.u),a=l||T.find(a=>a.l==='en'&&(a.c==='ufc'||a.c==='competition'||sp&&sp!=='mma'&&sp!=='bjj'))||T[0];if(!a)return;
-  const t=l?c.headline:a.t;
-  $('lead').className='lead '+({mma:'cage',striking:'cage',wrestling:'blue',taekwondo:'red'}[a.sp]||'');for(const k in ART)$(ART[k]).toggleAttribute('hidden',k!==a.sp);
-  $('lh').textContent=t;$('lh').href=$('lg').href=a.u;$('ld').textContent=l?c.deck:a.x;$('lm').textContent='Reported by '+src(a.s)+', '+md(a.d);
-  const b=BELT[(l&&c.belt)||(t.match(/\b(white|blue|purple|brown|black) belt/i)||[])[1]?.toLowerCase()]||BELT.black;
-  ['--belt','--edge','--tip'].forEach((k,i)=>$('gi').style.setProperty(k,b[i]));
+  const t=l?c.headline:a.t,pic=BELT[(l&&c.belt)||(t.match(/\b(white|blue|purple|brown|black) belt/i)||[])[1]?.toLowerCase()]||CLR[a.sp];
+  $('front').className=sp?'':'home';$('pic').style.cssText=`--belt:${pic};--bar:${pic===CLR.mma?'#c01b26':'#1b1b1b'}`;
+  $('pic').classList.toggle('pale',pic===BELT.white);$('lh').textContent=t;$('lh').href=$('lg').href=a.u;$('ld').textContent=l?c.deck:a.x;$('lm').textContent=(sp?'Reported':S[a.sp]+', reported')+' by '+src(a.s);$('lg').textContent='Read it at '+src(a.s);
   const p=live(C.picksUntil)?(C.picks[k]||[]).map(u=>A.find(x=>x.u===u)).filter(x=>x&&x!==a&&reads(x)):[];
   for(const x of T)if(p.length<3&&x!==a&&!p.includes(x)&&!p.some(y=>y.c===x.c))p.push(x);
-  $('picks').innerHTML=p.slice(0,3).map(x=>`<article><h2><a href="${url(x.u)}" lang="${esc(x.l)}">${esc(x.t)}</a></h2>${x.x?`<p>${esc(x.x)}</p>`:''}<p class="meta">${meta(x)}</p></article>`).join('');
+  $('picks').innerHTML=p.slice(0,3).map(x=>`<article><h3><a href="${url(x.u)}" lang="${esc(x.l)}">${esc(x.t)}</a></h3>${x.x?`<p>${esc(x.x)}</p>`:''}<p class="meta">${meta(x)}</p></article>`).join('');
   const ft=F.find(x=>!sp||x.sp===sp);$('fea').hidden=!ft;if(ft){$('ft').textContent=ft.t;$('fx').textContent=ft.x;$('ft').href=$('fg').href=`features/${ft.id}.html`}
-  $('own').hidden=!!sp||!G[0];if(G[0]){$('ot').textContent=G[0].t;$('ox').textContent=G[0].x;$('ot').href=$('og').href=`guides/${G[0].id}.html`}
-  const J=A.filter(a=>a.sp==='bjj'&&a.l==='en'),seen=p.concat(a);
-  $('th').textContent=sp?'Take this to class':'From the mats';$('tm').hidden=!!sp;
-  $('tl').innerHTML=(sp?J.filter(a=>a.c==='training'&&a.s==='grapplearts'):J.filter(a=>!seen.includes(a))).slice(0,4).map(a=>`<li><h3><a href="${url(a.u)}">${esc(a.t)}</a></h3><p>${esc(a.x)}</p><p class="meta">${meta(a)}</p></li>`).join('');
+  $('al').innerHTML=Object.keys(CLR).map(k=>{const on=[C.belts?.[k],C.leads[k]].find(c=>c&&live(c.until)&&A.some(a=>a.u===c.u)),x=A.find(a=>a.sp===k&&a.l==='en'&&a.x),o=on||x&&{u:x.u,headline:x.t,deck:x.x};
+    return `<li><a class="cloth" href="#${k}" style="background-color:${CLR[k]}"><span class="thread">${S[k]}</span></a>${o?`<p><a href="${url(o.u)}"><strong>${esc(o.headline)}</strong></a><span class="meta">${esc(o.deck)}</span></p>`:''}</li>`}).join('');
+  $('tl').innerHTML=A.filter(a=>a.l==='en'&&a.c==='training'&&a.s==='grapplearts').slice(0,4).map(a=>`<li><h3><a href="${url(a.u)}">${esc(a.t)}</a></h3><p>${esc(a.x)}</p><p class="meta">${meta(a)}</p></li>`).join('');
 }
+const guide=()=>{if(G[0])document.querySelectorAll('.guide').forEach(a=>a.href=`guides/${G[0].id}.html`)};
 function side(){
   const sp=who()?'bjj':sport(),now=new Date;now.setHours(0,0,0,0);
   $('ev').innerHTML=E.filter(e=>e.m&&(!sp||e.sp===sp)&&when(e.e||e.d)>=now).slice(0,6).map(e=>`<li><a href="${url(e.h)}"><b>${md(e.d)}</b><span><strong>${esc(e.n)}</strong><span class="meta">${[e.p,e.e&&'until '+md(e.e)].filter(Boolean).map(esc).join(', ')}</span></span></a></li>`).join('')||'<li class="none">No events listed yet.</li>';
+  const up=E.filter(e=>when(e.e||e.d)>=now);$('nall').textContent=`See all ${up.length} events`;
+  $('nx').innerHTML=up.filter(e=>e.m&&(e.p||e.x)).sort((a,b)=>a.d<b.d?-1:1).slice(0,4).map(e=>`<a href="${url(e.h)}"><b>${md(e.d)}</b><span><strong>${esc(e.n)}</strong><span class="meta">${[e.x?.replace(/\.$/,''),e.p&&(e.e?`Runs until ${md(e.e)} in ${e.p}`:e.p)].filter(Boolean).map(x=>esc(x)+'.').join(' ')}</span></span><em>${e.k==='enter'||e.sp==='wrestling'?'Event':'Fight'} details</em></a>`).join('');
   $('rs').innerHTML=C.results.filter(r=>!sp||r.sp===sp).slice(0,5).map(r=>`<li><a href="${url(r.h)}"><strong>${esc(r.n)}</strong>${r.r.map(x=>`<span>${esc(x)}</span>`).join('')}</a></li>`).join('');$('rs').parentElement.hidden=!$('rs').innerHTML;
+}
+// Decides which blocks this page shows. Runs once before the stories load, so a section link never flashes the home page.
+function layout(s,sp,sub,me,plain){
+  const home=plain&&s==='home'&&(A.length||!/^#athlete-/.test(location.hash)),top=plain&&(s==='home'||s===sp),full=A.length>0;
+  for(const x of ['card','arts','trust'])$(x).hidden=!(home&&full);
+  $('hero').hidden=!home;$('close').hidden=!(top&&full);$('front').hidden=!(top&&A.some(a=>!sp||a.sp===sp));
+  $('tech').hidden=!(plain&&s==='bjj'&&$('tl').innerHTML);$('champs').hidden=!(plain&&s==='mma'&&full);
+  $('bt').parentElement.toggleAttribute('aria-hidden',false);if(home)$('bt').parentElement.setAttribute('aria-hidden','true');
+  $('sub').hidden=!sp||!Object.keys(SUB[sp]).length;$('sub').innerHTML=sp?`<div class="w" style="--c:${CLR[sp]}">${Object.entries({'':'All',...SUB[sp]}).map(([k,v])=>`<a href="#${sp}${k&&'-'+k}"${(sub||'')===k?' aria-current="page"':''}>${v}</a>`).join('')}</div>`:'';
+  $('cal').hidden=s!=='events';$('ath').hidden=s!=='athletes';$('pro').hidden=!me;$('cols').hidden=s==='events';
+  $('nav').innerHTML=Object.entries(S).filter(([k])=>k!=='home').map(([k,v])=>`<a href="#${k}"${CLR[k]?` style="--c:${CLR[k]}"`:''}${k===s||k===sp||me&&k==='athletes'?' aria-current="page"':''}>${v}${k==='saved'&&saved.size?` (${saved.size})`:''}</a>`).join('');
+  const cur=$('nav').querySelector('[aria-current]');$('nav').scrollLeft=cur?cur.offsetLeft-$('nav').offsetLeft-20:0;
+  belt();
 }
 function feed(){
   const s=sec(),me=who(),sp=sport(),sub=sp&&s.split('-')[1],plain=!$('q').value.trim()&&!$('src').value,q=$('q').value.trim().toLowerCase(),f=$('src').value,
@@ -326,11 +179,8 @@ function feed(){
   // Saved stories, and a source the reader picked, always show in any language.
   any=s==='saved'||!!f,L=any?M:M.filter(reads);
   $('langs').hidden=any||M.every(a=>a.l==='en');$('lang').checked=langs;
-  $('news').hidden=!(joined&&plain&&(s==='home'||s===sp));$('front').hidden=!(plain&&(s==='home'||s===sp)&&A.some(a=>!sp||a.sp===sp));$('tech').hidden=!(plain&&(s==='home'||s==='bjj'));$('champs').hidden=!(plain&&s==='mma');
-  $('sub').hidden=!sp;$('sub').innerHTML=sp?`<div class="w"><b>${S[sp]}</b>${Object.entries(Object.keys(SUB[sp]).length?{'':'All',...SUB[sp]}:{}).map(([k,v])=>`<a href="#${sp}${k&&'-'+k}"${(sub||'')===k?' aria-current="page"':''}>${v}</a>`).join('')}</div>`:'';
-  $('cal').hidden=s!=='events';$('ath').hidden=s!=='athletes';$('pro').hidden=!me;document.querySelector('.cols').hidden=s==='events';
+  layout(s,sp,sub,me,plain);
   $('title').textContent=me?'In the news':s==='athletes'&&!q?'Athlete news':q?`${L.length} ${L.length===1?'story':'stories'} for “${$('q').value.trim()}”${sp?' in '+S[sp]:''}`:s==='home'?'Latest news':sub?SUB[sp][sub]:sp?'Latest in '+(sp==='mma'?'MMA':S[sp].toLowerCase()):S[s];
-  $('nav').innerHTML=Object.entries(S).map(([k,v])=>`<a href="#${k}"${k===s||k===sp||me&&k==='athletes'?' aria-current="page"':''}>${v}${k==='saved'&&saved.size?` (${saved.size})`:''}</a>`).join('');
   let day='';
   $('feed').innerHTML=L.slice(0,n).map(a=>{
     const d=when(a.d).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}),h=d===day?'':`<p class="day">${day=d}</p>`;
@@ -362,29 +212,32 @@ function rows(){
 function profile(){
   const p=who();if(!p){$('pro').innerHTML='';return}
   const T=p.w+p.l+p.dr,o=p.w-p.sub;
-  $('pro').innerHTML=`<div class="band"><div class="w"><a class="back" href="#athletes">All athletes</a><div class="pro"><div><h1>${esc(p.n)}</h1>${p.holds.length?`<ul>${p.holds.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:''}</div><div><div class="rec">${rec(p)}</div><div class="stack3" role="img" aria-label="${p.sub} wins by submission, ${o} other wins, ${p.l} losses"><i style="width:${p.sub/T*100}%"></i><i style="width:${o/T*100}%"></i><i style="flex:1"></i></div><div class="key"><span style="--c:#111">${p.sub} by submission (${rate(p)}% of wins)</span><span style="--c:var(--gi)">${o} other wins</span><span style="--c:#fff">${p.l} losses${p.dr?`, ${p.dr} ${p.dr===1?'draw':'draws'}`:''}</span></div></div></div></div></div>
-  <div class="w two"><section><h2>Major titles</h2><ul>${p.t.map(([y,t])=>`<li><b>${esc(y)}</b><span>${esc(t)}</span></li>`).join('')}</ul></section><section><h2>Profile</h2><dl>${[['Most common finish',p.f],['Team',p.team],['From',p.from],['Listed weight',p.div],['Black belt from',p.by]].map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl><a class="back" href="${url(p.h)}">Full match history on BJJ Heroes</a></section></div>`;
+  $('pro').innerHTML=`<div class="w page-in"><a class="more" href="#athletes">All athletes</a><div class="pro"><div>${p.holds.length?`<ul>${p.holds.map(h=>`<li>${esc(h)}</li>`).join('')}</ul>`:''}</div><div><div class="rec">${rec(p)}</div><div class="stack3" role="img" aria-label="${p.sub} wins by submission, ${o} other wins, ${p.l} losses"><i style="width:${p.sub/T*100}%"></i><i style="width:${o/T*100}%"></i><i style="flex:1"></i></div><div class="key"><span style="--c:#111">${p.sub} by submission (${rate(p)}% of wins)</span><span style="--c:var(--gi)">${o} other wins</span><span style="--c:#fff">${p.l} losses${p.dr?`, ${p.dr} ${p.dr===1?'draw':'draws'}`:''}</span></div></div></div></div>
+  <div class="w two"><section><h2>Major titles</h2><ul>${p.t.map(([y,t])=>`<li><b>${esc(y)}</b><span>${esc(t)}</span></li>`).join('')}</ul></section><section><h2>Profile</h2><dl>${[['Most common finish',p.f],['Team',p.team],['From',p.from],['Listed weight',p.div],['Black belt from',p.by]].map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl><a class="more" href="${url(p.h)}">Full match history on BJJ Heroes</a></section></div>`;
 }
 $('feed').addEventListener('click',e=>{const b=e.target.closest('.save');if(!b)return;const u=b.dataset.u;saved.has(u)?saved.delete(u):saved.add(u);
   try{localStorage.setItem('mc-saved',JSON.stringify([...saved]))}catch{}
   feed();[...document.querySelectorAll('.save')].find(x=>x.dataset.u===u)?.focus({preventScroll:true})});
-$('q').addEventListener('input',()=>{n=20;if(sec()==='events'||sec()==='athletes'||who())location.hash='home';else feed()});
+$('q').addEventListener('input',()=>{n=20;if(sec()==='events'||sec()==='athletes'||who())location.hash='home';else feed();$('q').scrollIntoView({block:'nearest'})});
 $('sort').addEventListener('change',rows);
 $('kind').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;for(const x of $('kind').querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);months()});
 $('months').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;document.querySelectorAll('.evt.on').forEach(x=>x.classList.remove('on'));const r=[...document.querySelectorAll('.evt')].filter(x=>x.dataset.days.split(' ').includes(b.dataset.go));r.forEach(x=>x.classList.add('on'));r[0]?.scrollIntoView({block:'nearest'})});$('src').addEventListener('change',()=>{n=20;feed()});
 $('lang').addEventListener('change',e=>{langs=e.target.checked;try{localStorage.setItem('mc-langs',langs?'1':'0')}catch{}n=20;front();feed()});
 $('more').addEventListener('click',()=>{n+=20;feed()});
-addEventListener('hashchange',()=>{n=20;if(sec()==='events'||sec()==='athletes'||who()){$('q').value='';$('src').value=''}profile();front();side();feed();scrollTo(0,0)});
+$('toj').addEventListener('click',()=>{if($('close').hidden)location.hash='home';setTimeout(()=>{$('close').scrollIntoView();$('cj').querySelector('input')?.focus()},50)});
+addEventListener('hashchange',()=>{n=sec()==='home'?10:20;if(sec()==='events'||sec()==='athletes'||who()){$('q').value='';$('src').value=''}profile();front();side();feed();scrollTo(0,0)});
+if(sec()!=='home')n=20;
+layout(sec(),sport(),sport()&&sec().split('-')[1],null,true);
 (async()=>{
-  fetch('data/guides.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(g=>{G=g;if(A.length)front()}).catch(()=>{});
+  fetch('data/guides.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(g=>{G=g;guide()}).catch(()=>{});
   fetch('data/features.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(g=>{F=g;if(A.length)front()}).catch(()=>{});
   try{[A,C,E,P]=await Promise.all(['articles','site','events','athletes'].map(f=>fetch(`data/${f}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()})))}
-  catch{$('front').hidden=$('tech').hidden=true;$('feed').innerHTML='<p class="none">Stories didn’t load. Reload the page to try again.</p>';return}
-  import('./assets/signup.js').then(m=>{joined=m.signup($('join'),C.newsletter);feed()}).catch(()=>{});
-  $('updated').textContent='Updated '+new Date(C.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+  catch{$('feed').innerHTML='<p class="none">Stories didn’t load. Reload the page to try again.</p>';return}
+  import('./assets/signup.js').then(m=>{joined=m.signup($('hj'),C.newsletter,'e1')&&m.signup($('cj'),C.newsletter,'e2');document.body.classList.toggle('joined',joined)}).catch(()=>{});
+  $('updated').textContent='Stories updated '+new Date(C.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
   $('src').insertAdjacentHTML('beforeend',Object.entries(C.sources).map(([k,v])=>`<option value="${esc(k)}">${esc(v.n)}</option>`).join(''));
   $('sl').innerHTML=Object.values(C.sources).map(v=>`<li><a href="${url(v.h)}">${esc(v.n)}</a></li>`).join('');
-  $('cl').innerHTML=P.ufc.r.map(c=>`<li class="champ"><span>${esc(c.d)}</span><b>${esc(c.n)}</b><span>${esc(c.r)}, champion since ${when(c.since).toLocaleDateString('en-US',{month:'short',year:'numeric'})}</span><span>${c.nx?'Next: '+esc(c.nx):c.df?`${c.df} title ${c.df===1?'defence':'defences'}`:'No defence yet'}</span></li>`).join('').replace(/defence/g,'defense');
+  $('cl').innerHTML=P.ufc.r.map(c=>`<li><span>${esc(c.d)}</span><b>${esc(c.n)}</b><span>${esc(c.r)}, champion since ${when(c.since).toLocaleDateString('en-US',{month:'short',year:'numeric'})}</span><span>${c.nx?'Next: '+esc(c.nx):c.df?`${c.df} title ${c.df===1?'defence':'defences'}`:'No defence yet'}</span></li>`).join('').replace(/defence/g,'defense');
   $('cs').innerHTML=`As of ${md(P.ufc.checked)}. <a href="${url(P.ufc.h)}"><u>Source</u></a>`;
   P.holders.unshift({n:'UFC champions',s:'As of '+md(P.ufc.checked),h:P.ufc.h,r:P.ufc.r.map(c=>[c.d,c.n])});
   $('chk').textContent='Records come from BJJ Heroes, checked '+md(P.checked)+'. Some include matches from before black belt.';
