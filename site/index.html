@@ -314,7 +314,7 @@ function feed(){
   // Saved stories, and a source the reader picked, always show in any language.
   any=s==='saved'||!!f,L=any?M:M.filter(reads);
   $('langs').hidden=any||M.every(a=>a.l==='en');$('lang').checked=langs;
-  $('front').hidden=!(plain&&(s==='home'||s===sp));$('tech').hidden=!(plain&&(s==='home'||s==='bjj'));$('champs').hidden=!(plain&&s==='mma');
+  $('front').hidden=!(plain&&(s==='home'||s===sp)&&A.some(a=>!sp||a.sp===sp));$('tech').hidden=!(plain&&(s==='home'||s==='bjj'));$('champs').hidden=!(plain&&s==='mma');
   $('sub').hidden=!sp;$('sub').innerHTML=sp?`<div class="w"><b>${S[sp]}</b>${Object.entries(Object.keys(SUB[sp]).length?{'':'All',...SUB[sp]}:{}).map(([k,v])=>`<a href="#${sp}${k&&'-'+k}"${(sub||'')===k?' aria-current="page"':''}>${v}</a>`).join('')}</div>`:'';
   $('cal').hidden=s!=='events';$('ath').hidden=s!=='athletes';$('pro').hidden=!me;document.querySelector('.cols').hidden=s==='events';
   $('title').textContent=me?'In the news':s==='athletes'&&!q?'Athlete news':q?`${L.length} ${L.length===1?'story':'stories'} for “${$('q').value.trim()}”${sp?' in '+S[sp]:''}`:s==='home'?'Latest news':sub?SUB[sp][sub]:sp?'Latest in '+(sp==='mma'?'MMA':S[sp].toLowerCase()):S[s];
@@ -364,7 +364,7 @@ $('lang').addEventListener('change',e=>{langs=e.target.checked;try{localStorage.
 $('more').addEventListener('click',()=>{n+=20;feed()});
 addEventListener('hashchange',()=>{n=20;if(sec()==='events'||sec()==='athletes'||who()){$('q').value='';$('src').value=''}profile();front();side();feed();scrollTo(0,0)});
 (async()=>{
-  try{[A,C,E,P]=await Promise.all(['articles','site','events','athletes'].map(f=>fetch(`data/${f}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()})))}
+  try{[A,C,E,P]=await Promise.all(['articles','site','events','athletes'].map(f=>fetch(`data/${f}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()})))}
   catch{$('front').hidden=$('tech').hidden=true;$('feed').innerHTML='<p class="none">Stories didn’t load. Reload the page to try again.</p>';return}
   $('updated').textContent='Updated '+new Date(C.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
   $('src').insertAdjacentHTML('beforeend',Object.entries(C.sources).map(([k,v])=>`<option value="${esc(k)}">${esc(v.n)}</option>`).join(''));
