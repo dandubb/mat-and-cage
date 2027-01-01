@@ -23,6 +23,7 @@ button,input,select{font:inherit;font-size:16px;color:inherit}
 .w{max-width:1272px;margin:auto;padding-inline:16px}
 ul{list-style:none;margin:0;padding:0}[hidden]{display:none!important}
 .meta{font-size:15px;color:var(--soft)}
+a[target=_blank]::after{content:" (opens in a new tab)";position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -257,11 +258,14 @@ footer ul{columns:2}footer li a{display:inline-flex;min-height:36px;align-items:
 <section class="mat" id="tech"><div class="w"><h2 id="th"></h2><ul id="tl"></ul><a class="back" id="tm" href="#bjj">See all jiu-jitsu news</a></div></section>
 </main>
 <footer><div class="w">
-  <div><h2>About Mat &amp; Cage</h2><p>Martial arts from the mat, the cage and the ring: MMA, jiu-jitsu, boxing, Muay Thai, kickboxing, wrestling, judo, karate and taekwondo. We collect headlines from outlets across the sports. They belong to the outlets that wrote them, and every link goes to the original story. Short summaries are ours.</p><p class="more-links"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></p></div>
+  <div><h2>About Mat &amp; Cage</h2><p>Martial arts from the mat, the cage and the ring: MMA, jiu-jitsu, boxing, Muay Thai, kickboxing, wrestling, judo, karate and taekwondo. We collect headlines from outlets across the sports. They belong to the outlets that wrote them, and every link goes to the original story, in a new tab. Short summaries are ours.</p><p class="more-links"><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></p></div>
   <div><h2>Where the news comes from</h2><ul id="sl"></ul></div>
 </div></footer>
 
 <script>{
+// Links to other sites open in a new tab; links within Mat & Cage stay in this one.
+const tabs=()=>document.querySelectorAll('a[href]').forEach(a=>{const out=/^https?:$/.test(a.protocol)&&a.host!==location.host;if(out&&a.target!=='_blank'){a.target='_blank';a.rel='noopener'}else if(!out&&a.target)a.removeAttribute('target')});
+new MutationObserver(tabs).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});tabs();
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
 url=u=>/^https?:\/\//.test(u)?esc(u):'#',
 when=d=>d.length===10?new Date(d+'T12:00'):new Date(d),
