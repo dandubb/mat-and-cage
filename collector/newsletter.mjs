@@ -1,3 +1,4 @@
+// For beehiiv: node collector/newsletter.mjs issue.json paste.html --paste makes a plain page to select all, copy and paste into the editor (beehiiv adds its own header and footer).
 // Turns an issue (JSON, kept outside this public repository until it is sent) into an email: node collector/newsletter.mjs issue.json out.html
 // { "date", "subject", "preview", "intro", "sponsor"?: {name,text,url}, "stories": [{tag,title,text,watch,url,source}], "hits": [{text,url,source}], "number": [n,text], "term": [name,text], "quiz": [q,a] }
 import { readFile, writeFile } from 'node:fs/promises';
@@ -10,7 +11,7 @@ const HEAD = "font-family:'Sofia Sans Extra Condensed','Arial Narrow',Impact,san
 const COLOR = { MMA: '#111111', 'Jiu-jitsu': '#1b4fd0', Boxing: '#d3202b', 'Muay Thai': '#d3202b', Kickboxing: '#d3202b', Wrestling: '#9a4a00', Judo: '#9a4a00', Taekwondo: '#b81a24' };
 const row = (html, style = '') => `<tr><td style="padding:26px 28px 0;${style}">${html}</td></tr>`;
 const h2 = t => `<h2 style="${HEAD}font-size:32px;color:#111;border-bottom:4px solid #ffcf1a;padding-bottom:6px;">${t}</h2>`;
-const a = (u, t, s = 'color:#1b4fd0;') => `<a href="${web(u)}" style="${s}">${esc(t)}</a>`;
+const a = (u, t, s = 'color:#1b4fd0;') => `<a href="${web(u)}" ${s && `style="${s}"`}>${esc(t)}</a>`;
 
 export function words(i) { return [i.intro, ...i.stories.flatMap(s => [s.title, s.text, s.watch]), ...i.hits.map(h => h.text), i.number?.[1], ...(i.term ?? []), ...(i.quiz ?? [])].join(' ').split(/\s+/).length; }
 export function email(i, events, { logo = 'https://matandcage.com/assets/logo-email.png', footer = '' } = {}) {
@@ -36,7 +37,24 @@ ${i.quiz ? row(`<p style="${TEXT}font-size:15px;color:#555;">Quiz answer: ${esc(
 <tr><td style="padding:26px 28px;"><div style="border-top:1px solid #ddd;padding-top:16px;"><p style="${TEXT}font-size:13px;color:#555;">Summaries are ours. Every story links to the outlet that reported it. Spotted a mistake? Reply and tell us.</p>${footer}</div></td></tr>
 </table></td></tr></table></body></html>\n`;
 }
+/** The same issue as plain headings, text and links, without the title, so it pastes cleanly into an email editor. */
+export function paste(i, events) {
+  const to = day(i.date, 9), on = events.filter(e => (e.e || e.d) >= i.date && e.d <= to), p = h => `<p>${h}</p>`, h = t => `<h2>${t}</h2>`;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>${esc(i.subject)}</title><style>body{max-width:620px;margin:24px auto;padding:0 16px;font:17px/1.5 Helvetica,Arial,sans-serif;color:#111}</style></head><body>
+${[p(esc(i.intro)),
+  i.sponsor && p(`<strong>Sponsored by ${esc(i.sponsor.name)}:</strong> ${esc(i.sponsor.text)} ${a(i.sponsor.url, 'Learn more', '')}`),
+  h('The main card'), ...i.stories.flatMap(s => [`<h3>${esc(s.title)}</h3>`, p(esc(s.text)), s.watch && p(`<strong>What to watch:</strong> ${esc(s.watch)}`), p(a(s.url, 'Read it at ' + s.source, ''))]),
+  i.hits.length && h('Quick hits') + `<ul>${i.hits.map(x => `<li>${esc(x.text)} ${a(x.url, x.source, '')}</li>`).join('')}</ul>`,
+  on.length && h('On the calendar') + `<ul>${on.map(e => `<li><strong>${esc(fmt(e.d < i.date ? i.date : e.d, { month: 'short', day: 'numeric' }))}:</strong> ${esc(e.n)}. ${esc([e.t || { mma: 'MMA', bjj: 'Jiu-jitsu' }[e.sp], e.p].filter(Boolean).join(', '))}</li>`).join('')}</ul>` + p(a('https://matandcage.com/#events', 'See the full calendar', '')),
+  i.number && h('By the numbers') + p(`<strong>${esc(i.number[0])}:</strong> ${esc(i.number[1])}`),
+  i.term && h('Say it like a local') + p(`<strong>${esc(i.term[0])}:</strong> ${esc(i.term[1])}`),
+  i.quiz && h('Quiz') + p(esc(i.quiz[0])),
+  p(`Know someone who trains? Forward this to them. They can sign up at ${a('https://matandcage.com/newsletter.html', 'matandcage.com', '')}.`),
+  i.quiz && p(`Quiz answer: ${esc(i.quiz[1])}`),
+  p('Summaries are ours. Every story links to the outlet that reported it. Spotted a mistake? Reply and tell us.')].filter(Boolean).join('\n')}
+</body></html>\n`;
+}
 if (process.argv[1]?.endsWith('newsletter.mjs')) {
   const i = JSON.parse(await readFile(process.argv[2], 'utf8')), { events } = await load();
-  await writeFile(process.argv[3], email(i, events, { logo: process.argv[4] })); console.log(`${i.subject}: ${words(i)} words`);
+  await writeFile(process.argv[3], process.argv[4] === '--paste' ? paste(i, events) : email(i, events, { logo: process.argv[4] })); console.log(`${i.subject}: ${words(i)} words`);
 }

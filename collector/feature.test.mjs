@@ -10,10 +10,13 @@ test('feature: formats and escapes', () => {
   const h = render(f);
   assert.match(h, /<h2>Part<\/h2>\n<ul><li>one<\/li><li>two<\/li><\/ul>\n<p>End/); assert.ok(!h.includes('<b>'));
 });
-import { email } from './newsletter.mjs';
+import { email, paste } from './newsletter.mjs';
 test('newsletter: escapes text, refuses bad links, lists the next ten days', () => {
   const i = { date: '2027-01-01', subject: 'S', preview: 'P', intro: '<i>', stories: [{ tag: 'MMA', title: 'T', text: 'x', url: 'https://a.com', source: 'A' }], hits: [] };
   const h = email(i, [{ d: '2027-01-03', n: 'Near' , sp: 'mma' }, { d: '2027-02-03', n: 'Far', sp: 'mma' }]);
   assert.ok(h.includes('Near') && !h.includes('Far') && !h.includes('<i>'));
+  const q = paste(i, [{ d: '2027-01-03', n: 'Near', sp: 'mma' }]);
+  assert.ok(q.includes('Near') && q.includes('<h3>T</h3>') && !q.includes('<i>') && !/style="[^"]*">/.test(q));
+  assert.throws(() => paste({ ...i, hits: [{ text: 'x', url: 'javascript:1', source: 'A' }] }, []));
   assert.throws(() => email({ ...i, hits: [{ text: 'x', url: 'javascript:1', source: 'A' }] }, []));
 });

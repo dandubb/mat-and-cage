@@ -45,7 +45,7 @@ Written features are published only after the owner approves the draft. This rep
 
 Mat & Cage Weekly, a free email. The sign-up box stays hidden until `site.json` has a `newsletter` entry: `{ "embed": "https://…" }` for a form page supplied by the email service, or `{ "action": "https://…", "field": "email" }` for a plain form, or `{ "beehiiv": "form id" }` for a beehiiv form (in use since January 1, 2027). If the email service changes, update `site/privacy.html`.
 
-Issues are written as JSON, kept outside this public repository until they are sent, then turned into an email with `node collector/newsletter.mjs issue.json out.html`. The email service adds the unsubscribe link and the postal address.
+Issues are written as JSON, kept outside this public repository until they are sent, then turned into an email with `node collector/newsletter.mjs issue.json out.html`. Add `--paste` for a plain copy to paste into the beehiiv editor. The email service adds the unsubscribe link and the postal address.
 
 ## Ground rules
 
