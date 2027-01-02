@@ -18,11 +18,12 @@ for (const f of cfg.feeds) {
     let kept = 0;
     for (const i of items) {
       if (f.english && !english(i)) continue;
-      const verdict = triage(i, cfg);
+      const verdict = triage(i, cfg, f);
       if (verdict === 'hold') held.push({ u: i.u, t: i.t, d: i.d, s: f.source });
       if (verdict !== 'publish') continue;
       const a = { u: i.u, t: i.t, d: i.d, s: f.source, ...place(i, cfg, f), l: f.lang, x: '' };
-      try { a.x = await summarize({ ...a, body: i.body }); } catch (e) { console.warn(`  ${e.message}`); }
+      // noai: the outlet's robots.txt turns away AI tools, so its text never goes to the summarizer
+      if (!f.noai) try { a.x = await summarize({ ...a, body: i.body }); } catch (e) { console.warn(`  ${e.message}`); }
       fresh.push(a); kept++;
     }
     console.log(`${f.source}: ${kept} new, ${items.length - kept} skipped or held`);

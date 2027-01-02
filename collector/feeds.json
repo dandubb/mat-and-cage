@@ -141,6 +141,87 @@
    "lang": "en",
    "sport": "taekwondo",
    "section": "taekwondo"
+  },
+  {
+   "source": "bjpenn",
+   "url": "https://www.bjpenn.com/feed/",
+   "lang": "en",
+   "sport": "mma",
+   "noai": true
+  },
+  {
+   "source": "mmaweekly",
+   "url": "https://www.mmaweekly.com/feed/",
+   "lang": "en",
+   "sport": "mma"
+  },
+  {
+   "source": "combatpress",
+   "url": "https://combatpress.com/feed/",
+   "lang": "en",
+   "sport": "mma",
+   "skip": [
+    "sponsor",
+    "hotel",
+    "casino",
+    "resort",
+    "slots",
+    "bonus",
+    " ai "
+   ]
+  },
+  {
+   "source": "themat",
+   "url": "https://www.themat.com/rss.xml",
+   "lang": "en",
+   "sport": "wrestling",
+   "noai": true
+  },
+  {
+   "source": "guillotine",
+   "url": "https://theguillotine.com/feed/",
+   "lang": "en",
+   "sport": "wrestling",
+   "skip": [
+    "high school",
+    "round table",
+    "prep ",
+    "youth"
+   ],
+   "need": [
+    "college",
+    "collegiate",
+    "ncaa",
+    "naia",
+    "njcaa",
+    "university",
+    "division i",
+    "big ten"
+   ]
+  },
+  {
+   "source": "judocanada",
+   "url": "https://judocanada.org/feed/",
+   "lang": "en",
+   "sport": "wrestling",
+   "section": "judo",
+   "skip": [
+    "volunteer",
+    "carding",
+    "job ",
+    "hiring",
+    "policy"
+   ]
+  },
+  {
+   "source": "tkdtimes",
+   "url": "https://taekwondotimes.com/feed/",
+   "lang": "en",
+   "sport": "taekwondo",
+   "skip": [
+    "from our publisher",
+    "subscribe"
+   ]
   }
  ],
  "skip": [

@@ -129,6 +129,34 @@
   "britishtkd": {
    "n": "British Taekwondo",
    "h": "https://www.britishtaekwondo.org.uk/"
+  },
+  "bjpenn": {
+   "n": "BJPenn.com",
+   "h": "https://www.bjpenn.com/"
+  },
+  "mmaweekly": {
+   "n": "MMAWeekly",
+   "h": "https://www.mmaweekly.com/"
+  },
+  "combatpress": {
+   "n": "Combat Press",
+   "h": "https://combatpress.com/"
+  },
+  "themat": {
+   "n": "TheMat.com",
+   "h": "https://www.themat.com/"
+  },
+  "guillotine": {
+   "n": "The Guillotine",
+   "h": "https://www.theguillotine.com/"
+  },
+  "judocanada": {
+   "n": "Judo Canada",
+   "h": "https://judocanada.org/"
+  },
+  "tkdtimes": {
+   "n": "Taekwondo Times",
+   "h": "https://taekwondotimes.com/"
   }
  },
  "results": [

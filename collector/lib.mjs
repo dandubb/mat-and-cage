@@ -34,8 +34,10 @@ export function parseFeed(xml) {
 }
 
 const has = (text, words) => words.some(w => text.includes(w));
-export function triage(a, cfg) {
+/** A feed can add its own `skip` words, and `need` words of which the headline or text must have one. */
+export function triage(a, cfg, feed = {}) {
   const t = ` ${a.t.toLowerCase()} `;
+  if (has(t, feed.skip ?? []) || (feed.need && !has(`${t}${(a.body ?? '').toLowerCase()} `, feed.need))) return 'skip';
   if (has(t, cfg.skip)) return 'skip';
   if (has(t, cfg.hold)) return 'hold';
   return 'publish';

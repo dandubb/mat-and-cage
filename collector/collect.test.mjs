@@ -65,3 +65,13 @@ test('holds legal cases and accusations about real people', () => {
   for (const t of ['Star To Skip Event Amid Legal Case Involving His Father', 'Promoter Sued By Former Champion', 'Fighter Tests Positive Before Title Bout', 'Police Called To Gym']) assert.equal(triage({ t }, cfg), 'hold', t);
   for (const t of ['New Triangle Issued As Technique Of The Week', 'Courtney Wins By Armbar', 'Champion Pursues Third Belt']) assert.equal(triage({ t }, cfg), 'publish', t);
 });
+test('sources with their own filters', () => {
+  const feed = s => cfg.feeds.find(f => f.source === s), v = (s, t, body = '') => triage({ t, body }, cfg, feed(s));
+  assert.equal(v('combatpress', 'How Fighters Can Use AI to Write Sponsor Pitches'), 'skip');
+  assert.equal(v('combatpress', 'FNC 36 Results: Breese Captures Title'), 'publish');
+  assert.equal(v('guillotine', 'High School Results', 'Bound for a university'), 'skip');
+  assert.equal(v('guillotine', 'Johnnies Return to the Mat', 'The NCAA Division III team'), 'publish');
+  assert.equal(v('guillotine', 'Section 4 Dual Scores'), 'skip');
+  assert.deepEqual(place({ t: 'Kyle Reyes Back on Podium' }, cfg, feed('judocanada')), { sp: 'wrestling', c: 'judo' });
+  assert.ok(feed('bjpenn').noai && feed('themat').noai);
+});
