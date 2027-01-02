@@ -12,6 +12,14 @@
 <link rel="apple-touch-icon" href="assets/touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="assets/site.css">
+<style>
+.ask{background:var(--mat);padding-block:72px 84px}.ask h2{font-size:clamp(52px,6.4vw,88px);line-height:.9}.ask h2+p{font-size:20px;margin-top:16px}
+.say{font:700 clamp(33px,4.8vw,64px)/1.36 var(--head);margin:36px 0 48px}.say :is(input,select){font:inherit;color:#111;background:none;border:0;border-bottom:4px solid #111;border-radius:0;padding:0 4px;max-width:100%;field-sizing:content}.say select{cursor:pointer}.say input{min-width:3.6em;width:5em}.say input::placeholder{color:#5c4a00;opacity:1}.say option{font:400 18px system-ui,sans-serif;background:#fff}.say span{white-space:nowrap}.say span select{max-width:calc(100% - 12px)}
+@supports(field-sizing:content){.say input{width:auto}}
+.ask .out{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px 72px;align-items:center}.note{background:#fff;padding:28px 32px 32px;box-shadow:0 30px 44px -28px rgba(0,0,0,.5)}.note p:first-child{padding-bottom:14px;border-bottom:1px solid var(--line)}.note i{font-style:normal;color:var(--soft)}#body{white-space:pre-line;margin-top:16px;min-height:17em}
+.acts{display:grid;gap:12px;justify-items:start}.acts .go{min-height:62px;padding-inline:32px;font-size:20px;font-weight:700}.acts button{border:0;background:none;padding:0;cursor:pointer;font:inherit;font-weight:700;color:inherit}.acts p{max-width:26em}
+@media(max-width:900px){.ask{padding-block:52px 60px}.ask .out{grid-template-columns:minmax(0,1fr)}.acts{justify-items:stretch}.acts button{justify-content:center}.note{padding:24px 22px}}
+</style>
 </head>
 <body>
 <header><div class="w top"><a class="mark" href="./">Mat <i>&amp;</i> Cage</a><nav class="nav" aria-label="Sections"><a href="./#mma">MMA</a><a href="./#bjj">Jiu-jitsu</a><a href="./#striking">Striking</a><a href="./#wrestling">Wrestling and judo</a><a href="./#taekwondo">Taekwondo</a><a href="./#events">Events</a><a href="./#athletes">Athletes</a></nav><a class="go sm" href="guides/index.html">Read the fight guide</a></div></header>
@@ -22,5 +30,25 @@
 </div>
 </main>
 <footer class="foot"><div class="w"><div><a class="mark" href="./">Mat <i>&amp;</i> Cage</a><p>Independent martial arts news. Not affiliated with any league, promotion or team we cover.</p></div><nav aria-label="About this site"><a href="guides/index.html">Fight guides</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav></div></footer>
+<script>{
+const R=[['an event organizer',['add my event to the calendar','Event name:\nDate:\nPlace:\nLink:'],['correct an event','Event:\nWhat should change:\nLink that shows it:']],
+['a coach',['share a result','Who won:\nEvent and date:\nLink:'],['suggest a story','What happened:\nWhy it matters:\nBest way to reach me:']],
+['an athlete',['fix my record','My sport:\nWhat should change:\nLink that shows it:'],['suggest a profile','My sport:\nBiggest results:\nLink:'],['report a story about me','Page or headline:\nWhat is wrong:\nLink that shows it:']],
+['a reader',['report a mistake','Page or headline:\nWhat is wrong:\nLink that shows it:'],['send a tip','What happened:\nLink:']],
+['a writer or photographer',['pitch a story','The idea in one line:\nWhy now:\nLink to my work:'],['share my work','What I shoot or write:\nLink to my work:']],
+['with a news outlet',['change how you link to us','Outlet:\nWhat should change:'],['suggest our feed','Outlet:\nFeed or news page link:']],
+['with a brand',['talk about working together','Company:\nWhat I have in mind:\nWebsite:']]];
+const $=i=>document.getElementById(i),opts=a=>a.map((t,i)=>new Option(t,i));
+function draw(){
+  const r=R[$('role').value],w=r[+$('want').value+1],n=$('name').value.trim()||'[your name]',s=w[0][0].toUpperCase()+w[0].slice(1),
+    b=`Hi,\n\nI’m ${n}, ${r[0]}, and I’d like to ${w[0]}.\n\n${w[1]}\n\nThanks,\n${n}`;
+  $('subj').textContent=s;$('body').textContent=b;$('said').textContent='';
+  $('send').href=`mailto:info@matandcage.com?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(b.replace(/\n/g,'\r\n'))}`;
+}
+const wants=()=>{$('want').replaceChildren(...opts(R[$('role').value].slice(1).map(x=>x[0])));draw()};
+$('role').append(...opts(R.map(x=>x[0])));$('role').addEventListener('change',wants);$('want').addEventListener('change',draw);$('name').addEventListener('input',draw);
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('body').textContent);$('said').textContent='Copied. Paste it into an email to info@matandcage.com.'}catch{$('said').textContent='Your browser blocked copying. Select the message and copy it by hand.'}});
+wants();$('ask').hidden=false;
+}</script>
 </body>
 </html>
