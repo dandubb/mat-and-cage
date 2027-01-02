@@ -75,3 +75,9 @@ test('sources with their own filters', () => {
   assert.deepEqual(place({ t: 'Kyle Reyes Back on Podium' }, cfg, feed('judocanada')), { sp: 'wrestling', c: 'judo' });
   assert.ok(feed('bjpenn').noai && feed('themat').noai);
 });
+test('Cejudo is not judo, and Fury is boxing', () => {
+  assert.deepEqual(place({ t: 'Cejudo, Blades win at RAF 15' }, cfg, { sport: 'wrestling' }), { sp: 'wrestling', c: 'wrestling' });
+  assert.equal(place({ t: 'Henry Cejudo Returns' }, cfg, { sport: 'mma' }).sp, 'mma');
+  assert.equal(place({ t: 'World Judo Masters' }, cfg, { sport: 'mma' }).sp, 'wrestling');
+  assert.equal(place({ t: 'Tyson Fury vs. Anthony Joshua' }, cfg, { sport: 'mma' }).sp, 'striking');
+});

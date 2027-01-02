@@ -153,7 +153,17 @@
    "source": "mmaweekly",
    "url": "https://www.mmaweekly.com/feed/",
    "lang": "en",
-   "sport": "mma"
+   "sport": "mma",
+   "skip": [
+    "embedded",
+    "countdown:",
+    "face-off",
+    "free prelims",
+    "ceremonial weigh-in",
+    "full fight video",
+    "live results",
+    "live weigh-in"
+   ]
   },
   {
    "source": "combatpress",
@@ -175,7 +185,15 @@
    "url": "https://www.themat.com/rss.xml",
    "lang": "en",
    "sport": "wrestling",
-   "noai": true
+   "noai": true,
+   "skip": [
+    "high school",
+    "holiday offer",
+    "giving tuesday",
+    "save 15%",
+    "procedures",
+    "ticket"
+   ]
   },
   {
    "source": "guillotine",
@@ -210,7 +228,9 @@
     "carding",
     "job ",
     "hiring",
-    "policy"
+    "policy",
+    "accommodation",
+    "giving tuesday"
    ]
   },
   {
@@ -300,7 +320,8 @@
   "racis",
   "processo",
   "investigad",
-  "condenado"
+  "condenado",
+  "bankruptcy"
  ],
  "sections": {
   "bjj": {
@@ -397,7 +418,8 @@
   },
   "wrestling": {
    "judo": [
-    "judo",
+    " judo",
+    "judoka",
     "ijf"
    ]
   }
@@ -435,7 +457,7 @@
     "wrestling match",
     "freestyle wrestling",
     "greco",
-    "judo"
+    " judo"
    ]
   },
   {
@@ -462,7 +484,10 @@
     "jake paul",
     "mayweather",
     "ksi ",
-    "muaythai"
+    "muaythai",
+    "tyson fury",
+    "anthony joshua",
+    "deontay wilder"
    ]
   }
  ]
