@@ -77,7 +77,7 @@ export function page(shell, { title, deck, body }, path, dir = 'guides') {
 export async function writeSitemap() {
   const at = p => new URL('../site/' + p, import.meta.url), ids = async f => JSON.parse(await readFile(at(`data/${f}.json`), 'utf8').catch(() => '[]')).map(x => `${f}/${x.id}.html`);
   const [g, f] = [await ids('guides'), await ids('features')];
-  const paths = ['', 'contact.html', 'privacy.html', 'guides/index.html', ...g, ...(f.length ? ['features/index.html', ...f] : [])];
+  const paths = ['', 'contact.html', 'privacy.html', 'newsletter.html', 'guides/index.html', ...g, ...(f.length ? ['features/index.html', ...f] : [])];
   await writeFile(at('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${paths.map(p => `<url><loc>${SITE}/${p}</loc></url>`).join('')}</urlset>\n`);
   await writeFile(at('robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 }
