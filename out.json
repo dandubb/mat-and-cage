@@ -1,0 +1,1617 @@
+[
+ {
+  "sp": "mma",
+  "home": "https://www.bjpenn.com/",
+  "home_s": 403,
+  "tried": [
+   [
+    "https://www.bjpenn.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.bjpenn.com/feed/",
+  "n": 25,
+  "d7": 25,
+  "d30": 25,
+  "new": "2027-01-01",
+  "old": "2026-12-29",
+  "titles": [
+   "REPORT: Alexander Volkanovski parts ways with longtime coach due to &#8216;frustrations, brand conflicts'",
+   "PFL co-founder Donn Davis issues emotional statement as hundreds of fighters cut from MVP MMA",
+   "VIDEO &#124; AJ McKee live reacts to MVP MMA cut, calls out former UFC champ ahead of possible signing",
+   "Joe Rogan points to Jake Paul's exploited &#8216;weakness' in Cedric Doumbe KO",
+   "Oktagon 100 fighter in the middle of Chael Sonnen-Tommy Fury situation finally addresses things",
+   "Josh Hokit set for RAF debut in Fresno vs. former UFC standout",
+   "VIDEO &#124; Shara &#8216;Bullet' Magomedov sleeps Gegard Mousasi in 30 seconds at Hype Armenia",
+   "Islam Makhachev set for RAF 17 debut vs. former Bellator champ"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.mmafighting.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.mmafighting.com/rss/index.xml",
+    200
+   ]
+  ],
+  "feed": "https://www.mmafighting.com/rss/index.xml",
+  "n": 10,
+  "d7": 10,
+  "d30": 10,
+  "new": "2027-01-01",
+  "old": "2026-12-30",
+  "titles": [
+   "MMA pros celebrate New Year’s, 2026 highlights",
+   "Veteran referee Larry Landless dies at 62, tributes pour in from MMA community",
+   "Anything but fighting: Malcolm Wellmaker loves Batman: The Animated Series, DCAU, anime",
+   "MVP MMA executive Nakisa Bidarian releases statement after mass fighter releases",
+   "Max Holloway targets Diego Lopes and BMF title in early 2027",
+   "Video: Conor McGregor quotes famous ‘Jerry Maguire’ line in unhinged New Year’s Eve speech",
+   "‘I’d be crucified’: Aljamain Sterling reacts to UFC champ Islam Makhachev’s RAF debut set for week before inte",
+   "Video: A.J. McKee finds out from Kick stream he’s been cut from PFL after MVP transition, teases move to UFC"
+  ],
+  "terms": [
+   {
+    "u": "https://www.pmc.com/terms-of-use/",
+    "s": 200,
+    "len": 63711,
+    "S": [
+     "Use of the Services and the services offered on or through the Services are only for your personal, non-commercial use.",
+     "Other than as expressly allowed herein, you may not download, post, display, publish, copy, reproduce, distribute, transmit, modify, perform, broadcast, transfer, create derivative works from, sell or otherwise exploit the Services.",
+     "By submitting or sending Submitted Materials to us, you: (i) represent and warrant that the Submitted Materials are original to you, that no other party has any rights thereto, and that any “moral rights” in Submitted Materials have been waived, (ii) that such Submitted Materials comply with these Terms of Use, including without limitation Sections 9 (Prohibited User Conduct) and 10 (Public Forums), and (iii) you gra",
+     "(b) insert your own or a third party’s advertising, branding or other promotional content into any of the Services’ content, materials or services (for example, without limitation, in an RSS feed or a podcast received from PMC or otherwise through the Services), or use, redistribute, republish or exploit such content or service for any further commercial or promotional purposes;",
+     "You shall not: (i) engage in spidering, “screen scraping,” “database scraping,” harvesting of e-mail addresses, wireless addresses or other contact or personal information, or any other automatic means of obtaining lists of users or other information from or through the Services or the services offered on or through the Services, including without limitation any information residing on any server or database connecte",
+     "Without limiting the foregoing, you may not (i) use any artificial intelligence systems, machine learning models or tools, software robots, spider, crawlers, or other data gathering, analysis or extraction tools, whether automated or manual, to access, acquire, copy, monitor, scrape or aggregate the Services, including any content, data or any portion thereof (except for a public search engine’s use of spiders solely",
+     "(ii) use the Services, including any content, data or any portion thereof, to train or ground artificial intelligence, machine learning models, automated processing tools, other algorithms or other software systems, whether automated or manual;",
+     "or (iii) build a business, in whole or in part, resell, redistribute, recirculate or make any other commercial use of, or create derivative works or materials utilizing, any portion of the Services (including any code used in any software) or content, whether or not for profit.",
+     "You agree that if you include a link from any other websites to the Services, such link shall link to the full version of an HTML formatted page of the Services."
+    ]
+   }
+  ],
+  "robots": [
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://mmajunkie.usatoday.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://mmajunkie.usatoday.com/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.mmamania.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.mmamania.com/rss/index.xml",
+    200
+   ]
+  ],
+  "feed": "https://www.mmamania.com/rss/index.xml",
+  "n": 10,
+  "d7": 10,
+  "d30": 10,
+  "new": "2027-01-01",
+  "old": "2026-12-31",
+  "titles": [
+   "MMAmania’s Top 10 most popular UFC/MMA articles of 2026 (Pt. 2)",
+   "Trouble in paradise? UFC champion Alexander Volkanovski reportedly splits with long-time coach of 16 years",
+   "MMA Mania’s 2026 BJJ Awards: Best submissions of the year",
+   "KSI to the rescue? Jettisoned PFL fighters could find new home ‘when Misfits MMA comes along’",
+   "Latest RAF 18 wrestling card, start time, date and location &#124; Merab vs. Johnson",
+   "Arman Tsarukyan ready to ‘focus on UFC only’ after 2026 full of wrestling and grappling",
+   "Floyd Mayweather vs. Matty Floyd start time, full BKK PPV fight card details",
+   "MVP MMA boss explains post-merge roster bloodbath: &#8216;PFL was not sustainable'"
+  ],
+  "terms": [
+   {
+    "u": "https://www.pmc.com/terms-of-use/",
+    "s": 200,
+    "len": 63711,
+    "S": [
+     "Use of the Services and the services offered on or through the Services are only for your personal, non-commercial use.",
+     "Other than as expressly allowed herein, you may not download, post, display, publish, copy, reproduce, distribute, transmit, modify, perform, broadcast, transfer, create derivative works from, sell or otherwise exploit the Services.",
+     "By submitting or sending Submitted Materials to us, you: (i) represent and warrant that the Submitted Materials are original to you, that no other party has any rights thereto, and that any “moral rights” in Submitted Materials have been waived, (ii) that such Submitted Materials comply with these Terms of Use, including without limitation Sections 9 (Prohibited User Conduct) and 10 (Public Forums), and (iii) you gra",
+     "(b) insert your own or a third party’s advertising, branding or other promotional content into any of the Services’ content, materials or services (for example, without limitation, in an RSS feed or a podcast received from PMC or otherwise through the Services), or use, redistribute, republish or exploit such content or service for any further commercial or promotional purposes;",
+     "You shall not: (i) engage in spidering, “screen scraping,” “database scraping,” harvesting of e-mail addresses, wireless addresses or other contact or personal information, or any other automatic means of obtaining lists of users or other information from or through the Services or the services offered on or through the Services, including without limitation any information residing on any server or database connecte",
+     "Without limiting the foregoing, you may not (i) use any artificial intelligence systems, machine learning models or tools, software robots, spider, crawlers, or other data gathering, analysis or extraction tools, whether automated or manual, to access, acquire, copy, monitor, scrape or aggregate the Services, including any content, data or any portion thereof (except for a public search engine’s use of spiders solely",
+     "(ii) use the Services, including any content, data or any portion thereof, to train or ground artificial intelligence, machine learning models, automated processing tools, other algorithms or other software systems, whether automated or manual;",
+     "or (iii) build a business, in whole or in part, resell, redistribute, recirculate or make any other commercial use of, or create derivative works or materials utilizing, any portion of the Services (including any code used in any software) or content, whether or not for profit.",
+     "You agree that if you include a link from any other websites to the Services, such link shall link to the full version of an HTML formatted page of the Services."
+    ]
+   }
+  ],
+  "robots": [
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://bloodyelbow.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://bloodyelbow.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://bloodyelbow.com/feed/",
+  "n": 20,
+  "d7": 20,
+  "d30": 20,
+  "new": "2027-01-01",
+  "old": "2026-12-31",
+  "titles": [
+   "Max Holloway sets his sights on Diego Lopes and breaking BMF title record",
+   "Gegard Mousasi provides health update after being choked unconscious by Shara Magomedov",
+   "Former World’s Strongest Man Thor Bjornsson names Francis Ngannou among 5 dream opponents",
+   "Leon Edwards’ brother Fabian Edwards among PFL fighters released as sweeping cuts made at MVP MMA",
+   "KSW issues statement confirming death of former heavyweight champion Marcin Rozalski at 48",
+   "A.J. McKee calls out Aljamain Sterling after learning of MVP release live on stream",
+   "Floyd Mayweather’s comeback opponent weighs in over 26lb heavier than boxing legend",
+   "Jake Paul’s business partner claims PFL lost hundreds of millions as he defends mass fighter cuts"
+  ],
+  "terms": [
+   {
+    "u": "https://bloodyelbow.com/terms-and-conditions/",
+    "s": 403,
+    "len": 58,
+    "S": []
+   },
+   {
+    "u": "https://grv.media/terms-and-conditions",
+    "s": 200,
+    "len": 5424,
+    "S": []
+   }
+  ],
+  "robots": [
+   "User-agent: *",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: / ",
+   "Disallow: /",
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.mmaweekly.com/",
+  "home_s": 403,
+  "tried": [
+   [
+    "https://www.mmaweekly.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.mmaweekly.com/feed/",
+  "n": 50,
+  "d7": 5,
+  "d30": 50,
+  "new": "2026-12-31",
+  "old": "2026-12-06",
+  "titles": [
+   "Joe Rogan questions Conor McGregor's significant decline",
+   "Jake Paul contemplating his retirement from boxing",
+   "Jon Jones addresses UFC return rumors",
+   "Conor McGregor seeking imminent return following positive health update",
+   "Greatest UFC submissions from 2026",
+   "Cédric Doumbé brutally KOs Jake Paul",
+   "Jake Paul vs Cédric Doumbé free prelims",
+   "Sean Strickland struggling to find motivation for Nassourdine Imavov rematch"
+  ],
+  "terms": [],
+  "robots": [
+   "User-Agent: *"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://mmasucka.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://mmasucka.com/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://mymmanews.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://mymmanews.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://mymmanews.com/feed/",
+  "n": 10,
+  "d7": 10,
+  "d30": 10,
+  "new": "2027-01-01",
+  "old": "2026-12-31",
+  "titles": [
+   "Jake Paul’s MVP MMA Cuts PFL Fighters, Heavyweight Champion Released",
+   "Marcin Rozalski, former MMA champion, dead at 48",
+   "A.J. McKee Teases UFC Move After Being Released by Jake Paul's MVP MMA: &#8216;UFC Time?'",
+   "Bia Mesquita Targets Julianna Peña and Ailin Perez in 2027",
+   "Sofia Vergara and UFC Star Arman Tsarukyan Spark Buzz With Unexpected Photo Together",
+   "Conor McGregor Steals Spotlight During Viral Oblivion Stream",
+   "Ryan Garcia Backed to KO Teofimo Lopez Ahead of February Fight",
+   "Charlotte Flair Wins WWE Women's US Championship, Becomes Double Champion"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *\r"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://combatpress.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://combatpress.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://combatpress.com/feed/",
+  "n": 10,
+  "d7": 5,
+  "d30": 10,
+  "new": "2027-01-01",
+  "old": "2026-12-22",
+  "titles": [
+   "How Fighters Can Use AI to Write Sponsor Pitches That Still Sound Like Them",
+   "World Fighting League Announces February Event in Morocco",
+   "RWS Muay Thai &#8216;Dec. 26' Results: Rodriguez Retains; Khunsueklek Wins Title",
+   "BRAVE Combat Federation Announces Five European Events for 2027",
+   "Pancrase 370: Okamura Faces NABESYO, Suzuki Withdraws Through Injury",
+   "FNC 36 Results: Breese Captures Title; Kraska Retains",
+   "Pancrase 371: Yuta Miyazawa Defends Against Denchi Funada in Rematch",
+   "River Rock Hotel in Richmond: Rooms, Rates and Resort Fee"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r",
+   "Disallow: /\r"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.middleeasy.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://middleeasy.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://middleeasy.com/feed/",
+  "n": 16,
+  "d7": 16,
+  "d30": 16,
+  "new": "2027-01-02",
+  "old": "2027-01-01",
+  "titles": [
+   "John Wood Identifies Merab Dvalishvili’s Adjustment Problem Against Petr Yan",
+   "Agit Kabayel Targets Summer Return With Heavyweight Unification In Mind",
+   "John Wood Expects Another Zhang Weili Title Run, But Has No Return Confirmation",
+   "Mercedes Moné Announces New Multi-Year AEW Contract",
+   "Tim Welch Defends Jake Paul’s Risk-Taking After Doumbe Defeat",
+   "Francesca Hennessy’s March 6 Options: BOXXER Awaits Ebanie Bridges Response",
+   "KSI Criticizes MVP Roster Cuts, Hopes Misfits MMA Can Offer Fighters A Home",
+   "Frank Sanchez’s Manager Questions Hrgovic’s Durability, Predicts Stoppage"
+  ],
+  "terms": [
+   {
+    "u": "https://middleeasy.com/guides/boxing-footwork-mma/",
+    "s": 200,
+    "len": 17774,
+    "S": [
+     "About Syndication Writers Wanted Advertise Contact DMCA Policy Privacy Policy Editorial Policy MMA Guides Calf Kicks in MMA: Why They Work, How Fighters Defend Them Fight IQ in MMA: Reading Patterns, Managing Risk, Changing Plans Open Scoring in MMA: How It Works, Where It Is Used, Tradeoffs Explained The Two-Day MMA Strength Plan: Build Power Without Sacrificing Skill Work How to Structure an MMA Training Week Witho"
+    ]
+   }
+  ],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://thebodylockmma.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://thebodylockmma.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://thebodylockmma.com/feed/",
+  "n": 10,
+  "d7": 10,
+  "d30": 10,
+  "new": "2026-12-31",
+  "old": "2026-12-31",
+  "titles": [
+   "&#8220;I Would Have Run Out Too&#8221;: Umar Nurmagomedov Stands By His Brother's Cage Rush",
+   "Ben Askren Wins MMA Junkie's Comeback Fighter of the Year Award",
+   "Krzysztof Jotko Explains Loss to Makhmud Muradov in Prague",
+   "Islam Makhachev Skips UFC 336 for RAF 17: Is He Dodging Carlos Prates?",
+   "Is Arman Tsarukyan Finally Getting His UFC Title Shot?",
+   "Hang Them Up: Coach Makes His Case for a Gaethje Retirement",
+   "Tsarukyan Pulls Out of Cejudo Wrestling Match: What Comes Next for Batman?",
+   "Paddy Pimblett Eyes March Return and Fires Shots at Ilia Topuria"
+  ],
+  "terms": [
+   {
+    "u": "https://thebodylockmma.com/terms-of-service/",
+    "s": 200,
+    "len": 16986,
+    "S": [
+     "Affiliate Disclosure Our Team Facebook X (Twitter) Instagram YouTube Our News News Aggregator Predictions Odds Watch UFC Order PPV Gambling Home &raquo;",
+     "You may view and/or print pages from https://thebodylockmma.com for your own personal use subject to restrictions set in these terms and conditions.",
+     "You must not: Republish material from https://thebodylockmma.com Sell, rent or sub-license material from https://thebodylockmma.com Reproduce, duplicate or copy material from https://thebodylockmma.com Redistribute content from The Body Lock (unless content is specifically made for redistribution).",
+     "You hereby grant to The Body Lock a non-exclusive royalty-free license to use, reproduce, edit and authorize others to use, reproduce and edit any of your Comments in any and all forms, formats or media.",
+     "Hyperlinking to our Content The following organizations may link to our Web site without prior written approval: Government agencies;",
+     "Online directory distributors when they list us in the directory may link to our Web site in the same manner as they hyperlink to the Web sites of other listed businesses;",
+     "and Systemwide Accredited Businesses except soliciting non-profit organizations, charity shopping malls, and charity fundraising groups which may not hyperlink to our Web site.",
+     "These organizations may link to our home page, to publications or to other Web site information so long as the link: (a) is not in any way misleading;",
+     "(c) the benefit to us from the visibility associated with the hyperlink outweighs the absence of link is in the context of general resource information or is otherwise consistent with editorial content in a newsletter or similar product furthering the mission of the organization."
+    ]
+   }
+  ],
+  "robots": [
+   "User-Agent: *\r"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://fightbookmma.com/",
+  "home_s": 403,
+  "tried": [
+   [
+    "https://fightbookmma.com/feed/",
+    403
+   ]
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.asianmma.com/",
+  "home_s": "ENOTFOUND",
+  "tried": [
+   [
+    "https://www.asianmma.com/feed/",
+    "ENOTFOUND"
+   ]
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.cbssports.com/mma/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.cbssports.com/rss/headlines/mma/",
+    200
+   ]
+  ],
+  "feed": "https://www.cbssports.com/rss/headlines/mma/",
+  "n": 36,
+  "d7": 0,
+  "d30": 4,
+  "new": "2026-12-16",
+  "old": "2026-06-03",
+  "titles": [
+   "Texas Tech loses QB days before CFP kicks off; Buccaneers' Bucky Irving might be retiring",
+   "How, where to bet on UFC 335 Oliveira vs Lopes: Top betting apps, almost $4,000 in sportsbook promos",
+   "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
+   "Seahawks improve NFL playoffs outlook with rout of Cowboys; Michigan must pivot after DeBoer rejection",
+   "MLB lockout begins; Iowa replaces Alabama in CFP bracket; NFL QB injuries pile up",
+   "49ers, Giants, Cowboys earn top grades in NFL Week 11; fallout from Tarik Skubal's historic Mets deal",
+   "NFL experts make Week 11 picks; LaMelo Ball driving Timberwolves' success; No. 1, No. 3 teams in Top 25 lose",
+   "CFP Rankings spark debate; Andrej Stojakovic drops 46 as Illinois routs Duke in college basketball"
+  ],
+  "terms": [
+   {
+    "u": "https://www.cbssports.com/betting/news/u-s-sports-betting-where-all-50-states-stand-on-legalizing-online-sports-betting-sites-proposed-legislation/",
+    "s": 200,
+    "len": 29674,
+    "S": []
+   },
+   {
+    "u": "https://www.cbssports.com/betting/news/u-s-online-casinos-here-is-where-all-50-states-currently-stand-on-legalizing-internet-gambling-casino-play/",
+    "s": 200,
+    "len": 22772,
+    "S": []
+   },
+   {
+    "u": "https://legalterms.cbsinteractive.com/terms-of-use",
+    "s": 200,
+    "len": 47362,
+    "S": [
+     "Arbitration Agreement” provisions in Section 1 below, govern your use of our websites, applications, and other products or services that include an authorized link to these Terms (collectively, the “Services”).",
+     "You are only permitted to access and view the Content for personal, non-commercial purposes in accordance with these Terms, and may not build a business or other enterprise utilizing any of the Content, whether for profit or not.",
+     "4.1 Viral Distribution We may expressly authorize you to redistribute certain Content on a personal, non-commercial basis.",
+     "You may not embed the Video Player into any hardware or software application, even for non-commercial purposes.",
+     "You may manipulate or combine the designated Content using the Mash-Up Tools only as authorized and only for personal, non-commercial purposes.",
+     "4.2 Commercial Licenses You must obtain our written permission for commercial use of the Content or the Services.",
+     "When you provide User Submissions, you grant to CBS Interactive and its affiliates and partners a non-exclusive, worldwide, royalty-free, perpetual, irrevocable, fully sublicenseable license to use, reproduce, archive, edit, translate, create derivative works of, make available, distribute, sell, display, perform, transmit, broadcast and in any other way exploit those User Submissions, and any names, voices, likeness",
+     "Maintain any link to the Services that we ask you to remove, in our sole discretion.",
+     "Engage in unauthorized spidering, “scraping,” data mining or harvesting of Content, or use any other unauthorized automated means to gather data from or about the Services."
+    ]
+   }
+  ],
+  "robots": [
+   "User-agent: *",
+   "Disallow: /"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.espn.com/mma/",
+  "home_s": 202,
+  "tried": [
+   [
+    "https://www.espn.com/espn/rss/mma/news",
+    202
+   ],
+   [
+    "https://www.espn.com/feed/",
+    202
+   ]
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.yardbarker.com/mma",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.yardbarker.com/rss/sport/mma",
+    200
+   ]
+  ],
+  "feed": "https://www.yardbarker.com/rss/sport/mma",
+  "n": 10,
+  "d7": 0,
+  "d30": 1,
+  "new": "2026-12-07",
+  "old": "2026-05-14",
+  "titles": [
+   "Disturbing Video Shows Player Violently Stomping on Opponent’s Head During Youth Basketball Game",
+   "American Taylor Knibb wins women's Ironman World Championship",
+   "11-Year-Old Hockey Player Handed Stiff Punishment After Violent On-Ice Attack Went Viral",
+   "ESPN’s Taylor McGregor Got Yelled At By School Parking Attendant During Hilariously Unexpected Moment On Live ",
+   "‘American Gladiators’ Star &amp; Fan Favorite Has Died",
+   "Las Vegas Little League President Allegedly Used Funds for Unauthorized Expenses",
+   "The Legacy of Renowned Stunt Performer Evel Knievel Has Been Formally Established in Las Vegas",
+   "Clean Athlete Embarrasses Doped-Up Competitors By Winning $250K At Enhanced Games"
+  ],
+  "terms": [
+   {
+    "u": "https://www.yardbarker.com/terms",
+    "s": 200,
+    "len": 18672,
+    "S": [
+     "License to Use the Service Subject to these Terms of Service, we grant to you a limited, personal, non-exclusive, non-transferable license to use the Service for your personal use and not for resale or further distribution.",
+     "Except as otherwise explicitly provided in these Terms of Service or as may be expressly permitted by applicable law, you will not permit or authorize third parties to: (a) reproduce, modify, translate, enhance, decompile, disassemble, reverse engineer, or create derivative works of the Service;",
+     "(b) use any automated tool (e.g., robots, spiders) to use the Service or store, copy, modify, distribute, or resell any Content;",
+     "(d) use the Service or Content for any purpose except for your own personal use;",
+     "Furthermore, by posting any Submission on the Service, submitting information to us, or in responding to questionnaires, you grant us a perpetual, non-exclusive, fully paid, royalty-free, irrevocable, sublicenseable, worldwide license and right to display, use, perform, reproduce, modify, distribute and create derivative works of the Submission or information submitted in any media, software, or technology of any kin"
+    ]
+   }
+  ],
+  "robots": [
+   "User-agent: *",
+   "Disallow: /content/grid_footer_feed*"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.fightful.com/mma",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.fightful.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.fightful.com/feed/",
+  "n": 10,
+  "d7": 10,
+  "d30": 10,
+  "new": "2027-01-02",
+  "old": "2027-01-02",
+  "titles": [
+   "Women's Tag Team Title Match, More Set For 1/8 WWE SmackDown",
+   "MJF Confirms AEW World Title Will Be On The Line In Match Against Ryohei Oiwa At NJPW Wrestle Kingdom 21",
+   "Naraku Appears On 1/1 WWE SmackDown, Mists Ivar",
+   "Cody Rhodes Addresses Top Of A Steel Cage Dive At WWE Live Event, Says He Apologizes To Nobody",
+   "Charlotte Flair Becomes WWE Women's United States Champion",
+   "Raider Defeats Péndulo For His Mask At 1/1 CMLL Show",
+   "Shiloh Hill Defeats Kit Wilson In His WWE SmackDown In-Ring Debut",
+   "Drew McIntyre Releases Statement Addressing Online Impersonation Scams"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.severemma.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.severemma.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.severemma.com/feed/",
+  "n": 10,
+  "d7": 2,
+  "d30": 7,
+  "new": "2026-12-28",
+  "old": "2026-11-20",
+  "titles": [
+   "Oktagon 100 Preview: Fleury returns; 3 Title Fights",
+   "State Of The UFC Address, Dec 2026",
+   "Episode 600 &#8211; Severe MMA Podcast",
+   "KSW 124 Preview: Pawlak v Kuberski, 3 Title Fights",
+   "Episode 599 &#8211; Severe MMA Podcast",
+   "Ep. 598 &#8211; Severe MMA Podcast",
+   "Oktagon 99 Preview: Aras v Flores",
+   "Episode 597 &#8211; Severe MMA Podcast"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *\r"
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.invictafc.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://invictafc.com/feed/",
+    200
+   ]
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://cagewarriors.com/",
+  "home_s": 403,
+  "tried": [
+   [
+    "https://cagewarriors.com/feed/",
+    403
+   ]
+  ]
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.lfa.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.lfa.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.lfa.com/feed/",
+  "n": 10,
+  "d7": 0,
+  "d30": 2,
+  "new": "2026-12-23",
+  "old": "2026-10-20",
+  "titles": [
+   "FORMER CHAMPIONS COLLIDE AS LFA KICKS OFF 2027 IN MINNESOTA",
+   "TWO TITLES AND UFC HALL OF FAMER CUB SWANSON AT LFA 248 IN LAS VEGAS",
+   "BRENO SUBMITS TORRES IN LFA 247",
+   "TWO NEW LFA WORLD CHAMPIONS ARE CROWNED AT LFA 246",
+   "TWO CHAMPIONSHIPS ON THE LINE AT LFA 248 IN LAS VEGAS",
+   "KHAMZAEV SUBMITS PRESCENDO TO CLAIM LFA LIGHTWEIGHT WORLD TITLE AT LFA 245",
+   "WOODLEY STOPS HAVENER TO CLAIM LFA MIDDLEWEIGHT WORLD TITLE AT LFA 244",
+   "LFA 244 OFFICIAL WEIGH IN RESULTS"
+  ],
+  "terms": [
+   {
+    "u": "https://www.lfa.com/terms-of-use",
+    "s": 200,
+    "len": 12892,
+    "S": [
+     "Materials uploaded to a Communication Service may be subject to posted limitations on usage, reproduction and/or dissemination.",
+     "However, by posting, uploading, inputting, providing or submitting your Submission you are granting LFA, its affiliated companies and necessary sublicensees permission to use your Submission in connection with the operation of their Internet businesses including, without limitation, the rights to: copy, distribute, transmit, publicly display, publicly perform, reproduce, edit, translate and reformat your Submission;"
+    ]
+   }
+  ],
+  "robots": []
+ },
+ {
+  "sp": "mma",
+  "home": "https://www.australianmma.com.au/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.australianmma.com.au/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.theopenmat.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://hermat.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://hermat.com/feed/",
+  "n": 10,
+  "d7": 9,
+  "d30": 10,
+  "new": "2027-01-01",
+  "old": "2026-12-24",
+  "titles": [
+   "2-time Fargo champ Johnson commits to Delaware State",
+   "Top 10 women's college wrestling stories of 2026",
+   "HerMat NJCAA Rankings",
+   "Alli wins loaded 160 bracket at Midlands",
+   "Midlands Championships Results",
+   "HerMat NAIA Rankings",
+   "Midlands Championships Preview",
+   "HerMat NCAA Rankings"
+  ],
+  "terms": [
+   {
+    "u": "https://hermat.com/terms/",
+    "s": 200,
+    "len": 7751,
+    "S": [
+     "You may download material displayed on the Site for non-commercial, personal use only provided you also retain all copyright and other proprietary notices contained on the materials.",
+     "You may not, however, distribute, modify, transmit, reuse, re-post, or use the content of the Site for public or commercial purposes, including the text, images, audio, and video, without Neighborhood 9, LLC's written permission.",
+     "Anything you transmit or post may be used by Neighborhood 9, LLC or its affiliates for any purpose, including, but not limited to, reproduction, disclosure, transmission, publication, broadcast and posting."
+    ]
+   }
+  ],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://hermat.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://hermat.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://hermat.com/feed/",
+  "n": 10,
+  "d7": 9,
+  "d30": 10,
+  "new": "2027-01-01",
+  "old": "2026-12-24",
+  "titles": [
+   "2-time Fargo champ Johnson commits to Delaware State",
+   "Top 10 women's college wrestling stories of 2026",
+   "HerMat NJCAA Rankings",
+   "Alli wins loaded 160 bracket at Midlands",
+   "Midlands Championships Results",
+   "HerMat NAIA Rankings",
+   "Midlands Championships Preview",
+   "HerMat NCAA Rankings"
+  ],
+  "terms": [
+   {
+    "u": "https://hermat.com/terms/",
+    "s": 200,
+    "len": 7751,
+    "S": [
+     "You may download material displayed on the Site for non-commercial, personal use only provided you also retain all copyright and other proprietary notices contained on the materials.",
+     "You may not, however, distribute, modify, transmit, reuse, re-post, or use the content of the Site for public or commercial purposes, including the text, images, audio, and video, without Neighborhood 9, LLC's written permission.",
+     "Anything you transmit or post may be used by Neighborhood 9, LLC or its affiliates for any purpose, including, but not limited to, reproduction, disclosure, transmission, publication, broadcast and posting."
+    ]
+   }
+  ],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://intermatwrestle.com/",
+  "home_s": 403,
+  "tried": [
+   [
+    "https://intermatwrestle.com/rss/1-intermat-articles.xml/",
+    404
+   ],
+   [
+    "https://intermatwrestle.com/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://uww.org/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://uww.org/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.usawrestling.org/",
+  "home_s": "ERR_TLS_CERT_ALTNAME_INVALID",
+  "tried": [
+   [
+    "https://www.usawrestling.org/feed/",
+    "ERR_TLS_CERT_ALTNAME_INVALID"
+   ]
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.themat.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.themat.com/rss.xml",
+    200
+   ]
+  ],
+  "feed": "https://www.themat.com/rss.xml",
+  "n": 50,
+  "d7": 8,
+  "d30": 42,
+  "new": "2026-12-31",
+  "old": "2026-11-29",
+  "titles": [
+   "Top 10 USA Wrestling Stories of 2026",
+   "Kannon Webster among Illinois three champs; Stanford captures team title at Midlands Championships",
+   "Emma Bruntil, Jaclyn Bouzakis headline champions at 2026 Women’s Midlands Championships",
+   "Valencia, Hendrickson headline U.S. men’s freestyle entries at 2027 Yasar Dogu in Antalya, Türkiye",
+   "Women’s College Notebook: Women’s Midlands Championships headline post-holiday slate",
+   "Men’s College Notebook: Snapshots of the nation’s top-10 ahead of second-semester action",
+   "Olympian Rau Among Five World Teamers Entered In 2027 Thor Masters Greco-Roman Tournament",
+   "Northwestern University Women’s Wrestling Club, Illini Women’s Wrestling Club partner with Illinois RTC to exp"
+  ],
+  "terms": [],
+  "robots": [
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /",
+   "Disallow: /"
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.flowrestling.org/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.flowrestling.org/rss",
+    200
+   ],
+   [
+    "https://www.flowrestling.org/feed/",
+    200
+   ]
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.pin2win.com/",
+  "home_s": "UND_ERR_CONNECT_TIMEOUT",
+  "tried": [
+   [
+    "https://www.pin2win.com/feed/",
+    "UND_ERR_CONNECT_TIMEOUT"
+   ]
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.amateurwrestlingnews.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://amateurwrestlingnews.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://amateurwrestlingnews.com/feed/",
+  "n": 6,
+  "d7": 0,
+  "d30": 0,
+  "new": "2014-07-31",
+  "old": "2014-04-02",
+  "titles": [
+   "Logging In",
+   "Troubleshooting",
+   "How to print and download an issue",
+   "Tips for using the Digital Reader",
+   "Tablet tips for the Digital Reader",
+   "Welcome to Amateur Wrestling News!"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://wrestling.ca/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://wrestling.ca/feed/",
+    200
+   ]
+  ],
+  "feed": "https://wrestling.ca/feed/",
+  "n": 10,
+  "d7": 0,
+  "d30": 5,
+  "new": "2026-12-18",
+  "old": "2026-10-19",
+  "titles": [
+   "Happy Holidays and office closure",
+   "Wrestling Canada Lutte mourns the passing of Ed Ashmore",
+   "Beach Wrestling Development Grant",
+   "Try Wrestling Development Grant",
+   "Thunder Bay selected as host for 2027 Canadian Team Trials",
+   "Domestic Event Review Survey",
+   "Canadians wrap up 2026 Senior World Championships",
+   "Don Ryan Re-elected to United World Wrestling Bureau"
+  ],
+  "terms": [
+   {
+    "u": "https://wrestling.ca/terms-of-usage/",
+    "s": 200,
+    "len": 3098,
+    "S": [
+     "Sponsors Content Submission Employment Opportunities Contact Us Search for: en fr DONATE Terms of Usage The information on this site may be used for educational and other non-commercial purposes, provided any reproduction of data is accompanied by an acknowledgement of Wrestling Canada Lutte as the source (Wrestling Canada Lutte, www.wrestling.ca )."
+    ]
+   },
+   {
+    "u": "https://wrestling.ca/disclaimer/",
+    "s": 200,
+    "len": 2695,
+    "S": []
+   }
+  ],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.britishwrestling.org/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://britishwrestling.org/feed/",
+    200
+   ]
+  ],
+  "feed": "https://britishwrestling.org/feed/",
+  "n": 10,
+  "d7": 0,
+  "d30": 1,
+  "new": "2026-12-08",
+  "old": "2026-09-17",
+  "titles": [
+   "20 medals for Great Britain at Commonwealth Championships",
+   "Commonwealth Championships Squad announced",
+   "Mark Cocker's Top Three Training Tips",
+   "Try Wrestling: Join a Club in the North West",
+   "What Does Wrestling Give You Beyond the Mat?",
+   "Why we wrestle",
+   "What does wrestling mean to you? With National Development Squad Coach Ross Connelly",
+   "Team England Coaches Wanted for Commonwealth Wrestling Championships 2026"
+  ],
+  "terms": [
+   {
+    "u": "https://britishwrestling.org/home-2/terms-conditions/",
+    "s": 200,
+    "len": 4158,
+    "S": []
+   }
+  ],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://nwhof.org/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://nwhof.org/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.nwcaonline.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://nwcaonline.com/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.theguillotine.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://theguillotine.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://theguillotine.com/feed/",
+  "n": 12,
+  "d7": 12,
+  "d30": 12,
+  "new": "2027-01-02",
+  "old": "2026-12-28",
+  "titles": [
+   "Johnnies Return to the Mat Saturday in Iowa",
+   "Minnesota Wrestling Round Table",
+   "Top-Ranked Mavericks Open 2027 at Home Against Sioux Falls Sunday",
+   "Wrestling Returns to Action at Soldier Salute",
+   "Wartburg Stays No. 1 in Both NWCA Division III Men’s Coaches Polls",
+   "Jacks Open New Year at Soldier Salute",
+   "High School Milestones – Wednesday, December 30, 2026",
+   "High School Results – Wednesday, December 30, 2026"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *",
+   "User-agent: *",
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://www.iawrestle.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://iawrestle.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://iawrestle.com/feed/",
+  "n": 15,
+  "d7": 0,
+  "d30": 10,
+  "new": "2026-12-25",
+  "old": "2026-11-07",
+  "titles": [
+   "2027 Iowa Boys Wrestling District Assignments &#124; Road to State",
+   "IGHSAU Announces Four Host Sites for Inaugural Girls Regional Dual Team Wrestling Tournament",
+   "2027 Iowa Girls Wrestling Regional Assignments &#124; Road to State",
+   "Battle of Waterloo Championship Pool: What to Watch in All Six Duals",
+   "Eddyville-Blakesburg-Fremont wins Battle of Waterloo",
+   "2026 Battle of Waterloo HUB",
+   "Council Bluffs Classic: Gold Bracket Previews + How to Watch",
+   "2026 Council Bluffs Classic Tournament Central"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "wrestling",
+  "home": "https://mattalkonline.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.mattalkonline.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.mattalkonline.com/feed/",
+  "n": 10,
+  "d7": 2,
+  "d30": 9,
+  "new": "2026-12-28",
+  "old": "2026-12-02",
+  "titles": [
+   "USA Wrestling Coach's Corner &#8211; USAW Women's Developmental Coach Jessica Medina Bunker",
+   "USA Wrestling Coach's Corner &#8211; Kenny Courts",
+   "NEURO Training with Mike Clayton and Pat Marques",
+   "Thomas Gilman: When Tough Wasn't Enough &#8211; SFTR16",
+   "Always Aggressive Podcast &#124; Season 8, Episode 6",
+   "Houston, We Have A Problem (Part 1) &#8211; Mat Stats Ep. 60",
+   "Always Aggressive Podcast &#124; Season 8, Episode 5",
+   "Nico Megaludis: The Evolution of &#8216;Baby Flo' &#8211; SFTR15"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.ijf.org/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.ijf.org/rss",
+    404
+   ],
+   [
+    "https://ijf.org/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.eju.net/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.eju.net/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.judoinside.com/",
+  "home_s": 403,
+  "tried": [
+   [
+    "https://judoinside.com/feed/",
+    403
+   ]
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://judocanada.org/",
+  "home_s": 403,
+  "tried": [
+   [
+    "https://judocanada.org/feed/",
+    200
+   ]
+  ],
+  "feed": "https://judocanada.org/feed/",
+  "n": 10,
+  "d7": 0,
+  "d30": 8,
+  "new": "2026-12-21",
+  "old": "2026-11-26",
+  "titles": [
+   "Reyes and Godbout miss out at World Masters",
+   "Jessica Klimkait claims fifth podium finish at World Judo Masters",
+   "Julien Frascadore Halted in First Round",
+   "Adriana Portuondo Isasi: Giving Back by Staying Busy",
+   "Volunteers Wanted",
+   "2027 CARDING",
+   "Julien Frascadore Posts Career-Best Grand Slam Result",
+   "Kyle Reyes Back on Podium at Prestigious Tokyo Grand Slam"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.usajudo.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.usajudo.com/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.usjf.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.usjf.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.usjf.com/feed/",
+  "n": 10,
+  "d7": 1,
+  "d30": 1,
+  "new": "2026-12-30",
+  "old": "2026-02-21",
+  "titles": [
+   "Welcome our New Executive Director, Rome Acopan Jr.",
+   "Congratulations to Corinne Shigemoto",
+   "USJF and USA Judo Agree for a Partnership",
+   "2026 USJF Summer Nationals",
+   "Honoring Excellence in American Judo",
+   "Sensei Ray Imada",
+   "Masataka Hirayama",
+   "Brynn and Haley Buskerud &#8211; World Judo Champions"
+  ],
+  "terms": [
+   {
+    "u": "http://eepurl.com/jaH9L-",
+    "s": 200,
+    "len": 3216,
+    "S": [
+     "By opting into messages, you agree to receive recurring automated marketing and informational text messages from United States Judo Federation.",
+     "Automated messages may be sent using an automatic telephone dialing system to the mobile telephone number you provided when signing up or any other number that you designate."
+    ]
+   },
+   {
+    "u": "https://www.usjf.com/office/terms-conditions/",
+    "s": 200,
+    "len": 20961,
+    "S": [
+     "This Site is for your personal, noncommercial use only.",
+     "You may not copy, reproduce, distribute, sell, lease, modify or otherwise exploit this Site unless you receive prior written permission from USJF.",
+     "You may not make any commercial use of any of the information provided on the Site.",
+     "Limited License Subject to the terms and conditions of this Agreement, we hereby grant you permission to download, view, copy and print the content on any single, stand-alone computer through a limited, revocable, non-transferable and non-exclusive license to access and use the Site by displaying it on your internet browser solely for your personal, informational, non-commercial use.",
+     "By submitting User Content to the Site, you are granting USJF a royalty-free, irrevocable, perpetual, non-exclusive, worldwide license to publish, reproduce, distribute and otherwise use and exploit your User Content.",
+     "You may access, use and display the Site and download and print copies of the USJF Content only for non-commercial, informational, personal use, provided you comply with these Terms."
+    ]
+   },
+   {
+    "u": "https://www.usjf.com/",
+    "s": 200,
+    "len": 10242,
+    "S": []
+   }
+  ],
+  "robots": [
+   "User-agent: *",
+   "User-agent: *",
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.judoscotland.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.judoscotland.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.judoscotland.com/feed/",
+  "n": 10,
+  "d7": 0,
+  "d30": 5,
+  "new": "2026-12-24",
+  "old": "2026-11-04",
+  "titles": [
+   "2026: A Year to Remember For Scottish Judo",
+   "sportscotland Club Support Programme Provides Investment Boost for Judo Clubs Across Scotland",
+   "Paul McGuinness Appointed as JudoScotland Head of Pathway &#038; Performance",
+   "Scottish Judoka Round Off 2026 at the British Championships",
+   "Scottish Performance Pathway Review",
+   "Scottish Disability Sport Week: Celebrating Ability, Inclusion and Achievement Through Judo",
+   "The Scottish National Closed Championships 2026 &#8211; Results",
+   "Scottish Women In Sport Week: The Women Delivering Judo at the Commonwealth Games"
+  ],
+  "terms": [
+   {
+    "u": "https://www.judoscotland.com/legal-information-privacy-policy/",
+    "s": 200,
+    "len": 5925,
+    "S": []
+   }
+  ],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.ausjudo.com.au/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.ausjudo.com.au/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.ausjudo.com.au/feed/",
+  "n": 12,
+  "d7": 0,
+  "d30": 3,
+  "new": "2026-12-22",
+  "old": "2026-10-19",
+  "titles": [
+   "Back at WRL#1",
+   "Celebrating spirit and achievement",
+   "New era for the National Referee Committee",
+   "Nathan Katz appointed Deputy Chef de Mission for LA28",
+   "Dinosaurs take over the NPC",
+   "Tasmania: building from quality",
+   "Reporting our 25/26 financial year",
+   "Para Judo: a winning investment"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://irishjudoassociation.ie/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://irishjudoassociation.ie/feed/",
+    200
+   ]
+  ],
+  "feed": "https://irishjudoassociation.ie/feed/",
+  "n": 10,
+  "d7": 0,
+  "d30": 9,
+  "new": "2026-12-18",
+  "old": "2026-12-02",
+  "titles": [
+   "Condolences to the Douglas Family",
+   "",
+   "2027 National Pathway Programme Update",
+   "Women Referees in Judo",
+   "Irish Judo Association Welcomes Matt Grogan as Operations Officer",
+   "Results &#8211; All Ireland Judo Championships 2026",
+   "First Aid Course 8th December 2026 &#8211; Malahide Dublin",
+   "Important &#8211; Nut Free Event &#8211; All Ireland's 2026"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.welshjudo.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://welshjudo.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://welshjudo.com/feed/",
+  "n": 10,
+  "d7": 0,
+  "d30": 2,
+  "new": "2026-12-21",
+  "old": "2026-06-23",
+  "titles": [
+   "CEO End of Year Message",
+   "AMDAVAD 2030",
+   "From Wales to the Home Nations: New Weight Management Education Course Launched",
+   "In Memory of Allan McGuinness",
+   "Welsh Kata Shines at 2026 British National Kata Championships",
+   "In Memory of Steve Istvan Babos",
+   "Sandra Franks &#8211; Volunteering at the Commonwealth Games",
+   "Natalie Powell Appointed as Head of Performance and Pathway for the Welsh Judo Association"
+  ],
+  "terms": [
+   {
+    "u": "https://welshjudo.com/course-tcs/",
+    "s": 200,
+    "len": 19565,
+    "S": []
+   },
+   {
+    "u": "https://welshjudo.com/membership-terms-and-conditions/",
+    "s": 200,
+    "len": 7423,
+    "S": []
+   }
+  ],
+  "robots": [
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://judocrazy.com/",
+  "home_s": "UND_ERR_CONNECT_TIMEOUT",
+  "tried": [
+   [
+    "https://judocrazy.com/feed/",
+    "UND_ERR_CONNECT_TIMEOUT"
+   ]
+  ]
+ },
+ {
+  "sp": "judo",
+  "home": "https://www.oceaniajudo.org/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://codewithawa.com/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "http://www.worldtaekwondo.org/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.worldtaekwondo.org/feed/",
+    400
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.usatkd.org/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.usatkd.org/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://taekwondo-canada.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://taekwondo-canada.com/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.austaekwondo.com.au/",
+  "home_s": "ENOTFOUND",
+  "tried": [
+   [
+    "https://www.austaekwondo.com.au/feed/",
+    "ENOTFOUND"
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://taekwondotimes.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://taekwondotimes.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://taekwondotimes.com/feed/",
+  "n": 10,
+  "d7": 1,
+  "d30": 2,
+  "new": "2026-12-30",
+  "old": "2025-06-09",
+  "titles": [
+   "A Message from Our Publisher: One Taekwondo Family",
+   "Taekwon-Do Recognized by UNESCO as Intangible Cultural Heritage",
+   "Passion and Perseverance Build Success &#124; Gham Bahadur Thapa Magar",
+   "Hee Il Cho: A Unique Philosophy",
+   "The Importance of Understanding Differences between Natural Visuospatial Ability and Adjusting to Virtual Real",
+   "Tribute to Mexico’s Godfather of Taekwondo Grandmaster Moon",
+   "Building Inner Strength with the Martial Arts",
+   "The Honest Artist"
+  ],
+  "terms": [],
+  "robots": [
+   "User-agent: *",
+   "User-agent: *"
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.worldtaekwondoeurope.org/",
+  "home_s": "UND_ERR_CONNECT_TIMEOUT",
+  "tried": [
+   [
+    "https://www.worldtaekwondoeurope.org/feed/",
+    "EAI_AGAIN"
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.totallytkd.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.totallytkd.com/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.gbtaekwondo.co.uk/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.gbtaekwondo.co.uk/feed/",
+    200
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.itftkd.sport/",
+  "home_s": 403,
+  "tried": [
+   [
+    "https://www.itftkd.sport/feed/",
+    403
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://scottishtaekwondo.org/",
+  "home_s": "ENOTFOUND",
+  "tried": [
+   [
+    "https://scottishtaekwondo.org/feed/",
+    "ENOTFOUND"
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.taekwondowales.com/",
+  "home_s": 500,
+  "tried": [
+   [
+    "https://www.tkd.wales/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.irishtaekwondo.ie/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.irishtaekwondo.ie/feed/",
+    404
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://taekwondonewzealand.org.nz/",
+  "home_s": "ENOTFOUND",
+  "tried": [
+   [
+    "https://taekwondonewzealand.org.nz/feed/",
+    "ENOTFOUND"
+   ]
+  ]
+ },
+ {
+  "sp": "taekwondo",
+  "home": "https://www.thesportsexaminer.com/",
+  "home_s": 200,
+  "tried": [
+   [
+    "https://www.thesportsexaminer.com/feed/",
+    200
+   ]
+  ],
+  "feed": "https://www.thesportsexaminer.com/feed/",
+  "n": 50,
+  "d7": 12,
+  "d30": 50,
+  "new": "2027-01-01",
+  "old": "2026-12-08",
+  "titles": [
+   "LANE ONE: The top Olympic-sport topics of 2027 will be familiar: which disciplines for 2032, challenges for LA",
+   "LANE ONE: Our top 10 stories of 2027, from 10 to 6: Doping, American stars on the pitch, the track and the poo",
+   "LANE ONE: The top Olympic-sport stories of 2026, part two, with the IOC’s Coventry transforming the Games for ",
+   "LANE ONE: The top Olympic-sport stories of 2026, part one, from the IOC deciding to pay athletes to the FIFA W",
+   "PANORAMA: Shiffrin wins 111th Alpine World Cup gold in 1-2 U.S. finish; LA84 Foundation video summarizes busy ",
+   "VOX POPULI: Which sports program is desirable for the future Olympic Games? An analysis and critique",
+   "PANORAMA: U.S. tops world sports rankings for 12th straight time; German minister optimistic for 2036 Games fo",
+   "WORLD ANTI-DOPING AGENCY: New World Anti-Doping Code creates new penalty levels, new rules to deal with 2021 C"
+  ],
+  "terms": [
+   {
+    "u": "https://www.thesportsexaminer.com/the-sports-examinererms-and-conditions/",
+    "s": 200,
+    "len": 6972,
+    "S": []
+   }
+  ],
+  "robots": [
+   "User-agent: *"
+  ]
+ }
+]
