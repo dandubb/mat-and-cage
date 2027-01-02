@@ -35,3 +35,4 @@ a[target=_blank]::after{content:" (opens in a new tab)";position:absolute;width:
 @media(max-width:900px){.w{padding-inline:20px}.belt .w{min-height:132px;padding-right:110px}.belt.page .w{padding-block:22px}.bar{right:20px;width:72px;border-width:0 7px}.text{padding-block:40px 64px}.belt p{font-size:18px}}
 @media(max-width:480px){.join{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+.bee{max-width:420px;min-height:48px}

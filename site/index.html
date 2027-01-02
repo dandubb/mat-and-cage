@@ -105,7 +105,7 @@ body:not(.joined) .ifj,body.joined .ifg{display:none!important}
 <ul class="ifg"><li><strong>On the calendar:</strong> ten days of fights and tournaments</li><li><strong>What just happened:</strong> the latest results</li><li><strong>Who made headlines:</strong> the names that came up most</li><li><strong>Save the date:</strong> the big events after that</li></ul>
 <ul class="ifj"><li><strong>The main card:</strong> four stories that mattered</li><li><strong>Quick hits:</strong> one line from every other sport</li><li><strong>On the calendar:</strong> the next ten days of fights</li><li><strong>Say it like a local:</strong> one term, explained</li></ul></div></div></section>
 </main>
-<footer class="foot"><div class="w"><div class="about"><a class="mark" href="#home" aria-label="Mat &amp; Cage home">Mat <i>&amp;</i> Cage</a><p style="max-width:none">Independent martial arts news. Not affiliated with any league, promotion or team we cover. Headlines belong to the outlets that wrote them, and every link opens the original story in a new tab. Short summaries are ours.</p><p id="updated"></p></div><nav aria-label="About this site"><a href="guides/index.html">Fight guides</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<footer class="foot"><div class="w"><div class="about"><a class="mark" href="#home" aria-label="Mat &amp; Cage home">Mat <i>&amp;</i> Cage</a><p style="max-width:none">Independent martial arts news. Not affiliated with any league, promotion or team we cover. Headlines belong to the outlets that wrote them, and every link opens the original story in a new tab. Short summaries are ours.</p><p id="updated"></p></div><nav aria-label="About this site"><a href="guides/index.html">Fight guides</a><a href="newsletter.html">Newsletter</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
 <div class="src"><h2>Where the news comes from</h2><ul id="sl"></ul></div></div></footer>
 
 <script>{
@@ -224,7 +224,7 @@ $('kind').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
 $('months').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;document.querySelectorAll('.evt.on').forEach(x=>x.classList.remove('on'));const r=[...document.querySelectorAll('.evt')].filter(x=>x.dataset.days.split(' ').includes(b.dataset.go));r.forEach(x=>x.classList.add('on'));r[0]?.scrollIntoView({block:'nearest'})});$('src').addEventListener('change',()=>{n=20;feed()});
 $('lang').addEventListener('change',e=>{langs=e.target.checked;try{localStorage.setItem('mc-langs',langs?'1':'0')}catch{}n=20;front();feed()});
 $('more').addEventListener('click',()=>{n+=20;feed()});
-$('toj').addEventListener('click',()=>{if($('close').hidden)location.hash='home';setTimeout(()=>{$('close').scrollIntoView();$('cj').querySelector('input')?.focus()},50)});
+$('toj').addEventListener('click',()=>{if($('close').hidden)location.hash='home';setTimeout(()=>{$('close').scrollIntoView();$('cj').querySelector('input,iframe')?.focus()},50)});
 addEventListener('hashchange',()=>{n=sec()==='home'?10:20;if(sec()==='events'||sec()==='athletes'||who()){$('q').value='';$('src').value=''}profile();front();side();feed();scrollTo(0,0)});
 if(sec()!=='home')n=20;
 layout(sec(),sport(),sport()&&sec().split('-')[1],null,true);
